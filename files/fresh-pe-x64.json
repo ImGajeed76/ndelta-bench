@@ -1,0 +1,733 @@
+{
+ "format": 1,
+ "set": "fresh-pe-x64",
+ "split": "fresh",
+ "layout": "bench",
+ "snapshot_date": "2026-12-23",
+ "seed": "20261223",
+ "about": "Tier 2 fresh unseen Windows PE x86-64 executables: 12 clean GitHub release projects x 3 releases (36 pairs).",
+ "files": {
+  "d0c1eb34017683698b1029a30c631e0922883484a97e61475ca10318cc04d3af": {
+   "sha256": "d0c1eb34017683698b1029a30c631e0922883484a97e61475ca10318cc04d3af",
+   "size": 33429640,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.1/AdGuardHome_windows_amd64.zip",
+    "archive_sha256": "2a83212fb5216a4f8f3bd9a635bf73f8a7b78608fee5fa00194a2c28a7ba6221",
+    "archive_sha1": null,
+    "archive_size": 12074122,
+    "unpack": "AdGuardHome/AdGuardHome.exe"
+   }
+  },
+  "6ab511496f43e7e0f12598f8af16b2b6356334f4a67f49e90fc849de198aa028": {
+   "sha256": "6ab511496f43e7e0f12598f8af16b2b6356334f4a67f49e90fc849de198aa028",
+   "size": 33286792,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.2/AdGuardHome_windows_amd64.zip",
+    "archive_sha256": "3ebb7126f159271870586c591a5506225f9e3aeea933b3b9a21f0a00cf13c04a",
+    "archive_sha1": null,
+    "archive_size": 12039315,
+    "unpack": "AdGuardHome/AdGuardHome.exe"
+   }
+  },
+  "45edac658fd7c637b3407238a23fa05619756f64f7f0e3a2784e32436c894fbc": {
+   "sha256": "45edac658fd7c637b3407238a23fa05619756f64f7f0e3a2784e32436c894fbc",
+   "size": 33350280,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.3/AdGuardHome_windows_amd64.zip",
+    "archive_sha256": "bf945559d2fa55ac5c61ed7b53a41e05e565cb6a3c6835169d4f5d1e1e1003b1",
+    "archive_sha1": null,
+    "archive_size": 12067217,
+    "unpack": "AdGuardHome/AdGuardHome.exe"
+   }
+  },
+  "4d033a16376b0b37b5696ad2cd00ac3d26fcc80b9b2cba8ca77e26ced995089d": {
+   "sha256": "4d033a16376b0b37b5696ad2cd00ac3d26fcc80b9b2cba8ca77e26ced995089d",
+   "size": 60034560,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.33/mihomo-windows-amd64-v3-go122-v1.19.33.zip",
+    "archive_sha256": "d2be09621274e60462859732aeef06f3689f29b9ab6b762695cb8e2da6e24616",
+    "archive_sha1": null,
+    "archive_size": 22201926,
+    "unpack": "mihomo-windows-amd64-v3-go122.exe"
+   }
+  },
+  "7c704388596528ddc67f0309973d065ba6bc037d98c994fbbdda9b914a341c2c": {
+   "sha256": "7c704388596528ddc67f0309973d065ba6bc037d98c994fbbdda9b914a341c2c",
+   "size": 59920384,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-windows-amd64-v3-go122-v1.19.34.zip",
+    "archive_sha256": "de4f50211ae52980e03ed921d8f51119f14a1edff1e05667f278d2d1a40ae16a",
+    "archive_sha1": null,
+    "archive_size": 22075070,
+    "unpack": "mihomo-windows-amd64-v3-go122.exe"
+   }
+  },
+  "8d61fa47a361a5aeb829740f637348494e387bf356ec081d13f0822f04e0f60b": {
+   "sha256": "8d61fa47a361a5aeb829740f637348494e387bf356ec081d13f0822f04e0f60b",
+   "size": 59948544,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.35/mihomo-windows-amd64-v3-go122-v1.19.35.zip",
+    "archive_sha256": "9bc264fd60f6769f3a4aef0407e3667800d065038a08b16da40637c9e207df50",
+    "archive_sha1": null,
+    "archive_size": 22083229,
+    "unpack": "mihomo-windows-amd64-v3-go122.exe"
+   }
+  },
+  "d9b1558dc875cb62e3dfe5ac2ea71c0f87f94acdd3ba78a2b75e489d0c4b30b0": {
+   "sha256": "d9b1558dc875cb62e3dfe5ac2ea71c0f87f94acdd3ba78a2b75e489d0c4b30b0",
+   "size": 37388288,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/grafana/loki/releases/download/v3.6.23/loki-canary-windows-amd64.exe.zip",
+    "archive_sha256": "5301c8a53158a6f5344bfdd6cbe6c9db0e06590cc93fc94bafe66d6bda9378eb",
+    "archive_sha1": null,
+    "archive_size": 13219665,
+    "unpack": "loki-canary-windows-amd64.exe"
+   }
+  },
+  "73ec99631faca5c3fc26addd1f13e85668534f97712341a6417d8b1853cbfa97": {
+   "sha256": "73ec99631faca5c3fc26addd1f13e85668534f97712341a6417d8b1853cbfa97",
+   "size": 38092800,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/grafana/loki/releases/download/v3.7.11/loki-canary-windows-amd64.exe.zip",
+    "archive_sha256": "77eab020d703438646259c4f4762506a037e34f0c85c09f5d306b80b0d4e95d0",
+    "archive_sha1": null,
+    "archive_size": 13546193,
+    "unpack": "loki-canary-windows-amd64.exe"
+   }
+  },
+  "10f0655c66cb303377f87c92407c442e075ae307f785d19aa5f34208e023f7b3": {
+   "sha256": "10f0655c66cb303377f87c92407c442e075ae307f785d19aa5f34208e023f7b3",
+   "size": 37394432,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/grafana/loki/releases/download/v3.6.24/loki-canary-windows-amd64.exe.zip",
+    "archive_sha256": "7ffa9eeead650132ec89ac831208698d4bd2a34595bcd01a30015b538c933f16",
+    "archive_sha1": null,
+    "archive_size": 13220401,
+    "unpack": "loki-canary-windows-amd64.exe"
+   }
+  },
+  "b049d935c65f72485a68eb1c3bac6939f2a5861f72384796000757aa8d30613d": {
+   "sha256": "b049d935c65f72485a68eb1c3bac6939f2a5861f72384796000757aa8d30613d",
+   "size": 26351072,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/slackhq/nebula/releases/download/v1.11.1/nebula-windows-amd64.zip",
+    "archive_sha256": "00da0b1b924d79f1948a78841863905c4beda0f2aeb4d864ffb7864c0261d93f",
+    "archive_sha1": null,
+    "archive_size": 19417810,
+    "unpack": "nebula.exe"
+   }
+  },
+  "3fc950cd530966f52dded2038661c837afa8d8bc09cb590f39e8a195e2aa2274": {
+   "sha256": "3fc950cd530966f52dded2038661c837afa8d8bc09cb590f39e8a195e2aa2274",
+   "size": 26360800,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/slackhq/nebula/releases/download/v1.11.2/nebula-windows-amd64.zip",
+    "archive_sha256": "adbb2201c86fcce7bf68a1d4ebbeb7570b32fdb73ce9044296ea47a17ad596d7",
+    "archive_sha1": null,
+    "archive_size": 19423690,
+    "unpack": "nebula.exe"
+   }
+  },
+  "48223eb7b73e6b2330cfbe8d8967e4104ba7f4a66c081b203b418fd7036dfadd": {
+   "sha256": "48223eb7b73e6b2330cfbe8d8967e4104ba7f4a66c081b203b418fd7036dfadd",
+   "size": 22630872,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/slackhq/nebula/releases/download/v1.12.0/nebula-windows-amd64.zip",
+    "archive_sha256": "a0eabdf9932a09db63b6f40206ffae101242b0070291bdadb54a00783b0e8826",
+    "archive_sha1": null,
+    "archive_size": 18314026,
+    "unpack": "nebula.exe"
+   }
+  },
+  "d0ea53380b7e2f698f6c00d9b212dea739e2f047dd45bc2cdb7fa66572026ac7": {
+   "sha256": "d0ea53380b7e2f698f6c00d9b212dea739e2f047dd45bc2cdb7fa66572026ac7",
+   "size": 19298816,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/VictoriaMetrics/VictoriaMetrics/releases/download/v1.158.0/victoria-metrics-windows-amd64-v1.158.0.zip",
+    "archive_sha256": "fd14a41ace1c2dfb3df0e670484ff64ef3891a19ac31f601df19499d5f2035f4",
+    "archive_sha1": null,
+    "archive_size": 7529420,
+    "unpack": "victoria-metrics-windows-amd64-prod.exe"
+   }
+  },
+  "02d1c4249c131e63ec3f78046c29f20a2c88c5ae4a6e786ab2d21a51f997fccb": {
+   "sha256": "02d1c4249c131e63ec3f78046c29f20a2c88c5ae4a6e786ab2d21a51f997fccb",
+   "size": 19399680,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/VictoriaMetrics/VictoriaMetrics/releases/download/v1.148.12/victoria-metrics-windows-amd64-v1.148.12-enterprise.zip",
+    "archive_sha256": "5a701967086d488fb2c9a8ffcec9078a205279935977bd8debc4304f3c5c74ca",
+    "archive_sha1": null,
+    "archive_size": 14907928,
+    "unpack": "victoria-metrics-windows-amd64-prod-fips.exe"
+   }
+  },
+  "419500b59baf520399ccdd84dbdf29598367fd32d1333c9c43a002f9c82b36d8": {
+   "sha256": "419500b59baf520399ccdd84dbdf29598367fd32d1333c9c43a002f9c82b36d8",
+   "size": 19577344,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/VictoriaMetrics/VictoriaMetrics/releases/download/v1.159.0/victoria-metrics-windows-amd64-v1.159.0.zip",
+    "archive_sha256": "5655651ca09124e77ae81b78ab5efa2b10947f023f70b20ce305dfceb84d37d7",
+    "archive_sha1": null,
+    "archive_size": 7654778,
+    "unpack": "victoria-metrics-windows-amd64-prod.exe"
+   }
+  },
+  "e281be66d81eb4f86c01918955279bb8f55ae79f23bb8a01fd8a038b8e4a4801": {
+   "sha256": "e281be66d81eb4f86c01918955279bb8f55ae79f23bb8a01fd8a038b8e4a4801",
+   "size": 49131008,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/projectdiscovery/katana/releases/download/v1.7.0/katana_1.7.0_windows_amd64.zip",
+    "archive_sha256": "8d9632f95dfeae3bd6847971dbf6bef18f395056236fe7e43499d46b9789d278",
+    "archive_sha1": null,
+    "archive_size": 17005832,
+    "unpack": "katana.exe"
+   }
+  },
+  "e3be8ccbddb7c3b5afb63ef7e8b926c8ffa18b992babff9f9f3d45d74f510f89": {
+   "sha256": "e3be8ccbddb7c3b5afb63ef7e8b926c8ffa18b992babff9f9f3d45d74f510f89",
+   "size": 50167296,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/projectdiscovery/katana/releases/download/v1.8.0/katana_1.8.0_windows_amd64.zip",
+    "archive_sha256": "8013253e3092e08524527a5c3f7ebd70747acc4bb51414858f8e6dffeb17f907",
+    "archive_sha1": null,
+    "archive_size": 17224143,
+    "unpack": "katana.exe"
+   }
+  },
+  "8b3d145db473a3a24f1559c2f25cb8415aa9930e516cee1d9ee81a9fac3eb05d": {
+   "sha256": "8b3d145db473a3a24f1559c2f25cb8415aa9930e516cee1d9ee81a9fac3eb05d",
+   "size": 49512448,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/projectdiscovery/katana/releases/download/v1.9.0/katana_1.9.0_windows_amd64.zip",
+    "archive_sha256": "9e74ba15955c6dcff1548d027f0b2bbad9addffba2c6817cc2a237754d6e62bd",
+    "archive_sha1": null,
+    "archive_size": 16664976,
+    "unpack": "katana.exe"
+   }
+  },
+  "d5db16d97ea3867dd5d344371543400f7d51e36470581379eae7d5a93b11e1a3": {
+   "sha256": "d5db16d97ea3867dd5d344371543400f7d51e36470581379eae7d5a93b11e1a3",
+   "size": 38551552,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/rqlite/rqlite/releases/download/v10.10.0/rqlite-v10.10.0-win64.zip",
+    "archive_sha256": "6a3622925257b770ee58072b7c74ecbcfc08a54c0765ddc777eae5223f25d485",
+    "archive_sha1": null,
+    "archive_size": 15984187,
+    "unpack": "rqlited.exe"
+   }
+  },
+  "e33b24a29d3cc657e8c0591ef2b9d3ff3c6164ffacb5099f8cfa0458864a64d9": {
+   "sha256": "e33b24a29d3cc657e8c0591ef2b9d3ff3c6164ffacb5099f8cfa0458864a64d9",
+   "size": 38633984,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/rqlite/rqlite/releases/download/v10.10.1/rqlite-v10.10.1-win64.zip",
+    "archive_sha256": "7f5570fa2c04af9b731dbdfaf10697ab38068308152bd042550f40b8c3fd30be",
+    "archive_sha1": null,
+    "archive_size": 16012315,
+    "unpack": "rqlited.exe"
+   }
+  },
+  "b5fd7099c03f4b23b7d87b1a62387e639ac067f72cf6daec46d89d9606644721": {
+   "sha256": "b5fd7099c03f4b23b7d87b1a62387e639ac067f72cf6daec46d89d9606644721",
+   "size": 38643200,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/rqlite/rqlite/releases/download/v10.10.2/rqlite-v10.10.2-win64.zip",
+    "archive_sha256": "e6baca0cfe214a9c00d7bb149f7746dc594672eee713137eb1ce3e59d1b72b01",
+    "archive_sha1": null,
+    "archive_size": 16016081,
+    "unpack": "rqlited.exe"
+   }
+  },
+  "01038c0468a3fe5a92c9fa5c99bff16d3cd8c166997a799f1c43ca334c35e0ad": {
+   "sha256": "01038c0468a3fe5a92c9fa5c99bff16d3cd8c166997a799f1c43ca334c35e0ad",
+   "size": 43209216,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/oauth2-proxy/oauth2-proxy/releases/download/v7.15.4/oauth2-proxy-v7.15.4.windows-amd64.tar.gz",
+    "archive_sha256": "d0ed9e5c55f837e234d1beee140df8d0168fa9ee021065226cf97a46557a3a5b",
+    "archive_sha1": null,
+    "archive_size": 20049594,
+    "unpack": "oauth2-proxy-v7.15.4.windows-amd64/oauth2-proxy.exe"
+   }
+  },
+  "5f55d48863976edd01cdd99c935695613ccf7244d98a4a1a73e2a8f1c6eb60c7": {
+   "sha256": "5f55d48863976edd01cdd99c935695613ccf7244d98a4a1a73e2a8f1c6eb60c7",
+   "size": 43373056,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/oauth2-proxy/oauth2-proxy/releases/download/v7.15.5/oauth2-proxy-v7.15.5.windows-amd64.tar.gz",
+    "archive_sha256": "958a5f7e77c3571cd101eea92e6021ea4f47604f8e25cb02299754265d88e537",
+    "archive_sha1": null,
+    "archive_size": 20113728,
+    "unpack": "oauth2-proxy-v7.15.5.windows-amd64/oauth2-proxy.exe"
+   }
+  },
+  "843e61eafd7ce8ad2f257dbb45cbc132abc1bdacef10e514e4fac4af66a5dea7": {
+   "sha256": "843e61eafd7ce8ad2f257dbb45cbc132abc1bdacef10e514e4fac4af66a5dea7",
+   "size": 43927552,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/oauth2-proxy/oauth2-proxy/releases/download/v7.15.6/oauth2-proxy-v7.15.6.windows-amd64.tar.gz",
+    "archive_sha256": "2939f7230b1cccf932ba15a4cdcf1dca328dfc6077d9a14a881317d87c5cf253",
+    "archive_sha1": null,
+    "archive_size": 20394759,
+    "unpack": "oauth2-proxy-v7.15.6.windows-amd64/oauth2-proxy.exe"
+   }
+  },
+  "47ca27ac4798184de7dcb7cc3b7a965e295fdbdd16efca0ebc52a1ce2e33d6c8": {
+   "sha256": "47ca27ac4798184de7dcb7cc3b7a965e295fdbdd16efca0ebc52a1ce2e33d6c8",
+   "size": 52039448,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/kopia/kopia/releases/download/v0.22.3/kopia-0.22.3-windows-x64.zip",
+    "archive_sha256": "afe1b84a1b5b138c5fa97581c5d168d68d4c0cee35b5c184b57b7f6f0e55b9fa",
+    "archive_sha1": null,
+    "archive_size": 16574930,
+    "unpack": "kopia-0.22.3-windows-x64/kopia.exe"
+   }
+  },
+  "41d6a15b89ffa6700b5820661ae71bd5f130aa449cbec260d792588fa1d60da9": {
+   "sha256": "41d6a15b89ffa6700b5820661ae71bd5f130aa449cbec260d792588fa1d60da9",
+   "size": 52753176,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/kopia/kopia/releases/download/v0.23.0/kopia-0.23.0-windows-x64.zip",
+    "archive_sha256": "85045291338f026e07af0775c1ec86debd0df10ae02253db8cff8646d28084c0",
+    "archive_sha1": null,
+    "archive_size": 16807707,
+    "unpack": "kopia-0.23.0-windows-x64/kopia.exe"
+   }
+  },
+  "96c0946314b50dcc7c5ae9d3ec7e3763e742fcebf7d5cbebdaac3ceee5fb3bd7": {
+   "sha256": "96c0946314b50dcc7c5ae9d3ec7e3763e742fcebf7d5cbebdaac3ceee5fb3bd7",
+   "size": 53132568,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/kopia/kopia/releases/download/v0.23.1/kopia-0.23.1-windows-x64.zip",
+    "archive_sha256": "f0369d9657dbe47a1b8b6ff4e308c5958a4813b405d4e32ae9d81b3f2b3d8251",
+    "archive_sha1": null,
+    "archive_size": 16894596,
+    "unpack": "kopia-0.23.1-windows-x64/kopia.exe"
+   }
+  },
+  "38f37960537b14ef1fab00ce03eb17a6a71edfaa5b8777e6ea59addc3635a6f8": {
+   "sha256": "38f37960537b14ef1fab00ce03eb17a6a71edfaa5b8777e6ea59addc3635a6f8",
+   "size": 56350720,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/benbjohnson/litestream/releases/download/v0.5.19/litestream-0.5.19-windows-x86_64.zip",
+    "archive_sha256": "e5d9d6694d41e8d89b93481417fdec4425eea70074108a1f35d755c2530e7507",
+    "archive_sha1": null,
+    "archive_size": 18069350,
+    "unpack": "litestream.exe"
+   }
+  },
+  "05e87a995f8ec8d234f04cbf4aa2e47b5c2ff9559855f91ea8df5a0ccc04812a": {
+   "sha256": "05e87a995f8ec8d234f04cbf4aa2e47b5c2ff9559855f91ea8df5a0ccc04812a",
+   "size": 56479232,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/benbjohnson/litestream/releases/download/v0.5.20/litestream-0.5.20-windows-x86_64.zip",
+    "archive_sha256": "c35e8d67d93fa8498939ee403197fdcff1f2fb39f7144f43108f69b16bacc541",
+    "archive_sha1": null,
+    "archive_size": 18119490,
+    "unpack": "litestream.exe"
+   }
+  },
+  "b5f53c31fb916ce9b6c569d68fb2117ce67938b8228a95e9c3354c729535a746": {
+   "sha256": "b5f53c31fb916ce9b6c569d68fb2117ce67938b8228a95e9c3354c729535a746",
+   "size": 58848256,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/benbjohnson/litestream/releases/download/v0.5.21/litestream-0.5.21-windows-x86_64.zip",
+    "archive_sha256": "4803cf1edda6fc1a1178a0108094ba729c4a689ed466864faf40bb0e9edd6c28",
+    "archive_sha1": null,
+    "archive_size": 18929544,
+    "unpack": "litestream.exe"
+   }
+  },
+  "312274e07e0084088f61bd60f57ee5c3dcf4307f5c1f5dbcf374fd6f5d4fc7d0": {
+   "sha256": "312274e07e0084088f61bd60f57ee5c3dcf4307f5c1f5dbcf374fd6f5d4fc7d0",
+   "size": 12802560,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/DNSCrypt/dnscrypt-proxy/releases/download/2.1.20/dnscrypt-proxy-win64-2.1.20.zip",
+    "archive_sha256": "9e498cb9bdbae57756db19ce516362ac307e9340a6996214964cfcc7c489abc3",
+    "archive_sha1": null,
+    "archive_size": 5062148,
+    "unpack": "win64/dnscrypt-proxy.exe"
+   }
+  },
+  "ab2f8cef13c0ad58c991201edb1021fcfe579c18c748dd23d314e3de8123166e": {
+   "sha256": "ab2f8cef13c0ad58c991201edb1021fcfe579c18c748dd23d314e3de8123166e",
+   "size": 12874752,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/DNSCrypt/dnscrypt-proxy/releases/download/2.1.21/dnscrypt-proxy-win64-2.1.21.zip",
+    "archive_sha256": "d4eaf32b53ed47351d7d4a92675fecd578f1a47f4fcdda0b31464ee6132ee033",
+    "archive_sha1": null,
+    "archive_size": 5080996,
+    "unpack": "win64/dnscrypt-proxy.exe"
+   }
+  },
+  "54e137c63cc2d16ea11587f0bfabe301dc6ac5eace2d5031f6bafaf2b0ca131e": {
+   "sha256": "54e137c63cc2d16ea11587f0bfabe301dc6ac5eace2d5031f6bafaf2b0ca131e",
+   "size": 12835328,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/DNSCrypt/dnscrypt-proxy/releases/download/2.1.22/dnscrypt-proxy-win64-2.1.22.zip",
+    "archive_sha256": "6b2146a4e0311c3772147a88d47fc5c0e9d029d497cc551c15a0f1547c013878",
+    "archive_sha1": null,
+    "archive_size": 5080109,
+    "unpack": "win64/dnscrypt-proxy.exe"
+   }
+  },
+  "3244284dc9648d7cd3af350ab4a8bfd4c63b0e0e16e656c3e249fc1d58fe7e5f": {
+   "sha256": "3244284dc9648d7cd3af350ab4a8bfd4c63b0e0e16e656c3e249fc1d58fe7e5f",
+   "size": 48334848,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/earthly/earthly/releases/download/v0.8.14/earthly-windows-amd64.exe",
+    "archive_sha256": "3244284dc9648d7cd3af350ab4a8bfd4c63b0e0e16e656c3e249fc1d58fe7e5f",
+    "archive_sha1": null,
+    "archive_size": 48334848,
+    "unpack": null
+   }
+  },
+  "c64a84df967f4624202c5cdf1b9f8149ef7ee9e2056ffd84954f0587a0787291": {
+   "sha256": "c64a84df967f4624202c5cdf1b9f8149ef7ee9e2056ffd84954f0587a0787291",
+   "size": 48357376,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/earthly/earthly/releases/download/v0.8.15/earthly-windows-amd64.exe",
+    "archive_sha256": "c64a84df967f4624202c5cdf1b9f8149ef7ee9e2056ffd84954f0587a0787291",
+    "archive_sha1": null,
+    "archive_size": 48357376,
+    "unpack": null
+   }
+  },
+  "30672f3a3ce73893b30fe47e6e9b0aeed67bd596a156c10762ea7fce3db5d934": {
+   "sha256": "30672f3a3ce73893b30fe47e6e9b0aeed67bd596a156c10762ea7fce3db5d934",
+   "size": 42991616,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/earthly/earthly/releases/download/v0.8.16/earthly-windows-amd64.exe",
+    "archive_sha256": "30672f3a3ce73893b30fe47e6e9b0aeed67bd596a156c10762ea7fce3db5d934",
+    "archive_sha1": null,
+    "archive_size": 42991616,
+    "unpack": null
+   }
+  },
+  "27e3dc872dfcb44980fb7042d45b08a91e368b55a87298f36bc5036fbf2cc7e3": {
+   "sha256": "27e3dc872dfcb44980fb7042d45b08a91e368b55a87298f36bc5036fbf2cc7e3",
+   "size": 44077568,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/pressly/goose/releases/download/v3.30.0/goose_windows_x86_64.exe",
+    "archive_sha256": "27e3dc872dfcb44980fb7042d45b08a91e368b55a87298f36bc5036fbf2cc7e3",
+    "archive_sha1": null,
+    "archive_size": 44077568,
+    "unpack": null
+   }
+  },
+  "4f108659e16288545eb0b01b57ea865d4f371bf3d45648ea8360a2ac137d1db3": {
+   "sha256": "4f108659e16288545eb0b01b57ea865d4f371bf3d45648ea8360a2ac137d1db3",
+   "size": 44085760,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/pressly/goose/releases/download/v3.30.1/goose_windows_x86_64.exe",
+    "archive_sha256": "4f108659e16288545eb0b01b57ea865d4f371bf3d45648ea8360a2ac137d1db3",
+    "archive_sha1": null,
+    "archive_size": 44085760,
+    "unpack": null
+   }
+  },
+  "15b48a6018045bc88049c7806230306a1154fa143152cfa2b553ca08798682e7": {
+   "sha256": "15b48a6018045bc88049c7806230306a1154fa143152cfa2b553ca08798682e7",
+   "size": 44085760,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/pressly/goose/releases/download/v3.30.2/goose_windows_x86_64.exe",
+    "archive_sha256": "15b48a6018045bc88049c7806230306a1154fa143152cfa2b553ca08798682e7",
+    "archive_sha1": null,
+    "archive_size": 44085760,
+    "unpack": null
+   }
+  }
+ },
+ "cases": [
+  {
+   "case": "pe-x64/AdguardTeam_AdGuardHome",
+   "versions": [
+    [
+     "v1.0.1",
+     "d0c1eb34017683698b1029a30c631e0922883484a97e61475ca10318cc04d3af"
+    ],
+    [
+     "v1.0.2",
+     "6ab511496f43e7e0f12598f8af16b2b6356334f4a67f49e90fc849de198aa028"
+    ],
+    [
+     "v1.0.3",
+     "45edac658fd7c637b3407238a23fa05619756f64f7f0e3a2784e32436c894fbc"
+    ]
+   ],
+   "meta": {
+    "repo": "AdguardTeam/AdGuardHome",
+    "stars": 39473
+   }
+  },
+  {
+   "case": "pe-x64/MetaCubeX_mihomo",
+   "versions": [
+    [
+     "v1.19.33",
+     "4d033a16376b0b37b5696ad2cd00ac3d26fcc80b9b2cba8ca77e26ced995089d"
+    ],
+    [
+     "v1.19.34",
+     "7c704388596528ddc67f0309973d065ba6bc037d98c994fbbdda9b914a341c2c"
+    ],
+    [
+     "v1.19.35",
+     "8d61fa47a361a5aeb829740f637348494e387bf356ec081d13f0822f04e0f60b"
+    ]
+   ],
+   "meta": {
+    "repo": "MetaCubeX/mihomo",
+    "stars": 36871
+   }
+  },
+  {
+   "case": "pe-x64/slackhq_nebula",
+   "versions": [
+    [
+     "v1.11.1",
+     "b049d935c65f72485a68eb1c3bac6939f2a5861f72384796000757aa8d30613d"
+    ],
+    [
+     "v1.11.2",
+     "3fc950cd530966f52dded2038661c837afa8d8bc09cb590f39e8a195e2aa2274"
+    ],
+    [
+     "v1.12.0",
+     "48223eb7b73e6b2330cfbe8d8967e4104ba7f4a66c081b203b418fd7036dfadd"
+    ]
+   ],
+   "meta": {
+    "repo": "slackhq/nebula",
+    "stars": 18664
+   }
+  },
+  {
+   "case": "pe-x64/VictoriaMetrics_VictoriaMetrics",
+   "versions": [
+    [
+     "v1.158.0",
+     "d0ea53380b7e2f698f6c00d9b212dea739e2f047dd45bc2cdb7fa66572026ac7"
+    ],
+    [
+     "v1.148.12",
+     "02d1c4249c131e63ec3f78046c29f20a2c88c5ae4a6e786ab2d21a51f997fccb"
+    ],
+    [
+     "v1.159.0",
+     "419500b59baf520399ccdd84dbdf29598367fd32d1333c9c43a002f9c82b36d8"
+    ]
+   ],
+   "meta": {
+    "repo": "VictoriaMetrics/VictoriaMetrics",
+    "stars": 18397
+   }
+  },
+  {
+   "case": "pe-x64/projectdiscovery_katana",
+   "versions": [
+    [
+     "v1.7.0",
+     "e281be66d81eb4f86c01918955279bb8f55ae79f23bb8a01fd8a038b8e4a4801"
+    ],
+    [
+     "v1.8.0",
+     "e3be8ccbddb7c3b5afb63ef7e8b926c8ffa18b992babff9f9f3d45d74f510f89"
+    ],
+    [
+     "v1.9.0",
+     "8b3d145db473a3a24f1559c2f25cb8415aa9930e516cee1d9ee81a9fac3eb05d"
+    ]
+   ],
+   "meta": {
+    "repo": "projectdiscovery/katana",
+    "stars": 18030
+   }
+  },
+  {
+   "case": "pe-x64/rqlite_rqlite",
+   "versions": [
+    [
+     "v10.10.0",
+     "d5db16d97ea3867dd5d344371543400f7d51e36470581379eae7d5a93b11e1a3"
+    ],
+    [
+     "v10.10.1",
+     "e33b24a29d3cc657e8c0591ef2b9d3ff3c6164ffacb5099f8cfa0458864a64d9"
+    ],
+    [
+     "v10.10.2",
+     "b5fd7099c03f4b23b7d87b1a62387e639ac067f72cf6daec46d89d9606644721"
+    ]
+   ],
+   "meta": {
+    "repo": "rqlite/rqlite",
+    "stars": 18027
+   }
+  },
+  {
+   "case": "pe-x64/oauth2-proxy_oauth2-proxy",
+   "versions": [
+    [
+     "v7.15.4",
+     "01038c0468a3fe5a92c9fa5c99bff16d3cd8c166997a799f1c43ca334c35e0ad"
+    ],
+    [
+     "v7.15.5",
+     "5f55d48863976edd01cdd99c935695613ccf7244d98a4a1a73e2a8f1c6eb60c7"
+    ],
+    [
+     "v7.15.6",
+     "843e61eafd7ce8ad2f257dbb45cbc132abc1bdacef10e514e4fac4af66a5dea7"
+    ]
+   ],
+   "meta": {
+    "repo": "oauth2-proxy/oauth2-proxy",
+    "stars": 15510
+   }
+  },
+  {
+   "case": "pe-x64/kopia_kopia",
+   "versions": [
+    [
+     "v0.22.3",
+     "47ca27ac4798184de7dcb7cc3b7a965e295fdbdd16efca0ebc52a1ce2e33d6c8"
+    ],
+    [
+     "v0.23.0",
+     "41d6a15b89ffa6700b5820661ae71bd5f130aa449cbec260d792588fa1d60da9"
+    ],
+    [
+     "v0.23.1",
+     "96c0946314b50dcc7c5ae9d3ec7e3763e742fcebf7d5cbebdaac3ceee5fb3bd7"
+    ]
+   ],
+   "meta": {
+    "repo": "kopia/kopia",
+    "stars": 15152
+   }
+  },
+  {
+   "case": "pe-x64/benbjohnson_litestream",
+   "versions": [
+    [
+     "v0.5.19",
+     "38f37960537b14ef1fab00ce03eb17a6a71edfaa5b8777e6ea59addc3635a6f8"
+    ],
+    [
+     "v0.5.20",
+     "05e87a995f8ec8d234f04cbf4aa2e47b5c2ff9559855f91ea8df5a0ccc04812a"
+    ],
+    [
+     "v0.5.21",
+     "b5f53c31fb916ce9b6c569d68fb2117ce67938b8228a95e9c3354c729535a746"
+    ]
+   ],
+   "meta": {
+    "repo": "benbjohnson/litestream",
+    "stars": 14842
+   }
+  },
+  {
+   "case": "pe-x64/DNSCrypt_dnscrypt-proxy",
+   "versions": [
+    [
+     "2.1.20",
+     "312274e07e0084088f61bd60f57ee5c3dcf4307f5c1f5dbcf374fd6f5d4fc7d0"
+    ],
+    [
+     "2.1.21",
+     "ab2f8cef13c0ad58c991201edb1021fcfe579c18c748dd23d314e3de8123166e"
+    ],
+    [
+     "2.1.22",
+     "54e137c63cc2d16ea11587f0bfabe301dc6ac5eace2d5031f6bafaf2b0ca131e"
+    ]
+   ],
+   "meta": {
+    "repo": "DNSCrypt/dnscrypt-proxy",
+    "stars": 13958
+   }
+  },
+  {
+   "case": "pe-x64/earthly_earthly",
+   "versions": [
+    [
+     "v0.8.14",
+     "3244284dc9648d7cd3af350ab4a8bfd4c63b0e0e16e656c3e249fc1d58fe7e5f"
+    ],
+    [
+     "v0.8.15",
+     "c64a84df967f4624202c5cdf1b9f8149ef7ee9e2056ffd84954f0587a0787291"
+    ],
+    [
+     "v0.8.16",
+     "30672f3a3ce73893b30fe47e6e9b0aeed67bd596a156c10762ea7fce3db5d934"
+    ]
+   ],
+   "meta": {
+    "repo": "earthly/earthly",
+    "stars": 12056
+   }
+  },
+  {
+   "case": "pe-x64/pressly_goose",
+   "versions": [
+    [
+     "v3.30.0",
+     "27e3dc872dfcb44980fb7042d45b08a91e368b55a87298f36bc5036fbf2cc7e3"
+    ],
+    [
+     "v3.30.1",
+     "4f108659e16288545eb0b01b57ea865d4f371bf3d45648ea8360a2ac137d1db3"
+    ],
+    [
+     "v3.30.2",
+     "15b48a6018045bc88049c7806230306a1154fa143152cfa2b553ca08798682e7"
+    ]
+   ],
+   "meta": {
+    "repo": "pressly/goose"
+   }
+  }
+ ],
+ "missing": []
+}

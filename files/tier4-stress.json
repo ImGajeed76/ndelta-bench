@@ -1,0 +1,1098 @@
+{
+  "format": 1,
+  "set": "tier4-stress",
+  "split": "stress",
+  "layout": "pairs",
+  "about": "Deterministic Tier 4 stress, edge-case, negative, shift, and sensitivity micro-suite (seed 20261223).",
+  "files": {
+    "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd": {
+      "sha256": "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd",
+      "size": 1,
+      "origin": {
+        "kind": "generated",
+        "script": "fresh-build/gen/make_tier4.py",
+        "seed": 20261223,
+        "desc": "startup/one-byte-identical:base"
+      }
+    },
+    "df7e70e5021544f4834bbee64a9e3789febc4be81470df629cad6ddb03320a5c": {
+      "sha256": "df7e70e5021544f4834bbee64a9e3789febc4be81470df629cad6ddb03320a5c",
+      "size": 1,
+      "origin": {
+        "kind": "generated",
+        "script": "fresh-build/gen/make_tier4.py",
+        "seed": 20261223,
+        "desc": "startup/one-byte-edit:new"
+      }
+    },
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "origin": {
+        "kind": "generated",
+        "script": "fresh-build/gen/make_tier4.py",
+        "seed": 20261223,
+        "desc": "empty/zero-to-4k:base"
+      }
+    },
+    "1ee030ed87ff579886c9359fd30acaec207904c0698cd3bb5c1f95b05bc2f24d": {
+      "sha256": "1ee030ed87ff579886c9359fd30acaec207904c0698cd3bb5c1f95b05bc2f24d",
+      "size": 4096,
+      "origin": {
+        "kind": "generated",
+        "script": "fresh-build/gen/make_tier4.py",
+        "seed": 20261223,
+        "desc": "empty/zero-to-4k:new"
+      }
+    },
+    "9499d889d8d6c266ba9a0871553a901e2cd82f8dd36f660d0fce2751a0e335fb": {
+      "sha256": "9499d889d8d6c266ba9a0871553a901e2cd82f8dd36f660d0fce2751a0e335fb",
+      "size": 64,
+      "origin": {
+        "kind": "generated",
+        "script": "fresh-build/gen/make_tier4.py",
+        "seed": 20261223,
+        "desc": "tiny/text-64b:base"
+      }
+    },
+    "d7316612b00f92f3b47989da88194d9d2eab68191a5fc8be344ca6930ee4c966": {
+      "sha256": "d7316612b00f92f3b47989da88194d9d2eab68191a5fc8be344ca6930ee4c966",
+      "size": 64,
+      "origin": {
+        "kind": "generated",
+        "script": "fresh-build/gen/make_tier4.py",
+        "seed": 20261223,
+        "desc": "tiny/text-64b:new"
+      }
+    },
+    "69483e87e6dd5b850277dd16d544c2c3a7282620ccab82b6c7cdd462f6d2ca61": {
+      "sha256": "69483e87e6dd5b850277dd16d544c2c3a7282620ccab82b6c7cdd462f6d2ca61",
+      "size": 128,
+      "origin": {
+        "kind": "generated",
+        "script": "fresh-build/gen/make_tier4.py",
+        "seed": 20261223,
+        "desc": "tiny/text-128b:base"
+      }
+    },
+    "b577271d966afc01442f46f37a64bdac80cca7fd50c17b8cf6641415fae495b6": {
+      "sha256": "b577271d966afc01442f46f37a64bdac80cca7fd50c17b8cf6641415fae495b6",
+      "size": 128,
+      "origin": {
+        "kind": "generated",
+        "script": "fresh-build/gen/make_tier4.py",
+        "seed": 20261223,
+        "desc": "tiny/text-128b:new"
+      }
+    },
+    "30c45dd87375d7570621e6326b22f59e9bc443ef277dbde3cd6d016f9b6e3484": {
+      "sha256": "30c45dd87375d7570621e6326b22f59e9bc443ef277dbde3cd6d016f9b6e3484",
+      "size": 256,
+      "origin": {
+        "kind": "generated",
+        "script": "fresh-build/gen/make_tier4.py",
+        "seed": 20261223,
+        "desc": "tiny/text-256b:base"
+      }
+    },
+    "0c22114c750ba2476691622ecbe592eb01392030d1aea92db018e2ae3907a2af": {
+      "sha256": "0c22114c750ba2476691622ecbe592eb01392030d1aea92db018e2ae3907a2af",
+      "size": 256,
+      "origin": {
+        "kind": "generated",
+        "script": "fresh-build/gen/make_tier4.py",
+        "seed": 20261223,
+        "desc": "tiny/text-256b:new"
+      }
+    },
+    "069a555d92f4c57587896c115cc8d8516979a00156588e283b84c335ae7e3c17": {
+      "sha256": "069a555d92f4c57587896c115cc8d8516979a00156588e283b84c335ae7e3c17",
+      "size": 512,
+      "origin": {
+        "kind": "generated",
+        "script": "fresh-build/gen/make_tier4.py",
+        "seed": 20261223,
+        "desc": "tiny/text-512b:base"
+      }
+    },
+    "ce9ae0e375886f07ae9c5c3337ff86b349aa56f97d4fce75a07651a5f591bff3": {
+      "sha256": "ce9ae0e375886f07ae9c5c3337ff86b349aa56f97d4fce75a07651a5f591bff3",
+      "size": 512,
+      "origin": {
+        "kind": "generated",
+        "script": "fresh-build/gen/make_tier4.py",
+        "seed": 20261223,
+        "desc": "tiny/text-512b:new"
+      }
+    },
+    "3c4f7f4cfc3d67b5deeed78f22249631fb494ff74378bd5f8bca94e918aebbe8": {
+      "sha256": "3c4f7f4cfc3d67b5deeed78f22249631fb494ff74378bd5f8bca94e918aebbe8",
+      "size": 768,
+      "origin": {
+        "kind": "generated",
+        "script": "fresh-build/gen/make_tier4.py",
+        "seed": 20261223,
+        "desc": "tiny/text-768b:base"
+      }
+    },
+    "3509aee76b622bef347240aa5d93ae34b527d0273230dff980b8df455d91e1a1": {
+      "sha256": "3509aee76b622bef347240aa5d93ae34b527d0273230dff980b8df455d91e1a1",
+      "size": 768,
+      "origin": {
+        "kind": "generated",
+        "script": "fresh-build/gen/make_tier4.py",
+        "seed": 20261223,
+        "desc": "tiny/text-768b:new"
+      }
+    },
+    "f7c7ee109591962f9d3bfcf463e9d48c427e4e2d44390bd4533c33d5770a4dcc": {
+      "sha256": "f7c7ee109591962f9d3bfcf463e9d48c427e4e2d44390bd4533c33d5770a4dcc",
+      "size": 1024,
+      "origin": {
+        "kind": "generated",
+        "script": "fresh-build/gen/make_tier4.py",
+        "seed": 20261223,
+        "desc": "tiny/text-1024b:base"
+      }
+    },
+    "bd3a69d7551bafefb3d3427fb209bbe6a772c807f60200ca675ba63e0948fa60": {
+      "sha256": "bd3a69d7551bafefb3d3427fb209bbe6a772c807f60200ca675ba63e0948fa60",
+      "size": 1024,
+      "origin": {
+        "kind": "generated",
+        "script": "fresh-build/gen/make_tier4.py",
+        "seed": 20261223,
+        "desc": "tiny/text-1024b:new"
+      }
+    },
+    "b59e4c3e8a1615ff05807d8377849758133347f4c48ac88ee49b5ba746938c91": {
+      "sha256": "b59e4c3e8a1615ff05807d8377849758133347f4c48ac88ee49b5ba746938c91",
+      "size": 1536,
+      "origin": {
+        "kind": "generated",
+        "script": "fresh-build/gen/make_tier4.py",
+        "seed": 20261223,
+        "desc": "tiny/text-1536b:base"
+      }
+    },
+    "c94cc87f57dcd9f1deb5b275edef956295942607a6ec2e08c26900ea60b58db0": {
+      "sha256": "c94cc87f57dcd9f1deb5b275edef956295942607a6ec2e08c26900ea60b58db0",
+      "size": 1536,
+      "origin": {
+        "kind": "generated",
+        "script": "fresh-build/gen/make_tier4.py",
+        "seed": 20261223,
+        "desc": "tiny/text-1536b:new"
+      }
+    },
+    "e1cfaf0141b9cd5a5e6e1816a7dd7789942433c4516d8bb7f4e085f6b8c4b6f8": {
+      "sha256": "e1cfaf0141b9cd5a5e6e1816a7dd7789942433c4516d8bb7f4e085f6b8c4b6f8",
+      "size": 2048,
+      "origin": {
+        "kind": "generated",
+        "script": "fresh-build/gen/make_tier4.py",
+        "seed": 20261223,
+        "desc": "tiny/text-2048b:base"
+      }
+    },
+    "dba44559100e2dda4ca0014f42df4ff32508367bc40d3baa9935e67f65eb3d83": {
+      "sha256": "dba44559100e2dda4ca0014f42df4ff32508367bc40d3baa9935e67f65eb3d83",
+      "size": 2048,
+      "origin": {
+        "kind": "generated",
+        "script": "fresh-build/gen/make_tier4.py",
+        "seed": 20261223,
+        "desc": "tiny/text-2048b:new"
+      }
+    },
+    "4a6b9771073c431b04ad64481efca61122f7f296a717b396f3aa0b3d361ee964": {
+      "sha256": "4a6b9771073c431b04ad64481efca61122f7f296a717b396f3aa0b3d361ee964",
+      "size": 3072,
+      "origin": {
+        "kind": "generated",
+        "script": "fresh-build/gen/make_tier4.py",
+        "seed": 20261223,
+        "desc": "tiny/text-3072b:base"
+      }
+    },
+    "960fbe4be895d92e175a4dacacf4fd9b51d1addf8e8d3303ce7407dc83f6ab0d": {
+      "sha256": "960fbe4be895d92e175a4dacacf4fd9b51d1addf8e8d3303ce7407dc83f6ab0d",
+      "size": 3072,
+      "origin": {
+        "kind": "generated",
+        "script": "fresh-build/gen/make_tier4.py",
+        "seed": 20261223,
+        "desc": "tiny/text-3072b:new"
+      }
+    },
+    "3692dea9e4cc1aa2382210bc4329b88b707044363255090eb8399665c084ea21": {
+      "sha256": "3692dea9e4cc1aa2382210bc4329b88b707044363255090eb8399665c084ea21",
+      "size": 4096,
+      "origin": {
+        "kind": "generated",
+        "script": "fresh-build/gen/make_tier4.py",
+        "seed": 20261223,
+        "desc": "tiny/text-4096b:base"
+      }
+    },
+    "673879050eff351df05dc90bb9ab2ed995fd5d75911cca3b591ba2d24deae2e7": {
+      "sha256": "673879050eff351df05dc90bb9ab2ed995fd5d75911cca3b591ba2d24deae2e7",
+      "size": 4096,
+      "origin": {
+        "kind": "generated",
+        "script": "fresh-build/gen/make_tier4.py",
+        "seed": 20261223,
+        "desc": "tiny/text-4096b:new"
+      }
+    },
+    "aa7b39469a36426f97b58a67441efcd1f8b3c3c51f49d8844e73ccbbc4b9c5cd": {
+      "sha256": "aa7b39469a36426f97b58a67441efcd1f8b3c3c51f49d8844e73ccbbc4b9c5cd",
+      "size": 1024,
+      "origin": {
+        "kind": "generated",
+        "script": "fresh-build/gen/make_tier4.py",
+        "seed": 20261223,
+        "desc": "edge/ident-1k:base"
+      }
+    },
+    "9a099a95758741fea126704fb6abbf31eec0bb21b4efcc44108fe950cefba9d2": {
+      "sha256": "9a099a95758741fea126704fb6abbf31eec0bb21b4efcc44108fe950cefba9d2",
+      "size": 1048576,
+      "origin": {
+        "kind": "generated",
+        "script": "fresh-build/gen/make_tier4.py",
+        "seed": 20261223,
+        "desc": "edge/ident-1m:base"
+      }
+    },
+    "4bcfa229281848268151a04aa3545ef89085a66cc437eebf0d31893ddf1d6ea2": {
+      "sha256": "4bcfa229281848268151a04aa3545ef89085a66cc437eebf0d31893ddf1d6ea2",
+      "size": 65536,
+      "origin": {
+        "kind": "generated",
+        "script": "fresh-build/gen/make_tier4.py",
+        "seed": 20261223,
+        "desc": "edge/edit1b-64k:base"
+      }
+    },
+    "6fbb725977adc5b573506eb85cec175fa7979f141700cc853747b0cb46bda9c3": {
+      "sha256": "6fbb725977adc5b573506eb85cec175fa7979f141700cc853747b0cb46bda9c3",
+      "size": 65536,
+      "origin": {
+        "kind": "generated",
+        "script": "fresh-build/gen/make_tier4.py",
+        "seed": 20261223,
+        "desc": "edge/edit1b-64k:new"
+      }
+    },
+    "b431b4ac0948dd8e74602b566661924491e9f1b3c8ccd722d8298b471a3d148f": {
+      "sha256": "b431b4ac0948dd8e74602b566661924491e9f1b3c8ccd722d8298b471a3d148f",
+      "size": 4194304,
+      "origin": {
+        "kind": "generated",
+        "script": "fresh-build/gen/make_tier4.py",
+        "seed": 20261223,
+        "desc": "edge/edit1b-4m:base"
+      }
+    },
+    "108924b0ffd360040a10117e53a1abcb3cbd012d5979698ce8084189f89e1dea": {
+      "sha256": "108924b0ffd360040a10117e53a1abcb3cbd012d5979698ce8084189f89e1dea",
+      "size": 4194304,
+      "origin": {
+        "kind": "generated",
+        "script": "fresh-build/gen/make_tier4.py",
+        "seed": 20261223,
+        "desc": "edge/edit1b-4m:new"
+      }
+    },
+    "11f624752443122c36dcd4798c9190ea15a2571e28f56f9288d9842c6b9b308c": {
+      "sha256": "11f624752443122c36dcd4798c9190ea15a2571e28f56f9288d9842c6b9b308c",
+      "size": 52428800,
+      "origin": {
+        "kind": "generated",
+        "script": "fresh-build/gen/make_tier4.py",
+        "seed": 20261223,
+        "desc": "edge/edit1b-50m:base"
+      }
+    },
+    "080130f5f16c57a9a4f5a5689ec519566b3c72dac3ea02272769b81750dba5fe": {
+      "sha256": "080130f5f16c57a9a4f5a5689ec519566b3c72dac3ea02272769b81750dba5fe",
+      "size": 52428800,
+      "origin": {
+        "kind": "generated",
+        "script": "fresh-build/gen/make_tier4.py",
+        "seed": 20261223,
+        "desc": "edge/edit1b-50m:new"
+      }
+    },
+    "5880c691867e36ed4874fe28519247f20da83a75637fc96272e979a816985e43": {
+      "sha256": "5880c691867e36ed4874fe28519247f20da83a75637fc96272e979a816985e43",
+      "size": 1048576,
+      "origin": {
+        "kind": "generated",
+        "script": "fresh-build/gen/make_tier4.py",
+        "seed": 20261223,
+        "desc": "negative/random-1m:base"
+      }
+    },
+    "a7e45b9bb5d31f4aa9a42498cbf2c0cdea3c044150996b924e1b2a62ad8aa8d0": {
+      "sha256": "a7e45b9bb5d31f4aa9a42498cbf2c0cdea3c044150996b924e1b2a62ad8aa8d0",
+      "size": 1048576,
+      "origin": {
+        "kind": "generated",
+        "script": "fresh-build/gen/make_tier4.py",
+        "seed": 20261223,
+        "desc": "negative/random-1m:new"
+      }
+    },
+    "20821a5a45e9991e3dd1a0465e442207c13aefe87fa50c2580448463f9ef4831": {
+      "sha256": "20821a5a45e9991e3dd1a0465e442207c13aefe87fa50c2580448463f9ef4831",
+      "size": 16777216,
+      "origin": {
+        "kind": "generated",
+        "script": "fresh-build/gen/make_tier4.py",
+        "seed": 20261223,
+        "desc": "negative/random-16m:base"
+      }
+    },
+    "d1e8960cb081b92318f5936093b9073c3929d6564e8b9bc8b2616f43c8830fe0": {
+      "sha256": "d1e8960cb081b92318f5936093b9073c3929d6564e8b9bc8b2616f43c8830fe0",
+      "size": 16777216,
+      "origin": {
+        "kind": "generated",
+        "script": "fresh-build/gen/make_tier4.py",
+        "seed": 20261223,
+        "desc": "negative/random-16m:new"
+      }
+    },
+    "0226dec5e943db062cc2c6b85cb732073644b666829027bbf293c1d0b02a3e94": {
+      "sha256": "0226dec5e943db062cc2c6b85cb732073644b666829027bbf293c1d0b02a3e94",
+      "size": 1048576,
+      "origin": {
+        "kind": "generated",
+        "script": "fresh-build/gen/make_tier4.py",
+        "seed": 20261223,
+        "desc": "negative/unrelated-text-1m:base"
+      }
+    },
+    "b0f99bf6ba47ac3969a375bd1105522520229bb19e163295cd41739715ac2c73": {
+      "sha256": "b0f99bf6ba47ac3969a375bd1105522520229bb19e163295cd41739715ac2c73",
+      "size": 1048576,
+      "origin": {
+        "kind": "generated",
+        "script": "fresh-build/gen/make_tier4.py",
+        "seed": 20261223,
+        "desc": "negative/unrelated-text-1m:new"
+      }
+    },
+    "bee19ab8ce151b123a7e375feb04f38d0334f89edaadcf8cda6ea47a6385105c": {
+      "sha256": "bee19ab8ce151b123a7e375feb04f38d0334f89edaadcf8cda6ea47a6385105c",
+      "size": 8388608,
+      "origin": {
+        "kind": "generated",
+        "script": "fresh-build/gen/make_tier4.py",
+        "seed": 20261223,
+        "desc": "negative/unrelated-bin-8m:base"
+      }
+    },
+    "85bc4604bbf514a53d05712c14a521881a41188ded261ad9de8e104e3f1c01ec": {
+      "sha256": "85bc4604bbf514a53d05712c14a521881a41188ded261ad9de8e104e3f1c01ec",
+      "size": 8388608,
+      "origin": {
+        "kind": "generated",
+        "script": "fresh-build/gen/make_tier4.py",
+        "seed": 20261223,
+        "desc": "negative/unrelated-bin-8m:new"
+      }
+    },
+    "aab9aaeb33b56deb17e765f26f071a64eab7b745bee72dccf39ef93ae70383e7": {
+      "sha256": "aab9aaeb33b56deb17e765f26f071a64eab7b745bee72dccf39ef93ae70383e7",
+      "size": 2097152,
+      "origin": {
+        "kind": "generated",
+        "script": "fresh-build/gen/make_tier4.py",
+        "seed": 20261223,
+        "desc": "negative/incomp-jpeg-like-2m:base"
+      }
+    },
+    "5fd25fb379440eabd2899810ed3906d235538f299efd155d9df52decee2cc3fe": {
+      "sha256": "5fd25fb379440eabd2899810ed3906d235538f299efd155d9df52decee2cc3fe",
+      "size": 2097152,
+      "origin": {
+        "kind": "generated",
+        "script": "fresh-build/gen/make_tier4.py",
+        "seed": 20261223,
+        "desc": "negative/incomp-jpeg-like-2m:new"
+      }
+    },
+    "7046d15087a9a39036fdf5d9a9f48b64786804735fd901460d44232989458663": {
+      "sha256": "7046d15087a9a39036fdf5d9a9f48b64786804735fd901460d44232989458663",
+      "size": 12582912,
+      "origin": {
+        "kind": "generated",
+        "script": "fresh-build/gen/make_tier4.py",
+        "seed": 20261223,
+        "desc": "negative/incomp-mp4-like-12m:base"
+      }
+    },
+    "eadb32d6039286212d46df682bd6b966007e33290aac4d4a06dacee24ebdeece": {
+      "sha256": "eadb32d6039286212d46df682bd6b966007e33290aac4d4a06dacee24ebdeece",
+      "size": 12582912,
+      "origin": {
+        "kind": "generated",
+        "script": "fresh-build/gen/make_tier4.py",
+        "seed": 20261223,
+        "desc": "negative/incomp-mp4-like-12m:new"
+      }
+    },
+    "879240a7633d63ec6dd5d315c19a775af799da1ac6d1351a3c8202e5302ae437": {
+      "sha256": "879240a7633d63ec6dd5d315c19a775af799da1ac6d1351a3c8202e5302ae437",
+      "size": 52428800,
+      "origin": {
+        "kind": "generated",
+        "script": "fresh-build/gen/make_tier4.py",
+        "seed": 20261223,
+        "desc": "shift/prepend-10m-to-50m:base"
+      }
+    },
+    "e178bcd85fa23a34cd9ab811391872dc7f0fd18714ee40df2285722c2656a898": {
+      "sha256": "e178bcd85fa23a34cd9ab811391872dc7f0fd18714ee40df2285722c2656a898",
+      "size": 62914560,
+      "origin": {
+        "kind": "generated",
+        "script": "fresh-build/gen/make_tier4.py",
+        "seed": 20261223,
+        "desc": "shift/prepend-10m-to-50m:new"
+      }
+    },
+    "16d9e684208ebac2aaf83d9e729ee48f987cb732dac5afaee5d24039df751448": {
+      "sha256": "16d9e684208ebac2aaf83d9e729ee48f987cb732dac5afaee5d24039df751448",
+      "size": 67108864,
+      "origin": {
+        "kind": "generated",
+        "script": "fresh-build/gen/make_tier4.py",
+        "seed": 20261223,
+        "desc": "shift/shuffle-16x4m:base"
+      }
+    },
+    "34815193d4998e848b129afa144059dece6c917194ebed02ad4994cecbb0df40": {
+      "sha256": "34815193d4998e848b129afa144059dece6c917194ebed02ad4994cecbb0df40",
+      "size": 67108864,
+      "origin": {
+        "kind": "generated",
+        "script": "fresh-build/gen/make_tier4.py",
+        "seed": 20261223,
+        "desc": "shift/shuffle-16x4m:new"
+      }
+    },
+    "b40a622f27f70cbbe03ebc6a0500eea36f16db5637bc035c3426ef4b99f67de0": {
+      "sha256": "b40a622f27f70cbbe03ebc6a0500eea36f16db5637bc035c3426ef4b99f67de0",
+      "size": 2097152,
+      "origin": {
+        "kind": "generated",
+        "script": "fresh-build/gen/make_tier4.py",
+        "seed": 20261223,
+        "desc": "churn/text-60pct-2m:base"
+      }
+    },
+    "55c99633632f0f10e9ca797e55449598a387d49250ed4b8d3aa53c5484b05873": {
+      "sha256": "55c99633632f0f10e9ca797e55449598a387d49250ed4b8d3aa53c5484b05873",
+      "size": 2746517,
+      "origin": {
+        "kind": "generated",
+        "script": "fresh-build/gen/make_tier4.py",
+        "seed": 20261223,
+        "desc": "churn/text-60pct-2m:new"
+      }
+    },
+    "d514d3b6360709f3b93cace2c048eca94b375af6bffdfcc17a643f35464e6f53": {
+      "sha256": "d514d3b6360709f3b93cace2c048eca94b375af6bffdfcc17a643f35464e6f53",
+      "size": 2966715,
+      "origin": {
+        "kind": "generated",
+        "script": "fresh-build/gen/make_tier4.py",
+        "seed": 20261223,
+        "desc": "churn/text-80pct-2m:new"
+      }
+    },
+    "ece8b02d6807608ccfca496349847640d8b1191aaa2eb62949adee8bab5a1ba3": {
+      "sha256": "ece8b02d6807608ccfca496349847640d8b1191aaa2eb62949adee8bab5a1ba3",
+      "size": 8388608,
+      "origin": {
+        "kind": "generated",
+        "script": "fresh-build/gen/make_tier4.py",
+        "seed": 20261223,
+        "desc": "churn/bin-65pct-8m:base"
+      }
+    },
+    "459c188fe656f9c92c8a1e4c28a40c8e3c585364c5f93ced024fd14688a1af05": {
+      "sha256": "459c188fe656f9c92c8a1e4c28a40c8e3c585364c5f93ced024fd14688a1af05",
+      "size": 8388608,
+      "origin": {
+        "kind": "generated",
+        "script": "fresh-build/gen/make_tier4.py",
+        "seed": 20261223,
+        "desc": "churn/bin-65pct-8m:new"
+      }
+    },
+    "73e7d439f4322ae0d3b4ddd5687c5e92a800b858b3a827a174e7d069f5e64eb1": {
+      "sha256": "73e7d439f4322ae0d3b4ddd5687c5e92a800b858b3a827a174e7d069f5e64eb1",
+      "size": 8388608,
+      "origin": {
+        "kind": "generated",
+        "script": "fresh-build/gen/make_tier4.py",
+        "seed": 20261223,
+        "desc": "churn/bin-80pct-8m:new"
+      }
+    }
+  },
+  "cases": [
+    {
+      "case": "startup/one-byte-identical",
+      "split": "stress",
+      "versions": [
+        [
+          "0",
+          "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd"
+        ],
+        [
+          "1",
+          "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd"
+        ]
+      ],
+      "meta": {
+        "role": "startup_floor",
+        "identical": true,
+        "sensitivity": true
+      }
+    },
+    {
+      "case": "startup/one-byte-edit",
+      "split": "stress",
+      "versions": [
+        [
+          "0",
+          "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd"
+        ],
+        [
+          "1",
+          "df7e70e5021544f4834bbee64a9e3789febc4be81470df629cad6ddb03320a5c"
+        ]
+      ],
+      "meta": {
+        "role": "startup_floor",
+        "sensitivity": true
+      }
+    },
+    {
+      "case": "empty/zero-to-4k",
+      "split": "stress",
+      "versions": [
+        [
+          "0",
+          "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        ],
+        [
+          "1",
+          "1ee030ed87ff579886c9359fd30acaec207904c0698cd3bb5c1f95b05bc2f24d"
+        ]
+      ],
+      "meta": {
+        "role": "empty_base"
+      }
+    },
+    {
+      "case": "empty/4k-to-zero",
+      "split": "stress",
+      "versions": [
+        [
+          "0",
+          "1ee030ed87ff579886c9359fd30acaec207904c0698cd3bb5c1f95b05bc2f24d"
+        ],
+        [
+          "1",
+          "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        ]
+      ],
+      "meta": {
+        "role": "empty_target",
+        "exclude_from_geomean": true
+      }
+    },
+    {
+      "case": "tiny/text-64b",
+      "split": "stress",
+      "versions": [
+        [
+          "0",
+          "9499d889d8d6c266ba9a0871553a901e2cd82f8dd36f660d0fce2751a0e335fb"
+        ],
+        [
+          "1",
+          "d7316612b00f92f3b47989da88194d9d2eab68191a5fc8be344ca6930ee4c966"
+        ]
+      ],
+      "meta": {
+        "role": "tiny",
+        "sensitivity": false
+      }
+    },
+    {
+      "case": "tiny/text-128b",
+      "split": "stress",
+      "versions": [
+        [
+          "0",
+          "69483e87e6dd5b850277dd16d544c2c3a7282620ccab82b6c7cdd462f6d2ca61"
+        ],
+        [
+          "1",
+          "b577271d966afc01442f46f37a64bdac80cca7fd50c17b8cf6641415fae495b6"
+        ]
+      ],
+      "meta": {
+        "role": "tiny",
+        "sensitivity": false
+      }
+    },
+    {
+      "case": "tiny/text-256b",
+      "split": "stress",
+      "versions": [
+        [
+          "0",
+          "30c45dd87375d7570621e6326b22f59e9bc443ef277dbde3cd6d016f9b6e3484"
+        ],
+        [
+          "1",
+          "0c22114c750ba2476691622ecbe592eb01392030d1aea92db018e2ae3907a2af"
+        ]
+      ],
+      "meta": {
+        "role": "tiny",
+        "sensitivity": false
+      }
+    },
+    {
+      "case": "tiny/text-512b",
+      "split": "stress",
+      "versions": [
+        [
+          "0",
+          "069a555d92f4c57587896c115cc8d8516979a00156588e283b84c335ae7e3c17"
+        ],
+        [
+          "1",
+          "ce9ae0e375886f07ae9c5c3337ff86b349aa56f97d4fce75a07651a5f591bff3"
+        ]
+      ],
+      "meta": {
+        "role": "tiny",
+        "sensitivity": false
+      }
+    },
+    {
+      "case": "tiny/text-768b",
+      "split": "stress",
+      "versions": [
+        [
+          "0",
+          "3c4f7f4cfc3d67b5deeed78f22249631fb494ff74378bd5f8bca94e918aebbe8"
+        ],
+        [
+          "1",
+          "3509aee76b622bef347240aa5d93ae34b527d0273230dff980b8df455d91e1a1"
+        ]
+      ],
+      "meta": {
+        "role": "tiny",
+        "sensitivity": false
+      }
+    },
+    {
+      "case": "tiny/text-1024b",
+      "split": "stress",
+      "versions": [
+        [
+          "0",
+          "f7c7ee109591962f9d3bfcf463e9d48c427e4e2d44390bd4533c33d5770a4dcc"
+        ],
+        [
+          "1",
+          "bd3a69d7551bafefb3d3427fb209bbe6a772c807f60200ca675ba63e0948fa60"
+        ]
+      ],
+      "meta": {
+        "role": "tiny",
+        "sensitivity": true
+      }
+    },
+    {
+      "case": "tiny/text-1536b",
+      "split": "stress",
+      "versions": [
+        [
+          "0",
+          "b59e4c3e8a1615ff05807d8377849758133347f4c48ac88ee49b5ba746938c91"
+        ],
+        [
+          "1",
+          "c94cc87f57dcd9f1deb5b275edef956295942607a6ec2e08c26900ea60b58db0"
+        ]
+      ],
+      "meta": {
+        "role": "tiny",
+        "sensitivity": false
+      }
+    },
+    {
+      "case": "tiny/text-2048b",
+      "split": "stress",
+      "versions": [
+        [
+          "0",
+          "e1cfaf0141b9cd5a5e6e1816a7dd7789942433c4516d8bb7f4e085f6b8c4b6f8"
+        ],
+        [
+          "1",
+          "dba44559100e2dda4ca0014f42df4ff32508367bc40d3baa9935e67f65eb3d83"
+        ]
+      ],
+      "meta": {
+        "role": "tiny",
+        "sensitivity": false
+      }
+    },
+    {
+      "case": "tiny/text-3072b",
+      "split": "stress",
+      "versions": [
+        [
+          "0",
+          "4a6b9771073c431b04ad64481efca61122f7f296a717b396f3aa0b3d361ee964"
+        ],
+        [
+          "1",
+          "960fbe4be895d92e175a4dacacf4fd9b51d1addf8e8d3303ce7407dc83f6ab0d"
+        ]
+      ],
+      "meta": {
+        "role": "tiny",
+        "sensitivity": false
+      }
+    },
+    {
+      "case": "tiny/text-4096b",
+      "split": "stress",
+      "versions": [
+        [
+          "0",
+          "3692dea9e4cc1aa2382210bc4329b88b707044363255090eb8399665c084ea21"
+        ],
+        [
+          "1",
+          "673879050eff351df05dc90bb9ab2ed995fd5d75911cca3b591ba2d24deae2e7"
+        ]
+      ],
+      "meta": {
+        "role": "tiny",
+        "sensitivity": false
+      }
+    },
+    {
+      "case": "edge/ident-1k",
+      "split": "stress",
+      "versions": [
+        [
+          "0",
+          "aa7b39469a36426f97b58a67441efcd1f8b3c3c51f49d8844e73ccbbc4b9c5cd"
+        ],
+        [
+          "1",
+          "aa7b39469a36426f97b58a67441efcd1f8b3c3c51f49d8844e73ccbbc4b9c5cd"
+        ]
+      ],
+      "meta": {
+        "role": "identical",
+        "sensitivity": false
+      }
+    },
+    {
+      "case": "edge/ident-1m",
+      "split": "stress",
+      "versions": [
+        [
+          "0",
+          "9a099a95758741fea126704fb6abbf31eec0bb21b4efcc44108fe950cefba9d2"
+        ],
+        [
+          "1",
+          "9a099a95758741fea126704fb6abbf31eec0bb21b4efcc44108fe950cefba9d2"
+        ]
+      ],
+      "meta": {
+        "role": "identical",
+        "sensitivity": true
+      }
+    },
+    {
+      "case": "edge/edit1b-64k",
+      "split": "stress",
+      "versions": [
+        [
+          "0",
+          "4bcfa229281848268151a04aa3545ef89085a66cc437eebf0d31893ddf1d6ea2"
+        ],
+        [
+          "1",
+          "6fbb725977adc5b573506eb85cec175fa7979f141700cc853747b0cb46bda9c3"
+        ]
+      ],
+      "meta": {
+        "role": "one_byte_edit",
+        "sensitivity": false
+      }
+    },
+    {
+      "case": "edge/edit1b-4m",
+      "split": "stress",
+      "versions": [
+        [
+          "0",
+          "b431b4ac0948dd8e74602b566661924491e9f1b3c8ccd722d8298b471a3d148f"
+        ],
+        [
+          "1",
+          "108924b0ffd360040a10117e53a1abcb3cbd012d5979698ce8084189f89e1dea"
+        ]
+      ],
+      "meta": {
+        "role": "one_byte_edit",
+        "sensitivity": true
+      }
+    },
+    {
+      "case": "edge/edit1b-50m",
+      "split": "stress",
+      "versions": [
+        [
+          "0",
+          "11f624752443122c36dcd4798c9190ea15a2571e28f56f9288d9842c6b9b308c"
+        ],
+        [
+          "1",
+          "080130f5f16c57a9a4f5a5689ec519566b3c72dac3ea02272769b81750dba5fe"
+        ]
+      ],
+      "meta": {
+        "role": "one_byte_edit",
+        "sensitivity": false
+      }
+    },
+    {
+      "case": "negative/random-1m",
+      "split": "stress",
+      "versions": [
+        [
+          "0",
+          "5880c691867e36ed4874fe28519247f20da83a75637fc96272e979a816985e43"
+        ],
+        [
+          "1",
+          "a7e45b9bb5d31f4aa9a42498cbf2c0cdea3c044150996b924e1b2a62ad8aa8d0"
+        ]
+      ],
+      "meta": {
+        "role": "incompressible"
+      }
+    },
+    {
+      "case": "negative/random-16m",
+      "split": "stress",
+      "versions": [
+        [
+          "0",
+          "20821a5a45e9991e3dd1a0465e442207c13aefe87fa50c2580448463f9ef4831"
+        ],
+        [
+          "1",
+          "d1e8960cb081b92318f5936093b9073c3929d6564e8b9bc8b2616f43c8830fe0"
+        ]
+      ],
+      "meta": {
+        "role": "incompressible",
+        "sensitivity": true
+      }
+    },
+    {
+      "case": "negative/unrelated-text-1m",
+      "split": "stress",
+      "versions": [
+        [
+          "0",
+          "0226dec5e943db062cc2c6b85cb732073644b666829027bbf293c1d0b02a3e94"
+        ],
+        [
+          "1",
+          "b0f99bf6ba47ac3969a375bd1105522520229bb19e163295cd41739715ac2c73"
+        ]
+      ],
+      "meta": {
+        "role": "unrelated"
+      }
+    },
+    {
+      "case": "negative/unrelated-bin-8m",
+      "split": "stress",
+      "versions": [
+        [
+          "0",
+          "bee19ab8ce151b123a7e375feb04f38d0334f89edaadcf8cda6ea47a6385105c"
+        ],
+        [
+          "1",
+          "85bc4604bbf514a53d05712c14a521881a41188ded261ad9de8e104e3f1c01ec"
+        ]
+      ],
+      "meta": {
+        "role": "unrelated"
+      }
+    },
+    {
+      "case": "negative/incomp-jpeg-like-2m",
+      "split": "stress",
+      "versions": [
+        [
+          "0",
+          "aab9aaeb33b56deb17e765f26f071a64eab7b745bee72dccf39ef93ae70383e7"
+        ],
+        [
+          "1",
+          "5fd25fb379440eabd2899810ed3906d235538f299efd155d9df52decee2cc3fe"
+        ]
+      ],
+      "meta": {
+        "role": "incompressible_media"
+      }
+    },
+    {
+      "case": "negative/incomp-mp4-like-12m",
+      "split": "stress",
+      "versions": [
+        [
+          "0",
+          "7046d15087a9a39036fdf5d9a9f48b64786804735fd901460d44232989458663"
+        ],
+        [
+          "1",
+          "eadb32d6039286212d46df682bd6b966007e33290aac4d4a06dacee24ebdeece"
+        ]
+      ],
+      "meta": {
+        "role": "incompressible_media"
+      }
+    },
+    {
+      "case": "shift/prepend-10m-to-50m",
+      "split": "stress",
+      "versions": [
+        [
+          "0",
+          "879240a7633d63ec6dd5d315c19a775af799da1ac6d1351a3c8202e5302ae437"
+        ],
+        [
+          "1",
+          "e178bcd85fa23a34cd9ab811391872dc7f0fd18714ee40df2285722c2656a898"
+        ]
+      ],
+      "meta": {
+        "role": "block_shift"
+      }
+    },
+    {
+      "case": "shift/shuffle-16x4m",
+      "split": "stress",
+      "versions": [
+        [
+          "0",
+          "16d9e684208ebac2aaf83d9e729ee48f987cb732dac5afaee5d24039df751448"
+        ],
+        [
+          "1",
+          "34815193d4998e848b129afa144059dece6c917194ebed02ad4994cecbb0df40"
+        ]
+      ],
+      "meta": {
+        "role": "block_reorder"
+      }
+    },
+    {
+      "case": "churn/text-60pct-2m",
+      "split": "stress",
+      "versions": [
+        [
+          "0",
+          "b40a622f27f70cbbe03ebc6a0500eea36f16db5637bc035c3426ef4b99f67de0"
+        ],
+        [
+          "1",
+          "55c99633632f0f10e9ca797e55449598a387d49250ed4b8d3aa53c5484b05873"
+        ]
+      ],
+      "meta": {
+        "role": "high_churn"
+      }
+    },
+    {
+      "case": "churn/text-80pct-2m",
+      "split": "stress",
+      "versions": [
+        [
+          "0",
+          "b40a622f27f70cbbe03ebc6a0500eea36f16db5637bc035c3426ef4b99f67de0"
+        ],
+        [
+          "1",
+          "d514d3b6360709f3b93cace2c048eca94b375af6bffdfcc17a643f35464e6f53"
+        ]
+      ],
+      "meta": {
+        "role": "high_churn"
+      }
+    },
+    {
+      "case": "churn/bin-65pct-8m",
+      "split": "stress",
+      "versions": [
+        [
+          "0",
+          "ece8b02d6807608ccfca496349847640d8b1191aaa2eb62949adee8bab5a1ba3"
+        ],
+        [
+          "1",
+          "459c188fe656f9c92c8a1e4c28a40c8e3c585364c5f93ced024fd14688a1af05"
+        ]
+      ],
+      "meta": {
+        "role": "high_churn"
+      }
+    },
+    {
+      "case": "churn/bin-80pct-8m",
+      "split": "stress",
+      "versions": [
+        [
+          "0",
+          "ece8b02d6807608ccfca496349847640d8b1191aaa2eb62949adee8bab5a1ba3"
+        ],
+        [
+          "1",
+          "73e7d439f4322ae0d3b4ddd5687c5e92a800b858b3a827a174e7d069f5e64eb1"
+        ]
+      ],
+      "meta": {
+        "role": "high_churn"
+      }
+    }
+  ]
+}

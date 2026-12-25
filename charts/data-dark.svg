@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 462" width="920" height="462" role="img" aria-label="Data files: patch size against time" font-family="system-ui, -apple-system, &#x27;Segoe UI&#x27;, Roboto, &#x27;Helvetica Neue&#x27;, Arial, sans-serif"><title>Data files: patch size against time</title><desc>The numbers are in the table below the chart in RESULTS.md.</desc><rect width="920" height="462" fill="#0d1117"/>
+<text x="24.0" y="30.0" font-size="18" fill="#efefef" text-anchor="start" font-weight="600">Data files</text>
+<text x="24.0" y="50.0" font-size="12" fill="#a3a3a3" text-anchor="start" font-weight="400">Average per file, one core. Patch size is a share of the new file. Down is smaller, left is faster. The table has all settings.</text>
+<text x="64.0" y="90.0" font-size="14" fill="#efefef" text-anchor="start" font-weight="600">Making the patch</text>
+<line x1="170.4" y1="104.0" x2="170.4" y2="404.0" stroke="#262c34" stroke-width="1"/>
+<text x="170.4" y="421.0" font-size="11" fill="#a3a3a3" text-anchor="middle" font-weight="400">10 ms</text>
+<line x1="308.8" y1="104.0" x2="308.8" y2="404.0" stroke="#262c34" stroke-width="1"/>
+<text x="308.8" y="421.0" font-size="11" fill="#a3a3a3" text-anchor="middle" font-weight="400">100 ms</text>
+<line x1="447.2" y1="104.0" x2="447.2" y2="404.0" stroke="#262c34" stroke-width="1"/>
+<text x="447.2" y="421.0" font-size="11" fill="#a3a3a3" text-anchor="middle" font-weight="400">1 s</text>
+<line x1="64.0" y1="404.0" x2="452.0" y2="404.0" stroke="#262c34" stroke-width="1"/>
+<text x="57.0" y="408.0" font-size="11" fill="#a3a3a3" text-anchor="end" font-weight="400">0%</text>
+<line x1="64.0" y1="322.8" x2="452.0" y2="322.8" stroke="#262c34" stroke-width="1"/>
+<text x="57.0" y="326.8" font-size="11" fill="#a3a3a3" text-anchor="end" font-weight="400">1%</text>
+<line x1="64.0" y1="241.7" x2="452.0" y2="241.7" stroke="#262c34" stroke-width="1"/>
+<text x="57.0" y="245.7" font-size="11" fill="#a3a3a3" text-anchor="end" font-weight="400">2%</text>
+<line x1="64.0" y1="160.5" x2="452.0" y2="160.5" stroke="#262c34" stroke-width="1"/>
+<text x="57.0" y="164.5" font-size="11" fill="#a3a3a3" text-anchor="end" font-weight="400">3%</text>
+<line x1="64.0" y1="404.0" x2="452.0" y2="404.0" stroke="#4a525c" stroke-width="1"/>
+<text x="258.0" y="440.0" font-size="12" fill="#a3a3a3" text-anchor="middle" font-weight="400">Time per file</text>
+<text x="57.0" y="90.0" font-size="11" fill="#a3a3a3" text-anchor="end" font-weight="400">Patch size</text>
+<polyline points="88.4,170.7 142.1,209.1 333.4,242.6" fill="none" stroke="#8d949e" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="130.0,156.0 258.3,196.1" fill="none" stroke="#8d949e" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="124.1,126.2 146.6,212.6 261.7,247.7 263.8,253.0 325.6,268.8 345.9,272.6 413.4,274.9" fill="none" stroke="#338ced" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="84.3,166.7 92.4,166.7 92.4,174.8 84.3,174.8" fill="#8d949e" stroke="#0d1117" stroke-width="2" paint-order="stroke"/>
+<polygon points="138.1,205.1 146.2,205.1 146.2,213.2 138.1,213.2" fill="#8d949e" stroke="#0d1117" stroke-width="2" paint-order="stroke"/>
+<polygon points="329.4,238.5 337.5,238.5 337.5,246.6 329.4,246.6" fill="#8d949e" stroke="#0d1117" stroke-width="2" paint-order="stroke"/>
+<polygon points="130.0,150.2 135.8,156.0 130.0,161.9 124.1,156.0" fill="#8d949e" stroke="#0d1117" stroke-width="2" paint-order="stroke"/>
+<polygon points="258.3,190.3 264.2,196.1 258.3,202.0 252.5,196.1" fill="#8d949e" stroke="#0d1117" stroke-width="2" paint-order="stroke"/>
+<polygon points="369.4,243.5 374.6,253.0 364.3,253.0" fill="#8d949e" stroke="#0d1117" stroke-width="2" paint-order="stroke"/>
+<polygon points="159.5,168.5 164.7,159.1 154.4,159.1" fill="#8d949e" stroke="#0d1117" stroke-width="2" paint-order="stroke"/>
+<path d="M313.8,162.3L322.8,171.3M313.8,171.3L322.8,162.3" stroke="#8d949e" stroke-width="2.5" fill="none"/>
+<circle cx="124.1" cy="126.2" r="5.5" fill="#338ced" stroke="#0d1117" stroke-width="2" paint-order="stroke"/>
+<circle cx="146.6" cy="212.6" r="5.5" fill="#338ced" stroke="#0d1117" stroke-width="2" paint-order="stroke"/>
+<circle cx="261.7" cy="247.7" r="5.5" fill="#338ced" stroke="#0d1117" stroke-width="2" paint-order="stroke"/>
+<circle cx="263.8" cy="253.0" r="5.5" fill="#338ced" stroke="#0d1117" stroke-width="2" paint-order="stroke"/>
+<circle cx="325.6" cy="268.8" r="5.5" fill="#338ced" stroke="#0d1117" stroke-width="2" paint-order="stroke"/>
+<circle cx="345.9" cy="272.6" r="5.5" fill="#338ced" stroke="#0d1117" stroke-width="2" paint-order="stroke"/>
+<circle cx="413.4" cy="274.9" r="5.5" fill="#338ced" stroke="#0d1117" stroke-width="2" paint-order="stroke"/>
+<text x="133.1" y="130.2" font-size="11.5" fill="#efefef" text-anchor="start" font-weight="600">-0</text>
+<text x="133.6" y="216.6" font-size="11.5" fill="#efefef" text-anchor="end" font-weight="600">-1</text>
+<text x="274.7" y="251.7" font-size="11.5" fill="#efefef" text-anchor="start" font-weight="600">-2</text>
+<text x="250.8" y="257.0" font-size="11.5" fill="#efefef" text-anchor="end" font-weight="600">-3</text>
+<text x="325.6" y="287.6" font-size="11.5" fill="#efefef" text-anchor="middle" font-weight="600">-4</text>
+<text x="345.9" y="260.9" font-size="11.5" fill="#efefef" text-anchor="middle" font-weight="600">-5</text>
+<text x="422.4" y="278.9" font-size="11.5" fill="#efefef" text-anchor="start" font-weight="600">-6</text>
+<text x="327.3" y="170.5" font-size="10.5" fill="#a3a3a3" text-anchor="start" font-weight="400">bsdiff</text>
+<text x="169.3" y="155.3" font-size="10.5" fill="#a3a3a3" text-anchor="start" font-weight="400">xdelta3 default</text>
+<text x="378.4" y="252.6" font-size="10.5" fill="#a3a3a3" text-anchor="start" font-weight="400">brotli -q11</text>
+<line x1="130.0" y1="156.0" x2="148.7" y2="137.0" stroke="#4a525c" stroke-width="1"/>
+<text x="148.7" y="141.0" font-size="10.5" fill="#a3a3a3" text-anchor="start" font-weight="400">hdiffz fast</text>
+<text x="267.3" y="199.8" font-size="10.5" fill="#a3a3a3" text-anchor="start" font-weight="400">hdiffz max</text>
+<text x="88.4" y="159.0" font-size="10.5" fill="#a3a3a3" text-anchor="middle" font-weight="400">zstd -3</text>
+<text x="151.9" y="201.3" font-size="10.5" fill="#a3a3a3" text-anchor="start" font-weight="400">zstd -9</text>
+<text x="333.4" y="230.9" font-size="10.5" fill="#a3a3a3" text-anchor="middle" font-weight="400">zstd -19</text>
+<text x="508.0" y="90.0" font-size="14" fill="#efefef" text-anchor="start" font-weight="600">Applying the patch</text>
+<line x1="586.9" y1="104.0" x2="586.9" y2="404.0" stroke="#262c34" stroke-width="1"/>
+<text x="586.9" y="421.0" font-size="11" fill="#a3a3a3" text-anchor="middle" font-weight="400">1 ms</text>
+<line x1="864.4" y1="104.0" x2="864.4" y2="404.0" stroke="#262c34" stroke-width="1"/>
+<text x="864.4" y="421.0" font-size="11" fill="#a3a3a3" text-anchor="middle" font-weight="400">10 ms</text>
+<line x1="508.0" y1="404.0" x2="896.0" y2="404.0" stroke="#262c34" stroke-width="1"/>
+<text x="501.0" y="408.0" font-size="11" fill="#a3a3a3" text-anchor="end" font-weight="400">0%</text>
+<line x1="508.0" y1="322.8" x2="896.0" y2="322.8" stroke="#262c34" stroke-width="1"/>
+<text x="501.0" y="326.8" font-size="11" fill="#a3a3a3" text-anchor="end" font-weight="400">1%</text>
+<line x1="508.0" y1="241.7" x2="896.0" y2="241.7" stroke="#262c34" stroke-width="1"/>
+<text x="501.0" y="245.7" font-size="11" fill="#a3a3a3" text-anchor="end" font-weight="400">2%</text>
+<line x1="508.0" y1="160.5" x2="896.0" y2="160.5" stroke="#262c34" stroke-width="1"/>
+<text x="501.0" y="164.5" font-size="11" fill="#a3a3a3" text-anchor="end" font-weight="400">3%</text>
+<line x1="508.0" y1="404.0" x2="896.0" y2="404.0" stroke="#4a525c" stroke-width="1"/>
+<text x="702.0" y="440.0" font-size="12" fill="#a3a3a3" text-anchor="middle" font-weight="400">Time per file</text>
+<text x="501.0" y="90.0" font-size="11" fill="#a3a3a3" text-anchor="end" font-weight="400">Patch size</text>
+<polyline points="596.0,170.7 594.6,209.1 600.5,242.6" fill="none" stroke="#8d949e" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="571.2,156.0 574.7,196.1" fill="none" stroke="#8d949e" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="556.9,126.2 598.0,212.6 597.8,247.7 620.3,253.0 670.5,268.8 754.0,272.6 818.6,274.9" fill="none" stroke="#338ced" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="591.9,166.7 600.0,166.7 600.0,174.8 591.9,174.8" fill="#8d949e" stroke="#0d1117" stroke-width="2" paint-order="stroke"/>
+<polygon points="590.5,205.1 598.6,205.1 598.6,213.2 590.5,213.2" fill="#8d949e" stroke="#0d1117" stroke-width="2" paint-order="stroke"/>
+<polygon points="596.5,238.5 604.6,238.5 604.6,246.6 596.5,246.6" fill="#8d949e" stroke="#0d1117" stroke-width="2" paint-order="stroke"/>
+<polygon points="571.2,150.2 577.1,156.0 571.2,161.9 565.4,156.0" fill="#8d949e" stroke="#0d1117" stroke-width="2" paint-order="stroke"/>
+<polygon points="574.7,190.3 580.5,196.1 574.7,202.0 568.8,196.1" fill="#8d949e" stroke="#0d1117" stroke-width="2" paint-order="stroke"/>
+<polygon points="589.5,243.5 594.7,253.0 584.3,253.0" fill="#8d949e" stroke="#0d1117" stroke-width="2" paint-order="stroke"/>
+<polygon points="666.6,168.5 671.8,159.1 661.4,159.1" fill="#8d949e" stroke="#0d1117" stroke-width="2" paint-order="stroke"/>
+<path d="M789.8,162.3L798.8,171.3M789.8,171.3L798.8,162.3" stroke="#8d949e" stroke-width="2.5" fill="none"/>
+<circle cx="556.9" cy="126.2" r="5.5" fill="#338ced" stroke="#0d1117" stroke-width="2" paint-order="stroke"/>
+<circle cx="598.0" cy="212.6" r="5.5" fill="#338ced" stroke="#0d1117" stroke-width="2" paint-order="stroke"/>
+<circle cx="597.8" cy="247.7" r="5.5" fill="#338ced" stroke="#0d1117" stroke-width="2" paint-order="stroke"/>
+<circle cx="620.3" cy="253.0" r="5.5" fill="#338ced" stroke="#0d1117" stroke-width="2" paint-order="stroke"/>
+<circle cx="670.5" cy="268.8" r="5.5" fill="#338ced" stroke="#0d1117" stroke-width="2" paint-order="stroke"/>
+<circle cx="754.0" cy="272.6" r="5.5" fill="#338ced" stroke="#0d1117" stroke-width="2" paint-order="stroke"/>
+<circle cx="818.6" cy="274.9" r="5.5" fill="#338ced" stroke="#0d1117" stroke-width="2" paint-order="stroke"/>
+<text x="565.9" y="130.2" font-size="11.5" fill="#efefef" text-anchor="start" font-weight="600">-0</text>
+<text x="607.0" y="216.6" font-size="11.5" fill="#efefef" text-anchor="start" font-weight="600">-1</text>
+<text x="597.8" y="266.5" font-size="11.5" fill="#efefef" text-anchor="middle" font-weight="600">-2</text>
+<text x="620.3" y="241.3" font-size="11.5" fill="#efefef" text-anchor="middle" font-weight="600">-3</text>
+<text x="670.5" y="257.1" font-size="11.5" fill="#efefef" text-anchor="middle" font-weight="600">-4</text>
+<text x="754.0" y="260.9" font-size="11.5" fill="#efefef" text-anchor="middle" font-weight="600">-5</text>
+<text x="827.6" y="278.9" font-size="11.5" fill="#efefef" text-anchor="start" font-weight="600">-6</text>
+<text x="803.3" y="170.5" font-size="10.5" fill="#a3a3a3" text-anchor="start" font-weight="400">bsdiff</text>
+<text x="675.6" y="166.8" font-size="10.5" fill="#a3a3a3" text-anchor="start" font-weight="400">xdelta3 default</text>
+<text x="580.5" y="252.6" font-size="10.5" fill="#a3a3a3" text-anchor="end" font-weight="400">brotli -q11</text>
+<text x="580.2" y="159.7" font-size="10.5" fill="#a3a3a3" text-anchor="start" font-weight="400">hdiffz fast</text>
+<text x="565.7" y="199.8" font-size="10.5" fill="#a3a3a3" text-anchor="end" font-weight="400">hdiffz max</text>
+<text x="605.0" y="174.4" font-size="10.5" fill="#a3a3a3" text-anchor="start" font-weight="400">zstd -3</text>
+<text x="585.6" y="212.8" font-size="10.5" fill="#a3a3a3" text-anchor="end" font-weight="400">zstd -9</text>
+<text x="590.8" y="234.8" font-size="10.5" fill="#a3a3a3" text-anchor="end" font-weight="400">zstd -19</text>
+</svg>

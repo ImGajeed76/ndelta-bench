@@ -1,0 +1,1199 @@
+{
+ "format": 1,
+ "set": "fresh-elf-x64",
+ "split": "fresh",
+ "layout": "bench",
+ "snapshot_date": "2026-12-23",
+ "seed": "20261223",
+ "about": "Tier 2 fresh unseen Linux ELF x86-64 executables: 10 C/C++ Arch Linux binaries + 10 GitHub Go/Rust binaries x 3 releases (60 pairs).",
+ "files": {
+  "764ef0cb407bc67fe74313c6123720718ea864f036e4efd989175f9716ca1ff8": {
+   "sha256": "764ef0cb407bc67fe74313c6123720718ea864f036e4efd989175f9716ca1ff8",
+   "size": 8362648,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/a/assimp/assimp-6.0.4-2-x86_64.pkg.tar.zst",
+    "archive_sha256": "a15e77f9b3b9011cb582401f2de1d8e0bb5f49a08fb9594d2e704212ee1088a6",
+    "archive_sha1": null,
+    "archive_size": 2805401,
+    "unpack": "usr/lib/libassimp.so.6.0.4"
+   }
+  },
+  "adb844df55efa5b79b45d8434df0fd869024c2ae2997942abe32e1dd6ac2dfcb": {
+   "sha256": "adb844df55efa5b79b45d8434df0fd869024c2ae2997942abe32e1dd6ac2dfcb",
+   "size": 8358568,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/a/assimp/assimp-6.0.5-1-x86_64.pkg.tar.zst",
+    "archive_sha256": "4382c86e82f3a41c16dba4609e068a295ad19e1baad1422ea8de2ff7bb5ed9a8",
+    "archive_sha1": null,
+    "archive_size": 2806436,
+    "unpack": "usr/lib/libassimp.so.6.0.5"
+   }
+  },
+  "64a7f6230eb9b90057f827a4568199f78f247bad4834a292685c6192ec5b49eb": {
+   "sha256": "64a7f6230eb9b90057f827a4568199f78f247bad4834a292685c6192ec5b49eb",
+   "size": 8534680,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/a/assimp/assimp-6.0.6-1-x86_64.pkg.tar.zst",
+    "archive_sha256": "32aa7d89516e21fc6dc65e3020c4e743fb867c3f34c3a1bd265d907ce347e371",
+    "archive_sha1": null,
+    "archive_size": 2868892,
+    "unpack": "usr/lib/libassimp.so.6.0.6"
+   }
+  },
+  "9f9d265a5edf4a776c48a234860b8a0622f8500685c4c00136176347cb663362": {
+   "sha256": "9f9d265a5edf4a776c48a234860b8a0622f8500685c4c00136176347cb663362",
+   "size": 8125024,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/b/botan/botan-3.12.0-1-x86_64.pkg.tar.zst",
+    "archive_sha256": "d4005e9ead3ee258ba6da3c3c03fc0ae809f5d3fc5c0a3f28732f556e63185f7",
+    "archive_sha1": null,
+    "archive_size": 3697371,
+    "unpack": "usr/lib/libbotan-3.so.12.12.0"
+   }
+  },
+  "3f1988e611fd637b3c6789294cc92d7e01268dca0a844a62f175cac452f926c0": {
+   "sha256": "3f1988e611fd637b3c6789294cc92d7e01268dca0a844a62f175cac452f926c0",
+   "size": 8743552,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/b/botan/botan-3.13.0-1-x86_64.pkg.tar.zst",
+    "archive_sha256": "00fc2726752793e201cdbea92bd7c2b1c37c7a16d2b14d3d2955567deb4c8fea",
+    "archive_sha1": null,
+    "archive_size": 3981980,
+    "unpack": "usr/lib/libbotan-3.so.13.13.0"
+   }
+  },
+  "069a9ff4579d7203669236cd3638f9a632b8c9547af74416ec00cf6c442691e2": {
+   "sha256": "069a9ff4579d7203669236cd3638f9a632b8c9547af74416ec00cf6c442691e2",
+   "size": 9960128,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/b/botan/botan-3.14.1-1-x86_64.pkg.tar.zst",
+    "archive_sha256": "19179da5643452139f8942916f9ccad696d5740d3963dd5e10e707ea41936b46",
+    "archive_sha1": null,
+    "archive_size": 4466180,
+    "unpack": "usr/lib/libbotan-3.so.14.14.1"
+   }
+  },
+  "210dadaf04d5e2a2b65c48113bd03e0fe636b29aac520d60a016f518467684d4": {
+   "sha256": "210dadaf04d5e2a2b65c48113bd03e0fe636b29aac520d60a016f518467684d4",
+   "size": 24580208,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/c/clamav/clamav-1.5.3-1-x86_64.pkg.tar.zst",
+    "archive_sha256": "b46ed82396484adad7e9c9d5a6877f6fffb685ad669af6e02497d16e05b46852",
+    "archive_sha1": null,
+    "archive_size": 32136399,
+    "unpack": "usr/lib/libclamav.so.12.1.0"
+   }
+  },
+  "0654e7ac2b0aaa0e952133cbad6a814878ba1f0c02461fbcced13055000c8fed": {
+   "sha256": "0654e7ac2b0aaa0e952133cbad6a814878ba1f0c02461fbcced13055000c8fed",
+   "size": 24424704,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/c/clamav/clamav-1.5.4-2-x86_64.pkg.tar.zst",
+    "archive_sha256": "6c7a108cabf9bb891ff25a32fb6fab8b710bc16b28b263c30d3bba5d1a78c56a",
+    "archive_sha1": null,
+    "archive_size": 31942698,
+    "unpack": "usr/lib/libclamav.so.12.1.0"
+   }
+  },
+  "532af65357cee221298edffbc2bfe54739d79648461113199a8f6176ae071bc9": {
+   "sha256": "532af65357cee221298edffbc2bfe54739d79648461113199a8f6176ae071bc9",
+   "size": 22106368,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/c/clamav/clamav-1.5.5-1-x86_64.pkg.tar.zst",
+    "archive_sha256": "4f3917f307af71b3d4b776d4add2f327e4d624ebb07c7b0f08a411d5d255dc7e",
+    "archive_sha1": null,
+    "archive_size": 31038768,
+    "unpack": "usr/lib/libclamav.so.12.1.0"
+   }
+  },
+  "9a0241e7029ddc134d06cf70ebb8d99747951d75209aa7ff3b25e6f2dfe4b681": {
+   "sha256": "9a0241e7029ddc134d06cf70ebb8d99747951d75209aa7ff3b25e6f2dfe4b681",
+   "size": 4443072,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/f/filezilla/filezilla-3.71.1-3-x86_64.pkg.tar.zst",
+    "archive_sha256": "f2cc7f501d504607681117198619d66d38a142d96d4bd5ebe2229eea04201ded",
+    "archive_sha1": null,
+    "archive_size": 4262324,
+    "unpack": "usr/bin/filezilla"
+   }
+  },
+  "0fb4b23187d7ba5d6674fd4eaea30f19f83cf12ea3807b54f7145554261904ed": {
+   "sha256": "0fb4b23187d7ba5d6674fd4eaea30f19f83cf12ea3807b54f7145554261904ed",
+   "size": 4443056,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/f/filezilla/filezilla-3.72.0-1-x86_64.pkg.tar.zst",
+    "archive_sha256": "bb5c1971be44292a6055a4012ad92f5c99293c086b26616e31a992ad1103defa",
+    "archive_sha1": null,
+    "archive_size": 4273535,
+    "unpack": "usr/bin/filezilla"
+   }
+  },
+  "bd3cc7abe331c4ca6620009202ffc9cd9da1d5824410700501f5df87cfdcd1da": {
+   "sha256": "bd3cc7abe331c4ca6620009202ffc9cd9da1d5824410700501f5df87cfdcd1da",
+   "size": 3791792,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/f/filezilla/filezilla-3.72.1-4-x86_64.pkg.tar.zst",
+    "archive_sha256": "dab6359dddb3e08e12bc6826a4cf10e73626b350ad2c14243f2f482c5d299bcb",
+    "archive_sha1": null,
+    "archive_size": 4133263,
+    "unpack": "usr/bin/filezilla"
+   }
+  },
+  "18c519581f1becf5de91319d71415b05f5b3299b49f83e9c4b334e903e119ca6": {
+   "sha256": "18c519581f1becf5de91319d71415b05f5b3299b49f83e9c4b334e903e119ca6",
+   "size": 2645584,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/f/freerdp/freerdp-2%3A3.32.2-2-x86_64.pkg.tar.zst",
+    "archive_sha256": "e784f2b516066f7433c3b8dc4b67453bef365d538c4147545b72c992527502f5",
+    "archive_sha1": null,
+    "archive_size": 2979062,
+    "unpack": "usr/lib/libfreerdp3.so.3.32.2"
+   }
+  },
+  "35e3176ca8b26c54b1acc253a32519a58f2597f301f512e4a4d692646fd5d8a3": {
+   "sha256": "35e3176ca8b26c54b1acc253a32519a58f2597f301f512e4a4d692646fd5d8a3",
+   "size": 2674288,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/f/freerdp/freerdp-2%3A3.33.0-2-x86_64.pkg.tar.zst",
+    "archive_sha256": "a1bb167f62a429b88e329614171dc25a79e7fbaf9b7fc453841d3561fcae5b3e",
+    "archive_sha1": null,
+    "archive_size": 3056020,
+    "unpack": "usr/lib/libfreerdp3.so.3.33.0"
+   }
+  },
+  "b3d0632b06ade1b8e3658c15fa7573ee81dd63f31e002991809d2abb62764e5c": {
+   "sha256": "b3d0632b06ade1b8e3658c15fa7573ee81dd63f31e002991809d2abb62764e5c",
+   "size": 2690672,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/f/freerdp/freerdp-2%3A3.33.1-2-x86_64.pkg.tar.zst",
+    "archive_sha256": "9256ef2f83eee731166f159c6141881d5808ccf5ddd6261f52b144d5273ad198",
+    "archive_sha1": null,
+    "archive_size": 3081217,
+    "unpack": "usr/lib/libfreerdp3.so.3.33.1"
+   }
+  },
+  "3ff1f306e0979741e485d2f654e9c005ca31f1f95cb201a8e969c8091d6ebf8c": {
+   "sha256": "3ff1f306e0979741e485d2f654e9c005ca31f1f95cb201a8e969c8091d6ebf8c",
+   "size": 13136320,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/d/dnsdist/dnsdist-2.1.2-1-x86_64.pkg.tar.zst",
+    "archive_sha256": "ee4add6c97da074ac56a9f2adb711a3e0fa8691b3185bfb0e826b1cb24a2d03f",
+    "archive_sha1": null,
+    "archive_size": 3538788,
+    "unpack": "usr/bin/dnsdist"
+   }
+  },
+  "e1e586776c2c785195d3505b44e92623346e4b4d6a92136c8c6980d625d960d8": {
+   "sha256": "e1e586776c2c785195d3505b44e92623346e4b4d6a92136c8c6980d625d960d8",
+   "size": 13137736,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/d/dnsdist/dnsdist-2.1.3-2-x86_64.pkg.tar.zst",
+    "archive_sha256": "37861a480a6ac31dfe9264cb6b788afa5478fc02bdba8a85d744e53d2491dbba",
+    "archive_sha1": null,
+    "archive_size": 3540216,
+    "unpack": "usr/bin/dnsdist"
+   }
+  },
+  "325487f4a366e69cf4dc7b35786025580f8906f12ee0158a94a69546d0278b06": {
+   "sha256": "325487f4a366e69cf4dc7b35786025580f8906f12ee0158a94a69546d0278b06",
+   "size": 13133296,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/d/dnsdist/dnsdist-2.1.4-2-x86_64.pkg.tar.zst",
+    "archive_sha256": "f248d19b49be5a7aae242d2aaf7fdaaa59518055e754d9d6f67e3eb4fe8450bd",
+    "archive_sha1": null,
+    "archive_size": 3537883,
+    "unpack": "usr/bin/dnsdist"
+   }
+  },
+  "25432c4677b90b2970b194a3d23acd936a2058582759184e08677db5d817cec8": {
+   "sha256": "25432c4677b90b2970b194a3d23acd936a2058582759184e08677db5d817cec8",
+   "size": 7346328,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/c/capstone/capstone-5.0.6-2-x86_64.pkg.tar.zst",
+    "archive_sha256": "e54d10eaa7acc9fb7703aa20de4a1d87c6892197c1a0c72566ef48d7c5021270",
+    "archive_sha1": null,
+    "archive_size": 988665,
+    "unpack": "usr/bin/cstool"
+   }
+  },
+  "6776fce4057660332fdf48bc0a061d0d2ff13c06ef56da61cee4e8c29dcceedc": {
+   "sha256": "6776fce4057660332fdf48bc0a061d0d2ff13c06ef56da61cee4e8c29dcceedc",
+   "size": 7346328,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/c/capstone/capstone-5.0.7-2-x86_64.pkg.tar.zst",
+    "archive_sha256": "cbb12b38ffd02896736c8cdc9e3d4bb7c2fd75e7854a9101364506e023e1be90",
+    "archive_sha1": null,
+    "archive_size": 988197,
+    "unpack": "usr/bin/cstool"
+   }
+  },
+  "935e14eee9c4fdd41015ed8365a420acc3f4bd0dfd2ad49045f3f577eab36450": {
+   "sha256": "935e14eee9c4fdd41015ed8365a420acc3f4bd0dfd2ad49045f3f577eab36450",
+   "size": 7436512,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/c/capstone/capstone-5.0.9-1-x86_64.pkg.tar.zst",
+    "archive_sha256": "76fc16318206289010c1be7977c94d3ee0b48408d5fe3e558c05615a703aa1f5",
+    "archive_sha1": null,
+    "archive_size": 998897,
+    "unpack": "usr/bin/cstool"
+   }
+  },
+  "86c130e8d39a716d7048816a75404eea8390e3b7bbfb1f8143610b6ef9c3dd1c": {
+   "sha256": "86c130e8d39a716d7048816a75404eea8390e3b7bbfb1f8143610b6ef9c3dd1c",
+   "size": 4170464,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/c/claws-mail/claws-mail-4.3.1-5-x86_64.pkg.tar.zst",
+    "archive_sha256": "4d2c131095b51891d4507a85ec8c669b567247aad7a3bed272316dda549cb2f3",
+    "archive_sha1": null,
+    "archive_size": 5117458,
+    "unpack": "usr/bin/claws-mail"
+   }
+  },
+  "82a97952528505211e75fa017b84a44594ac1fafd465b62512764da460c32df0": {
+   "sha256": "82a97952528505211e75fa017b84a44594ac1fafd465b62512764da460c32df0",
+   "size": 4216936,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/c/claws-mail/claws-mail-4.4.0-7-x86_64.pkg.tar.zst",
+    "archive_sha256": "939fa3a43ade0a1e7e1d380520ed49401fd15454f531347c6c76318faa6786a4",
+    "archive_sha1": null,
+    "archive_size": 5049355,
+    "unpack": "usr/bin/claws-mail"
+   }
+  },
+  "c4d298d2dc9a8d08033db2cd79e2fc436b170165c0d93c322589c11f75930353": {
+   "sha256": "c4d298d2dc9a8d08033db2cd79e2fc436b170165c0d93c322589c11f75930353",
+   "size": 4267304,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/c/claws-mail/claws-mail-4.4.1-1-x86_64.pkg.tar.zst",
+    "archive_sha256": "f3466a0cf6cae82e055f05116e8dd056270776047d0affbf66d78fdee7128a9b",
+    "archive_sha1": null,
+    "archive_size": 3945673,
+    "unpack": "usr/bin/claws-mail"
+   }
+  },
+  "7c00d2324d3eae594abc51a1498e81c8432c2eba71c378c9a93ba7a186703deb": {
+   "sha256": "7c00d2324d3eae594abc51a1498e81c8432c2eba71c378c9a93ba7a186703deb",
+   "size": 4707704,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/a/android-tools/android-tools-37.0.0-6-x86_64.pkg.tar.zst",
+    "archive_sha256": "8fadfba3274c6da87a62e45d98c51f7bec226c4a18eb7b0ea906c837b6cbd6dd",
+    "archive_sha1": null,
+    "archive_size": 2956196,
+    "unpack": "usr/bin/adb"
+   }
+  },
+  "be139a93962dfe294f78b38080bd26744402778c2a6da0392e85185d111dc22c": {
+   "sha256": "be139a93962dfe294f78b38080bd26744402778c2a6da0392e85185d111dc22c",
+   "size": 4699512,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/a/android-tools/android-tools-37.0.0.p1-2-x86_64.pkg.tar.zst",
+    "archive_sha256": "0f7e991597d4a6252e3daaf2082eb37c538a6c6092de50e5a5c1b039201b241e",
+    "archive_sha1": null,
+    "archive_size": 2952428,
+    "unpack": "usr/bin/adb"
+   }
+  },
+  "58b2fe94d2fd571d42e1ed745a4f51d769ba0989720b5a32cc264066cf12f9d9": {
+   "sha256": "58b2fe94d2fd571d42e1ed745a4f51d769ba0989720b5a32cc264066cf12f9d9",
+   "size": 4722040,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/a/android-tools/android-tools-37.0.1-3-x86_64.pkg.tar.zst",
+    "archive_sha256": "052b1d8a4596164a93b998d293407bb263f08ed46bfc6a4e29da315528e6ecbb",
+    "archive_sha1": null,
+    "archive_size": 2988517,
+    "unpack": "usr/bin/adb"
+   }
+  },
+  "8206de24194e3006c408a43e4b1289d550507b3aadae207449c5705a2e1a5e2d": {
+   "sha256": "8206de24194e3006c408a43e4b1289d550507b3aadae207449c5705a2e1a5e2d",
+   "size": 2253768,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/d/dvisvgm/dvisvgm-3.6-2-x86_64.pkg.tar.zst",
+    "archive_sha256": "9ccbaff0ff98312b2533561c328c924abee252ce5b7219a1c81a7ae772159507",
+    "archive_sha1": null,
+    "archive_size": 1092636,
+    "unpack": "usr/bin/dvisvgm"
+   }
+  },
+  "0037ceccad222b52ebcea06583d7f5996c4907465d21cf84bd656a0a8768f64e": {
+   "sha256": "0037ceccad222b52ebcea06583d7f5996c4907465d21cf84bd656a0a8768f64e",
+   "size": 2314632,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/d/dvisvgm/dvisvgm-3.6.1-2-x86_64.pkg.tar.zst",
+    "archive_sha256": "9dce386326db9a826c90164649ebcb1723f236f1821dfbe98bb04a85712d6067",
+    "archive_sha1": null,
+    "archive_size": 1130656,
+    "unpack": "usr/bin/dvisvgm"
+   }
+  },
+  "e8f90b5fe56d790cf1e7fffa19238d1e65155c4849e39e1fe4a5dbecb98c2283": {
+   "sha256": "e8f90b5fe56d790cf1e7fffa19238d1e65155c4849e39e1fe4a5dbecb98c2283",
+   "size": 2310536,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/d/dvisvgm/dvisvgm-3.7-1-x86_64.pkg.tar.zst",
+    "archive_sha256": "67929a33060eab9c70ccb9d7bc9b43cd68f8e2a97c5e414dfbaf08cd9feb4119",
+    "archive_sha1": null,
+    "archive_size": 1129730,
+    "unpack": "usr/bin/dvisvgm"
+   }
+  },
+  "e827fc9b12d958bc95b081c4401dd63f8e0471d025b45b508535a920532150a8": {
+   "sha256": "e827fc9b12d958bc95b081c4401dd63f8e0471d025b45b508535a920532150a8",
+   "size": 52527264,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/juanfont/headscale/releases/download/v0.29.7/headscale_0.29.7_linux_amd64",
+    "archive_sha256": "e827fc9b12d958bc95b081c4401dd63f8e0471d025b45b508535a920532150a8",
+    "archive_sha1": null,
+    "archive_size": 52527264,
+    "unpack": null
+   }
+  },
+  "4f55dc066924bdc234a4b300c7330df4fbd89d42ba180176b6335d4a3c19759b": {
+   "sha256": "4f55dc066924bdc234a4b300c7330df4fbd89d42ba180176b6335d4a3c19759b",
+   "size": 52527264,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/juanfont/headscale/releases/download/v0.29.8/headscale_0.29.8_linux_amd64",
+    "archive_sha256": "4f55dc066924bdc234a4b300c7330df4fbd89d42ba180176b6335d4a3c19759b",
+    "archive_sha1": null,
+    "archive_size": 52527264,
+    "unpack": null
+   }
+  },
+  "b40becb5d94675a05fa7ec11a5ccd0c5c92ecaf03aee80afd3b0c05ef1cfe746": {
+   "sha256": "b40becb5d94675a05fa7ec11a5ccd0c5c92ecaf03aee80afd3b0c05ef1cfe746",
+   "size": 52367520,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/juanfont/headscale/releases/download/v0.29.9/headscale_0.29.9_linux_amd64",
+    "archive_sha256": "b40becb5d94675a05fa7ec11a5ccd0c5c92ecaf03aee80afd3b0c05ef1cfe746",
+    "archive_sha1": null,
+    "archive_size": 52367520,
+    "unpack": null
+   }
+  },
+  "878f4a92b56520e0c2e47dfdc33bad8dec2e653d9439d4e9a0ccc0817bc97416": {
+   "sha256": "878f4a92b56520e0c2e47dfdc33bad8dec2e653d9439d4e9a0ccc0817bc97416",
+   "size": 35999904,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.1/AdGuardHome_linux_amd64.tar.gz",
+    "archive_sha256": "5e5fefff5b3126b38d5669d8a3b60b3f65d5ad94ba7464f84dd9737d8c3cc2f4",
+    "archive_sha1": null,
+    "archive_size": 12945581,
+    "unpack": "./AdGuardHome/AdGuardHome"
+   }
+  },
+  "0efd9ef6ab5e87568ce9d52553cb827d83361a287e82b43376efdd84a81f1ab2": {
+   "sha256": "0efd9ef6ab5e87568ce9d52553cb827d83361a287e82b43376efdd84a81f1ab2",
+   "size": 35860640,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.2/AdGuardHome_linux_amd64.tar.gz",
+    "archive_sha256": "65272303eebdbf85f12a752e3c6e779c2761aa77f98ee03f9ff20134314fec2c",
+    "archive_sha1": null,
+    "archive_size": 12908374,
+    "unpack": "./AdGuardHome/AdGuardHome"
+   }
+  },
+  "a77f1155d11ca90c36e9f60989952560526cb723a4726bc5cebcacc726f23af5": {
+   "sha256": "a77f1155d11ca90c36e9f60989952560526cb723a4726bc5cebcacc726f23af5",
+   "size": 35926176,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.3/AdGuardHome_linux_amd64.tar.gz",
+    "archive_sha256": "a0c599480f511178abec1fe1c05a7a7656a9772611618f1968243bd62ccabd2e",
+    "archive_sha1": null,
+    "archive_size": 12940616,
+    "unpack": "./AdGuardHome/AdGuardHome"
+   }
+  },
+  "01b2f492976015eb9d1472c4c2acf31b2b0fce5307a41881949be1a2a21f78c9": {
+   "sha256": "01b2f492976015eb9d1472c4c2acf31b2b0fce5307a41881949be1a2a21f78c9",
+   "size": 77522424,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/binwiederhier/ntfy/releases/download/v2.38.2/ntfy_2.38.2_linux_amd64.tar.gz",
+    "archive_sha256": "2040946f6e1103420e72a79a7048c841fb73cd51c17d45232e0c8f6ac7f0d531",
+    "archive_sha1": null,
+    "archive_size": 32861350,
+    "unpack": "ntfy_2.38.2_linux_amd64/ntfy"
+   }
+  },
+  "53e7c66c0d582e00b18e015762c09d519459eed12b68610b93ff0d838f7fabd7": {
+   "sha256": "53e7c66c0d582e00b18e015762c09d519459eed12b68610b93ff0d838f7fabd7",
+   "size": 77547256,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/binwiederhier/ntfy/releases/download/v2.38.3/ntfy_2.38.3_linux_amd64.tar.gz",
+    "archive_sha256": "b47bbfb7f93f0993aa19fc0412a686f11ea350644fcea598b8c37bcae3ced9e8",
+    "archive_sha1": null,
+    "archive_size": 32874121,
+    "unpack": "ntfy_2.38.3_linux_amd64/ntfy"
+   }
+  },
+  "a10153e600bd116317564cb90733c42f2886521249aaad30e484b0f943d23043": {
+   "sha256": "a10153e600bd116317564cb90733c42f2886521249aaad30e484b0f943d23043",
+   "size": 78206520,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/binwiederhier/ntfy/releases/download/v2.38.4/ntfy_2.38.4_linux_amd64.tar.gz",
+    "archive_sha256": "067d17fda524519d44ed7b416739ee0e91ee6e6f35f1f403d66d0f9b42947ebe",
+    "archive_sha1": null,
+    "archive_size": 33052288,
+    "unpack": "ntfy_2.38.4_linux_amd64/ntfy"
+   }
+  },
+  "7e75162663bc9a6918c27cc918be8a71641710533e8cac49a13941362e672236": {
+   "sha256": "7e75162663bc9a6918c27cc918be8a71641710533e8cac49a13941362e672236",
+   "size": 36450466,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/grafana/loki/releases/download/v3.6.23/loki-canary-linux-amd64.zip",
+    "archive_sha256": "d7a7f632a12a2b2678e32a726c7ae7bf9f26390f7c9296a938052a50cb70e8b7",
+    "archive_sha1": null,
+    "archive_size": 12951216,
+    "unpack": "loki-canary-linux-amd64"
+   }
+  },
+  "7d12c652494518e7952a93cacce10cfc0c693d259a6d0337eacbcd264f73e8aa": {
+   "sha256": "7d12c652494518e7952a93cacce10cfc0c693d259a6d0337eacbcd264f73e8aa",
+   "size": 37109922,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/grafana/loki/releases/download/v3.7.11/loki-canary-linux-amd64.zip",
+    "archive_sha256": "a63251a407ffe9b3b6ff2b9c172823a9d582e8160992693400017731a60b46b9",
+    "archive_sha1": null,
+    "archive_size": 13265624,
+    "unpack": "loki-canary-linux-amd64"
+   }
+  },
+  "f76c29fc8038a33edf60388f3b56fc9dab1b17f6661c4ddd94a54f0f3b172775": {
+   "sha256": "f76c29fc8038a33edf60388f3b56fc9dab1b17f6661c4ddd94a54f0f3b172775",
+   "size": 36458658,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/grafana/loki/releases/download/v3.6.24/loki-canary-linux-amd64.zip",
+    "archive_sha256": "c94a177ee0971ff254087aa96ff44df985e371fde59ec37aa360be0e4fedb2c7",
+    "archive_sha1": null,
+    "archive_size": 12953991,
+    "unpack": "loki-canary-linux-amd64"
+   }
+  },
+  "94da1bf8aec836c7eff2ea4fb1175499b8bbd8226f7c5b52d53d0e12e326d205": {
+   "sha256": "94da1bf8aec836c7eff2ea4fb1175499b8bbd8226f7c5b52d53d0e12e326d205",
+   "size": 73234384,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/navidrome/navidrome/releases/download/v0.64.1/navidrome_0.64.1_linux_amd64.tar.gz",
+    "archive_sha256": "f070cda7b8e27d605fdc9a45a18d9a65cec7157f3b6d440c97dd25828eb5fc61",
+    "archive_sha1": null,
+    "archive_size": 24707857,
+    "unpack": "navidrome"
+   }
+  },
+  "aa412b2f9ef9dd2eb197ee1fcdf59c0beaead75643cab6733ab1f6e460c8a1e0": {
+   "sha256": "aa412b2f9ef9dd2eb197ee1fcdf59c0beaead75643cab6733ab1f6e460c8a1e0",
+   "size": 73250896,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/navidrome/navidrome/releases/download/v0.64.2/navidrome_0.64.2_linux_amd64.tar.gz",
+    "archive_sha256": "fdd87fd107818667c2c50bc24dc6ce856962c795b3822a91f95c066cfad2c53e",
+    "archive_sha1": null,
+    "archive_size": 24712357,
+    "unpack": "navidrome"
+   }
+  },
+  "5b2f75e996207354535dec7cc2bdeed3d8fd5321c9e08d814a837139f8ada8df": {
+   "sha256": "5b2f75e996207354535dec7cc2bdeed3d8fd5321c9e08d814a837139f8ada8df",
+   "size": 78649040,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/navidrome/navidrome/releases/download/v0.65.0/navidrome_0.65.0_linux_amd64.tar.gz",
+    "archive_sha256": "27a0509daa301c42a8e2b72acbec5152ac549b53f34f882eb48354c68ee7a3e8",
+    "archive_sha1": null,
+    "archive_size": 26428854,
+    "unpack": "navidrome"
+   }
+  },
+  "c62ba296838d74e1ee8caa5e7605fc3e6c86b5547147eb02af8538ec2a4f52c0": {
+   "sha256": "c62ba296838d74e1ee8caa5e7605fc3e6c86b5547147eb02af8538ec2a4f52c0",
+   "size": 26276530,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/slackhq/nebula/releases/download/v1.11.1/nebula-linux-amd64.tar.gz",
+    "archive_sha256": "2bcca0887d9c6b4c376e98cbf80fa2912b2583c61983d9553f46c97efda71439",
+    "archive_sha1": null,
+    "archive_size": 18578480,
+    "unpack": "nebula"
+   }
+  },
+  "9cda43821d200211fbc264f2ac4df48973c6efde2ad0984be769699a55c2f0d5": {
+   "sha256": "9cda43821d200211fbc264f2ac4df48973c6efde2ad0984be769699a55c2f0d5",
+   "size": 26317909,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/slackhq/nebula/releases/download/v1.11.2/nebula-linux-amd64.tar.gz",
+    "archive_sha256": "6140d33f2ec21ce7f6b655b5bc820e93a684d97e51d0ddcf907324b5b28aac1e",
+    "archive_sha1": null,
+    "archive_size": 18600385,
+    "unpack": "nebula"
+   }
+  },
+  "52639c7003d6f431ab747e30a234c3810841e1fa8d5d8c571a3b7ae6445e22a0": {
+   "sha256": "52639c7003d6f431ab747e30a234c3810841e1fa8d5d8c571a3b7ae6445e22a0",
+   "size": 22424339,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/slackhq/nebula/releases/download/v1.12.0/nebula-linux-amd64.tar.gz",
+    "archive_sha256": "44bf6ae565cf7e5391ca49e8c5f9e3b825755c385eacf79a1f0d28a0b7d3fe51",
+    "archive_sha1": null,
+    "archive_size": 17404753,
+    "unpack": "nebula"
+   }
+  },
+  "5018ff8b29c76a9cb798ddee9d0e7f191679c2b41498973039252a10381e2737": {
+   "sha256": "5018ff8b29c76a9cb798ddee9d0e7f191679c2b41498973039252a10381e2737",
+   "size": 28698872,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/VictoriaMetrics/VictoriaMetrics/releases/download/v1.158.0/victoria-metrics-linux-amd64-v1.158.0.tar.gz",
+    "archive_sha256": "e79ed8a7f4c83d5ec11f14e701120ed79d6724a8d613b82c3bcc1505edb0c311",
+    "archive_sha1": null,
+    "archive_size": 14945978,
+    "unpack": "victoria-metrics-prod"
+   }
+  },
+  "37178e5edd5c98ee8019b7d77e33f676cd46b160ee943a0b444c0fb6329f6cab": {
+   "sha256": "37178e5edd5c98ee8019b7d77e33f676cd46b160ee943a0b444c0fb6329f6cab",
+   "size": 28654464,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/VictoriaMetrics/VictoriaMetrics/releases/download/v1.148.12/victoria-metrics-linux-amd64-v1.148.12-enterprise.tar.gz",
+    "archive_sha256": "9aef330ece9ff880df3995649b785edcfc8fdfa0cdf413ce998a9de7e767f006",
+    "archive_sha1": null,
+    "archive_size": 29333093,
+    "unpack": "victoria-metrics-prod-fips"
+   }
+  },
+  "363e700b639dd71c22313ff978fb061060a19826440bef7b4fb10f4750dcd895": {
+   "sha256": "363e700b639dd71c22313ff978fb061060a19826440bef7b4fb10f4750dcd895",
+   "size": 29361824,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/VictoriaMetrics/VictoriaMetrics/releases/download/v1.159.0/victoria-metrics-linux-amd64-v1.159.0.tar.gz",
+    "archive_sha256": "0c618112363f0e9e98969f344e3d8f478a523a8e040eb87c386d9d722806127f",
+    "archive_sha1": null,
+    "archive_size": 15316821,
+    "unpack": "victoria-metrics-prod"
+   }
+  },
+  "2dd9024907d656235409dea7aac18d3cdd88f8a8da332494113a69bff4c295d6": {
+   "sha256": "2dd9024907d656235409dea7aac18d3cdd88f8a8da332494113a69bff4c295d6",
+   "size": 67002530,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/projectdiscovery/katana/releases/download/v1.7.0/katana_1.7.0_linux_amd64.zip",
+    "archive_sha256": "fe1142d92f418549338ea46d67a472124878482e225d279e9a42700c75d76a4d",
+    "archive_sha1": null,
+    "archive_size": 31688418,
+    "unpack": "katana"
+   }
+  },
+  "3214c11a0548667b37ec17bbb691706b7e0de1f0f24b3ead2ee12c301ebc1bbc": {
+   "sha256": "3214c11a0548667b37ec17bbb691706b7e0de1f0f24b3ead2ee12c301ebc1bbc",
+   "size": 68030626,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/projectdiscovery/katana/releases/download/v1.8.0/katana_1.8.0_linux_amd64.zip",
+    "archive_sha256": "cb027ae99d0757061b70c07a15c7a80f62c5a535ab52c4a329f80c4b0a7309d2",
+    "archive_sha1": null,
+    "archive_size": 31910234,
+    "unpack": "katana"
+   }
+  },
+  "8e9a8abe00a7bfa5d1408704ae70286661612bae0b4cdcc4640b0ae6be978228": {
+   "sha256": "8e9a8abe00a7bfa5d1408704ae70286661612bae0b4cdcc4640b0ae6be978228",
+   "size": 75874464,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/projectdiscovery/katana/releases/download/v1.9.0/katana_1.9.0_linux_amd64.zip",
+    "archive_sha256": "143281b738bfc745469447930529c085ac84122cf5c94ed25ed54542f1a8f59f",
+    "archive_sha1": null,
+    "archive_size": 34567525,
+    "unpack": "katana"
+   }
+  },
+  "0240ada3cbb8808c61e7d5a205fe27aece6c2e8ad8d94014aaf0ab615a46a670": {
+   "sha256": "0240ada3cbb8808c61e7d5a205fe27aece6c2e8ad8d94014aaf0ab615a46a670",
+   "size": 37595600,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/rqlite/rqlite/releases/download/v10.10.0/rqlite-v10.10.0-linux-amd64-musl.tar.gz",
+    "archive_sha256": "f7491c7f45e67bbfaebae88a96e77e1463346d3688f51ac2f85335525db6cf18",
+    "archive_sha1": null,
+    "archive_size": 18972012,
+    "unpack": "rqlite-v10.10.0-linux-amd64-musl/rqlited"
+   }
+  },
+  "df25cb26172e9acdaa63946ab67aca8070e156be1e5316238801ec138b3b424d": {
+   "sha256": "df25cb26172e9acdaa63946ab67aca8070e156be1e5316238801ec138b3b424d",
+   "size": 37673520,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/rqlite/rqlite/releases/download/v10.10.1/rqlite-v10.10.1-linux-amd64-musl.tar.gz",
+    "archive_sha256": "9c23799052cdd7e91df31fd7cf10fdd948d5a1082da5dea952fc73d276963a15",
+    "archive_sha1": null,
+    "archive_size": 18998087,
+    "unpack": "rqlite-v10.10.1-linux-amd64-musl/rqlited"
+   }
+  },
+  "16cf8bc455a30454c81e2933857fe7a33c686eea6e108e7d3abc6b0fd0333626": {
+   "sha256": "16cf8bc455a30454c81e2933857fe7a33c686eea6e108e7d3abc6b0fd0333626",
+   "size": 37681712,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/rqlite/rqlite/releases/download/v10.10.2/rqlite-v10.10.2-linux-amd64-musl.tar.gz",
+    "archive_sha256": "28ae253dd72757f2ca0d1d954264564eb9022fedab2da8de0d487f17e2d42225",
+    "archive_sha1": null,
+    "archive_size": 19001939,
+    "unpack": "rqlite-v10.10.2-linux-amd64-musl/rqlited"
+   }
+  },
+  "d2cc1a814d189ad3c5d3ac712dcfbea43176afacae814c8f64e8dded885f5c41": {
+   "sha256": "d2cc1a814d189ad3c5d3ac712dcfbea43176afacae814c8f64e8dded885f5c41",
+   "size": 42651577,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/oauth2-proxy/oauth2-proxy/releases/download/v7.15.4/oauth2-proxy-v7.15.4.linux-amd64.tar.gz",
+    "archive_sha256": "4fbe902189aab713d9c0519b90a645032d4636ecb523dc36f5cc312d8ebef1e2",
+    "archive_sha1": null,
+    "archive_size": 19835549,
+    "unpack": "oauth2-proxy-v7.15.4.linux-amd64/oauth2-proxy"
+   }
+  },
+  "ed5063f5a655560048a594974210f1c9e4f539bbfe81a834addb6fc740f3309d": {
+   "sha256": "ed5063f5a655560048a594974210f1c9e4f539bbfe81a834addb6fc740f3309d",
+   "size": 42811553,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/oauth2-proxy/oauth2-proxy/releases/download/v7.15.5/oauth2-proxy-v7.15.5.linux-amd64.tar.gz",
+    "archive_sha256": "f63f94bf72c5f46ab002a0a275aa8b3cf19b4d828aed08a13978cb9a62c3a1fd",
+    "archive_sha1": null,
+    "archive_size": 19899471,
+    "unpack": "oauth2-proxy-v7.15.5.linux-amd64/oauth2-proxy"
+   }
+  },
+  "cbaad42f283a1f729ced94b39f7c453039c3aa8d20c9a44c6ff67a4f02072fb2": {
+   "sha256": "cbaad42f283a1f729ced94b39f7c453039c3aa8d20c9a44c6ff67a4f02072fb2",
+   "size": 43355796,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/oauth2-proxy/oauth2-proxy/releases/download/v7.15.6/oauth2-proxy-v7.15.6.linux-amd64.tar.gz",
+    "archive_sha256": "91b3e86d9c2de679a516e6696704e3fd1acf67e8b8f7be77b618f086f72fb1f0",
+    "archive_sha1": null,
+    "archive_size": 20179331,
+    "unpack": "oauth2-proxy-v7.15.6.linux-amd64/oauth2-proxy"
+   }
+  },
+  "cce6e6371670f0654adc0ece407b81a22e53ba51e24e17a80ff7a0e25cda8548": {
+   "sha256": "cce6e6371670f0654adc0ece407b81a22e53ba51e24e17a80ff7a0e25cda8548",
+   "size": 43765920,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/pressly/goose/releases/download/v3.30.0/goose_linux_x86_64",
+    "archive_sha256": "cce6e6371670f0654adc0ece407b81a22e53ba51e24e17a80ff7a0e25cda8548",
+    "archive_sha1": null,
+    "archive_size": 43765920,
+    "unpack": null
+   }
+  },
+  "18e32a18f6b49c45c2ea9ce75445c4d34a0a5f110d1a58e05e464d62a03b15e6": {
+   "sha256": "18e32a18f6b49c45c2ea9ce75445c4d34a0a5f110d1a58e05e464d62a03b15e6",
+   "size": 43774112,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/pressly/goose/releases/download/v3.30.1/goose_linux_x86_64",
+    "archive_sha256": "18e32a18f6b49c45c2ea9ce75445c4d34a0a5f110d1a58e05e464d62a03b15e6",
+    "archive_sha1": null,
+    "archive_size": 43774112,
+    "unpack": null
+   }
+  },
+  "82d5818c1f33a28396822ce6bbaa18d05ee1c4591ed4b2257a2395743f2d12b5": {
+   "sha256": "82d5818c1f33a28396822ce6bbaa18d05ee1c4591ed4b2257a2395743f2d12b5",
+   "size": 43774112,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/pressly/goose/releases/download/v3.30.2/goose_linux_x86_64",
+    "archive_sha256": "82d5818c1f33a28396822ce6bbaa18d05ee1c4591ed4b2257a2395743f2d12b5",
+    "archive_sha1": null,
+    "archive_size": 43774112,
+    "unpack": null
+   }
+  }
+ },
+ "cases": [
+  {
+   "case": "elf-x64/arch-assimp",
+   "versions": [
+    [
+     "6.0.4",
+     "764ef0cb407bc67fe74313c6123720718ea864f036e4efd989175f9716ca1ff8"
+    ],
+    [
+     "6.0.5",
+     "adb844df55efa5b79b45d8434df0fd869024c2ae2997942abe32e1dd6ac2dfcb"
+    ],
+    [
+     "6.0.6",
+     "64a7f6230eb9b90057f827a4568199f78f247bad4834a292685c6192ec5b49eb"
+    ]
+   ],
+   "meta": {
+    "lang": "c/c++",
+    "source": "arch",
+    "member": "usr/lib/libassimp.so.6.0.6"
+   }
+  },
+  {
+   "case": "elf-x64/arch-botan",
+   "versions": [
+    [
+     "3.12.0",
+     "9f9d265a5edf4a776c48a234860b8a0622f8500685c4c00136176347cb663362"
+    ],
+    [
+     "3.13.0",
+     "3f1988e611fd637b3c6789294cc92d7e01268dca0a844a62f175cac452f926c0"
+    ],
+    [
+     "3.14.1",
+     "069a9ff4579d7203669236cd3638f9a632b8c9547af74416ec00cf6c442691e2"
+    ]
+   ],
+   "meta": {
+    "lang": "c/c++",
+    "source": "arch",
+    "member": "usr/lib/libbotan-3.so.14.14.1"
+   }
+  },
+  {
+   "case": "elf-x64/arch-clamav",
+   "versions": [
+    [
+     "1.5.3",
+     "210dadaf04d5e2a2b65c48113bd03e0fe636b29aac520d60a016f518467684d4"
+    ],
+    [
+     "1.5.4",
+     "0654e7ac2b0aaa0e952133cbad6a814878ba1f0c02461fbcced13055000c8fed"
+    ],
+    [
+     "1.5.5",
+     "532af65357cee221298edffbc2bfe54739d79648461113199a8f6176ae071bc9"
+    ]
+   ],
+   "meta": {
+    "lang": "c/c++",
+    "source": "arch",
+    "member": "usr/lib/libclamav.so.12.1.0"
+   }
+  },
+  {
+   "case": "elf-x64/arch-filezilla",
+   "versions": [
+    [
+     "3.71.1",
+     "9a0241e7029ddc134d06cf70ebb8d99747951d75209aa7ff3b25e6f2dfe4b681"
+    ],
+    [
+     "3.72.0",
+     "0fb4b23187d7ba5d6674fd4eaea30f19f83cf12ea3807b54f7145554261904ed"
+    ],
+    [
+     "3.72.1",
+     "bd3cc7abe331c4ca6620009202ffc9cd9da1d5824410700501f5df87cfdcd1da"
+    ]
+   ],
+   "meta": {
+    "lang": "c/c++",
+    "source": "arch",
+    "member": "usr/bin/filezilla"
+   }
+  },
+  {
+   "case": "elf-x64/arch-freerdp",
+   "versions": [
+    [
+     "2:3.32.2",
+     "18c519581f1becf5de91319d71415b05f5b3299b49f83e9c4b334e903e119ca6"
+    ],
+    [
+     "2:3.33.0",
+     "35e3176ca8b26c54b1acc253a32519a58f2597f301f512e4a4d692646fd5d8a3"
+    ],
+    [
+     "2:3.33.1",
+     "b3d0632b06ade1b8e3658c15fa7573ee81dd63f31e002991809d2abb62764e5c"
+    ]
+   ],
+   "meta": {
+    "lang": "c/c++",
+    "source": "arch",
+    "member": "usr/lib/libfreerdp3.so.3.33.1"
+   }
+  },
+  {
+   "case": "elf-x64/arch-dnsdist",
+   "versions": [
+    [
+     "2.1.2",
+     "3ff1f306e0979741e485d2f654e9c005ca31f1f95cb201a8e969c8091d6ebf8c"
+    ],
+    [
+     "2.1.3",
+     "e1e586776c2c785195d3505b44e92623346e4b4d6a92136c8c6980d625d960d8"
+    ],
+    [
+     "2.1.4",
+     "325487f4a366e69cf4dc7b35786025580f8906f12ee0158a94a69546d0278b06"
+    ]
+   ],
+   "meta": {
+    "lang": "c/c++",
+    "source": "arch",
+    "member": "usr/bin/dnsdist"
+   }
+  },
+  {
+   "case": "elf-x64/arch-capstone",
+   "versions": [
+    [
+     "5.0.6",
+     "25432c4677b90b2970b194a3d23acd936a2058582759184e08677db5d817cec8"
+    ],
+    [
+     "5.0.7",
+     "6776fce4057660332fdf48bc0a061d0d2ff13c06ef56da61cee4e8c29dcceedc"
+    ],
+    [
+     "5.0.9",
+     "935e14eee9c4fdd41015ed8365a420acc3f4bd0dfd2ad49045f3f577eab36450"
+    ]
+   ],
+   "meta": {
+    "lang": "c/c++",
+    "source": "arch",
+    "member": "usr/bin/cstool"
+   }
+  },
+  {
+   "case": "elf-x64/arch-claws-mail",
+   "versions": [
+    [
+     "4.3.1",
+     "86c130e8d39a716d7048816a75404eea8390e3b7bbfb1f8143610b6ef9c3dd1c"
+    ],
+    [
+     "4.4.0",
+     "82a97952528505211e75fa017b84a44594ac1fafd465b62512764da460c32df0"
+    ],
+    [
+     "4.4.1",
+     "c4d298d2dc9a8d08033db2cd79e2fc436b170165c0d93c322589c11f75930353"
+    ]
+   ],
+   "meta": {
+    "lang": "c/c++",
+    "source": "arch",
+    "member": "usr/bin/claws-mail"
+   }
+  },
+  {
+   "case": "elf-x64/arch-android-tools",
+   "versions": [
+    [
+     "37.0.0",
+     "7c00d2324d3eae594abc51a1498e81c8432c2eba71c378c9a93ba7a186703deb"
+    ],
+    [
+     "37.0.0.p1",
+     "be139a93962dfe294f78b38080bd26744402778c2a6da0392e85185d111dc22c"
+    ],
+    [
+     "37.0.1",
+     "58b2fe94d2fd571d42e1ed745a4f51d769ba0989720b5a32cc264066cf12f9d9"
+    ]
+   ],
+   "meta": {
+    "lang": "c/c++",
+    "source": "arch",
+    "member": "usr/bin/adb"
+   }
+  },
+  {
+   "case": "elf-x64/arch-dvisvgm",
+   "versions": [
+    [
+     "3.6",
+     "8206de24194e3006c408a43e4b1289d550507b3aadae207449c5705a2e1a5e2d"
+    ],
+    [
+     "3.6.1",
+     "0037ceccad222b52ebcea06583d7f5996c4907465d21cf84bd656a0a8768f64e"
+    ],
+    [
+     "3.7",
+     "e8f90b5fe56d790cf1e7fffa19238d1e65155c4849e39e1fe4a5dbecb98c2283"
+    ]
+   ],
+   "meta": {
+    "lang": "c/c++",
+    "source": "arch",
+    "member": "usr/bin/dvisvgm"
+   }
+  },
+  {
+   "case": "elf-x64/juanfont_headscale",
+   "versions": [
+    [
+     "v0.29.7",
+     "e827fc9b12d958bc95b081c4401dd63f8e0471d025b45b508535a920532150a8"
+    ],
+    [
+     "v0.29.8",
+     "4f55dc066924bdc234a4b300c7330df4fbd89d42ba180176b6335d4a3c19759b"
+    ],
+    [
+     "v0.29.9",
+     "b40becb5d94675a05fa7ec11a5ccd0c5c92ecaf03aee80afd3b0c05ef1cfe746"
+    ]
+   ],
+   "meta": {
+    "repo": "juanfont/headscale",
+    "stars": 47200
+   }
+  },
+  {
+   "case": "elf-x64/AdguardTeam_AdGuardHome",
+   "versions": [
+    [
+     "v1.0.1",
+     "878f4a92b56520e0c2e47dfdc33bad8dec2e653d9439d4e9a0ccc0817bc97416"
+    ],
+    [
+     "v1.0.2",
+     "0efd9ef6ab5e87568ce9d52553cb827d83361a287e82b43376efdd84a81f1ab2"
+    ],
+    [
+     "v1.0.3",
+     "a77f1155d11ca90c36e9f60989952560526cb723a4726bc5cebcacc726f23af5"
+    ]
+   ],
+   "meta": {
+    "repo": "AdguardTeam/AdGuardHome",
+    "stars": 39473
+   }
+  },
+  {
+   "case": "elf-x64/binwiederhier_ntfy",
+   "versions": [
+    [
+     "v2.38.2",
+     "01b2f492976015eb9d1472c4c2acf31b2b0fce5307a41881949be1a2a21f78c9"
+    ],
+    [
+     "v2.38.3",
+     "53e7c66c0d582e00b18e015762c09d519459eed12b68610b93ff0d838f7fabd7"
+    ],
+    [
+     "v2.38.4",
+     "a10153e600bd116317564cb90733c42f2886521249aaad30e484b0f943d23043"
+    ]
+   ],
+   "meta": {
+    "repo": "binwiederhier/ntfy",
+    "stars": 36260
+   }
+  },
+  {
+   "case": "elf-x64/navidrome_navidrome",
+   "versions": [
+    [
+     "v0.64.1",
+     "94da1bf8aec836c7eff2ea4fb1175499b8bbd8226f7c5b52d53d0e12e326d205"
+    ],
+    [
+     "v0.64.2",
+     "aa412b2f9ef9dd2eb197ee1fcdf59c0beaead75643cab6733ab1f6e460c8a1e0"
+    ],
+    [
+     "v0.65.0",
+     "5b2f75e996207354535dec7cc2bdeed3d8fd5321c9e08d814a837139f8ada8df"
+    ]
+   ],
+   "meta": {
+    "repo": "navidrome/navidrome",
+    "stars": 25484
+   }
+  },
+  {
+   "case": "elf-x64/slackhq_nebula",
+   "versions": [
+    [
+     "v1.11.1",
+     "c62ba296838d74e1ee8caa5e7605fc3e6c86b5547147eb02af8538ec2a4f52c0"
+    ],
+    [
+     "v1.11.2",
+     "9cda43821d200211fbc264f2ac4df48973c6efde2ad0984be769699a55c2f0d5"
+    ],
+    [
+     "v1.12.0",
+     "52639c7003d6f431ab747e30a234c3810841e1fa8d5d8c571a3b7ae6445e22a0"
+    ]
+   ],
+   "meta": {
+    "repo": "slackhq/nebula",
+    "stars": 18664
+   }
+  },
+  {
+   "case": "elf-x64/VictoriaMetrics_VictoriaMetrics",
+   "versions": [
+    [
+     "v1.158.0",
+     "5018ff8b29c76a9cb798ddee9d0e7f191679c2b41498973039252a10381e2737"
+    ],
+    [
+     "v1.148.12",
+     "37178e5edd5c98ee8019b7d77e33f676cd46b160ee943a0b444c0fb6329f6cab"
+    ],
+    [
+     "v1.159.0",
+     "363e700b639dd71c22313ff978fb061060a19826440bef7b4fb10f4750dcd895"
+    ]
+   ],
+   "meta": {
+    "repo": "VictoriaMetrics/VictoriaMetrics",
+    "stars": 18397
+   }
+  },
+  {
+   "case": "elf-x64/projectdiscovery_katana",
+   "versions": [
+    [
+     "v1.7.0",
+     "2dd9024907d656235409dea7aac18d3cdd88f8a8da332494113a69bff4c295d6"
+    ],
+    [
+     "v1.8.0",
+     "3214c11a0548667b37ec17bbb691706b7e0de1f0f24b3ead2ee12c301ebc1bbc"
+    ],
+    [
+     "v1.9.0",
+     "8e9a8abe00a7bfa5d1408704ae70286661612bae0b4cdcc4640b0ae6be978228"
+    ]
+   ],
+   "meta": {
+    "repo": "projectdiscovery/katana",
+    "stars": 18030
+   }
+  },
+  {
+   "case": "elf-x64/rqlite_rqlite",
+   "versions": [
+    [
+     "v10.10.0",
+     "0240ada3cbb8808c61e7d5a205fe27aece6c2e8ad8d94014aaf0ab615a46a670"
+    ],
+    [
+     "v10.10.1",
+     "df25cb26172e9acdaa63946ab67aca8070e156be1e5316238801ec138b3b424d"
+    ],
+    [
+     "v10.10.2",
+     "16cf8bc455a30454c81e2933857fe7a33c686eea6e108e7d3abc6b0fd0333626"
+    ]
+   ],
+   "meta": {
+    "repo": "rqlite/rqlite",
+    "stars": 18027
+   }
+  },
+  {
+   "case": "elf-x64/oauth2-proxy_oauth2-proxy",
+   "versions": [
+    [
+     "v7.15.4",
+     "d2cc1a814d189ad3c5d3ac712dcfbea43176afacae814c8f64e8dded885f5c41"
+    ],
+    [
+     "v7.15.5",
+     "ed5063f5a655560048a594974210f1c9e4f539bbfe81a834addb6fc740f3309d"
+    ],
+    [
+     "v7.15.6",
+     "cbaad42f283a1f729ced94b39f7c453039c3aa8d20c9a44c6ff67a4f02072fb2"
+    ]
+   ],
+   "meta": {
+    "repo": "oauth2-proxy/oauth2-proxy",
+    "stars": 15510
+   }
+  },
+  {
+   "case": "elf-x64/pressly_goose",
+   "versions": [
+    [
+     "v3.30.0",
+     "cce6e6371670f0654adc0ece407b81a22e53ba51e24e17a80ff7a0e25cda8548"
+    ],
+    [
+     "v3.30.1",
+     "18e32a18f6b49c45c2ea9ce75445c4d34a0a5f110d1a58e05e464d62a03b15e6"
+    ],
+    [
+     "v3.30.2",
+     "82d5818c1f33a28396822ce6bbaa18d05ee1c4591ed4b2257a2395743f2d12b5"
+    ]
+   ],
+   "meta": {
+    "repo": "pressly/goose"
+   }
+  }
+ ],
+ "missing": []
+}

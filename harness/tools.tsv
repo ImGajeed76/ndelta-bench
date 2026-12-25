@@ -1,0 +1,14 @@
+tool	version	linking	build_flags	sha256
+ndelta	ndelta 0.1.0 (b58a7246 2026-12-22)	static-pie	rustc 1.99.0 dist +crt-static +pack-relative-relocs +textorder (Debian 13)	d8a7a1c2f65a7b694a10f4ededcd5b99c60c32f0211ccee3c75cf3ff996ef82f
+zstd	*** Zstandard CLI (64-bit) v1.6.0, by Yann Collet ***	static	gcc 14.2 -O3 -static (Debian 13)	c686c3d0c946520cb713960f57e410eed2fd9e9e325fe87887b0df4297c2387a
+brotli	brotli 1.2.1	static	gcc 14.2 -O3 -static (Debian 13)	b4ea93f6e06874194355da252137f4c76760dcca85f3ffdd4f6be4bdda56fd0e
+xz	xz (XZ Utils) 5.8.4	static	gcc 14.2 -O3 -all-static (Debian 13)	1a3458165bf2e2e447033f855ab1cdf693bc63b1df576365be7f1a6a13254ad6
+xdelta3	Xdelta version 3.2.2, Copyright (C) Joshua MacDonald	static	gcc 14.2 -O3 -static + liblzma.a (Debian 13)	98d6d162848396b498bde65e06cb260781d2e5ec65df36f72d2099017bfadb2e
+bsdiff	4.3 + Debian 4.3-23 patches	static	gcc 14.2 -O3 -static + libbz2.a (Debian 13)	a5e99cd49433768daff556e9d1932f22686131bce9937a1e79f2903d30b02ab6
+bspatch	4.3 + Debian 4.3-23 patches	static	gcc 14.2 -O3 -static + libbz2.a (Debian 13)	0ef12212dd308a5040bbdce2fbe120b964e5a6e67adbd336e6ce912481581126
+rdiff	rdiff (librsync 2.3.4)	static	gcc 14.2 -O3 -static + libpopt.a (Debian 13)	278876e82a43fd2fa16795018a5d247f2b60cec46fc1e039cb08681f97572eac
+hdiffz	HDiffPatch::hdiffz v5.1.3	static	upstream official static linux64 release (v5.1.3)	91423852ae82fe1dafd87a9f33057a167a69058812dc79811ba0c15a0b9da55d
+hpatchz	HDiffPatch::hpatchz v5.1.3	static	upstream official static linux64 release (v5.1.3)	38b6a79b1c888308152072c672bec5d0d2a29892eb9ddcc92a295b852bfeb16d
+zucchini	Mozilla CI build 2026-11-23 (zucchini.tar.xz 2223c240)	dynamic	Mozilla CI prebuilt linux64 binary (dynamically linked)	da02870fd8c3165bfe88596da9b738dfe51d1e9a8b911a324047847203029664
+gzip	gzip 1.14	dynamic	host system gzip (recompress_v2 only)	a2c0fe72e2bdaa8db6e8fbd53b5041b094d9f3df2490efe3996dcb3d9673751b
+gdelta	gdelta 0.2.1	dynamic	crates.io 0.2.1 (Tier 1 appendix only; author earlier tool)	7455d80d3ae12ae2976bfcb0747b06ae3c1bcb53bc21d733a1a5a42c93ff3fbf

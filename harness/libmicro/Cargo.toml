@@ -1,0 +1,13 @@
+[package]
+name = "libmicro"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+ndelta = { git = "https://github.com/ImGajeed76/ndelta", rev = "b58a72460d565011edc19ac0951576c8d331701c" }  # the tested version
+
+[profile.release]
+codegen-units = 1
+lto = "fat"
+panic = "abort"
+strip = true

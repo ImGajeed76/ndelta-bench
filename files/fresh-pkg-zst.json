@@ -1,0 +1,964 @@
+{
+ "format": 1,
+ "set": "fresh-pkg-zst",
+ "split": "fresh",
+ "layout": "bench",
+ "snapshot_date": "2026-12-23",
+ "seed": "20261223",
+ "about": "Tier 2 fresh unseen zstd packages: 10 Arch .pkg.tar.zst x 3v (30 pairs) + 5 Arch .pkg.tar.zst x 2v (5 pairs) + 5 constructed standalone content-sized zstd -19 file.tar pairs (5 pairs) = 40 pairs.",
+ "files": {
+  "80f782be3169ec56fa91e7cd296d8ca792b31b92ec7a5f9596033ab3ea7c2e16": {
+   "sha256": "80f782be3169ec56fa91e7cd296d8ca792b31b92ec7a5f9596033ab3ea7c2e16",
+   "size": 450699,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/a/avahi/avahi-1%3A0.9rc3-1-x86_64.pkg.tar.zst",
+    "archive_sha256": "80f782be3169ec56fa91e7cd296d8ca792b31b92ec7a5f9596033ab3ea7c2e16",
+    "archive_sha1": null,
+    "archive_size": 450699,
+    "unpack": null
+   }
+  },
+  "8c06c6c4ea716aa15ad476b95053e5d2af7a3f5100e795ecdf82290ef7df59bb": {
+   "sha256": "8c06c6c4ea716aa15ad476b95053e5d2af7a3f5100e795ecdf82290ef7df59bb",
+   "size": 454866,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/a/avahi/avahi-1%3A0.9rc4-1-x86_64.pkg.tar.zst",
+    "archive_sha256": "8c06c6c4ea716aa15ad476b95053e5d2af7a3f5100e795ecdf82290ef7df59bb",
+    "archive_sha1": null,
+    "archive_size": 454866,
+    "unpack": null
+   }
+  },
+  "be55af7cf20701e6e9786d15cc20b36e6764b5d062261cad7954db34e9dd9408": {
+   "sha256": "be55af7cf20701e6e9786d15cc20b36e6764b5d062261cad7954db34e9dd9408",
+   "size": 435520,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/a/avahi/avahi-1%3A0.9rc5-2-x86_64.pkg.tar.zst",
+    "archive_sha256": "be55af7cf20701e6e9786d15cc20b36e6764b5d062261cad7954db34e9dd9408",
+    "archive_sha1": null,
+    "archive_size": 435520,
+    "unpack": null
+   }
+  },
+  "ea9be0bbb32f31f1f2f2afbeb8d4b64521038e028ce8f722e1c65307f243d3f6": {
+   "sha256": "ea9be0bbb32f31f1f2f2afbeb8d4b64521038e028ce8f722e1c65307f243d3f6",
+   "size": 1431689,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/c/cbindgen/cbindgen-0.29.2-2-x86_64.pkg.tar.zst",
+    "archive_sha256": "ea9be0bbb32f31f1f2f2afbeb8d4b64521038e028ce8f722e1c65307f243d3f6",
+    "archive_sha1": null,
+    "archive_size": 1431689,
+    "unpack": null
+   }
+  },
+  "8ff5a7eaf228af47f5642230d7be354a6af836e92a439d533861a53da9a7bb34": {
+   "sha256": "8ff5a7eaf228af47f5642230d7be354a6af836e92a439d533861a53da9a7bb34",
+   "size": 1437931,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/c/cbindgen/cbindgen-0.29.3-1-x86_64.pkg.tar.zst",
+    "archive_sha256": "8ff5a7eaf228af47f5642230d7be354a6af836e92a439d533861a53da9a7bb34",
+    "archive_sha1": null,
+    "archive_size": 1437931,
+    "unpack": null
+   }
+  },
+  "56df305cf1ad51f4281352864d9c6d5e226dda33eae5e7cb7688a7716d0f50c3": {
+   "sha256": "56df305cf1ad51f4281352864d9c6d5e226dda33eae5e7cb7688a7716d0f50c3",
+   "size": 1432907,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/c/cbindgen/cbindgen-0.29.4-1-x86_64.pkg.tar.zst",
+    "archive_sha256": "56df305cf1ad51f4281352864d9c6d5e226dda33eae5e7cb7688a7716d0f50c3",
+    "archive_sha1": null,
+    "archive_size": 1432907,
+    "unpack": null
+   }
+  },
+  "5e3c3a8b5278fa314e228ee194472577f4994fd681ac0a2f6e1329040e122214": {
+   "sha256": "5e3c3a8b5278fa314e228ee194472577f4994fd681ac0a2f6e1329040e122214",
+   "size": 1799305,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/c/colord/colord-1.4.6-1-x86_64.pkg.tar.zst",
+    "archive_sha256": "5e3c3a8b5278fa314e228ee194472577f4994fd681ac0a2f6e1329040e122214",
+    "archive_sha1": null,
+    "archive_size": 1799305,
+    "unpack": null
+   }
+  },
+  "53dd0e74f11b1f1efe31cea8a3185d59ddd507ff4e134615931ef1a07d1a2b4d": {
+   "sha256": "53dd0e74f11b1f1efe31cea8a3185d59ddd507ff4e134615931ef1a07d1a2b4d",
+   "size": 1678730,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/c/colord/colord-1.4.7-2-x86_64.pkg.tar.zst",
+    "archive_sha256": "53dd0e74f11b1f1efe31cea8a3185d59ddd507ff4e134615931ef1a07d1a2b4d",
+    "archive_sha1": null,
+    "archive_size": 1678730,
+    "unpack": null
+   }
+  },
+  "383373868edc94b47c59386577e39be1ea156156047471ddfdc7b6725700183e": {
+   "sha256": "383373868edc94b47c59386577e39be1ea156156047471ddfdc7b6725700183e",
+   "size": 1771600,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/c/colord/colord-1.4.8-2-x86_64.pkg.tar.zst",
+    "archive_sha256": "383373868edc94b47c59386577e39be1ea156156047471ddfdc7b6725700183e",
+    "archive_sha1": null,
+    "archive_size": 1771600,
+    "unpack": null
+   }
+  },
+  "feff13a441b32e7ae021f2a8cc5b5baffee1a6f150da532560b16c44a6257e91": {
+   "sha256": "feff13a441b32e7ae021f2a8cc5b5baffee1a6f150da532560b16c44a6257e91",
+   "size": 1025904,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/c/conky/conky-1.25.2-1-x86_64.pkg.tar.zst",
+    "archive_sha256": "feff13a441b32e7ae021f2a8cc5b5baffee1a6f150da532560b16c44a6257e91",
+    "archive_sha1": null,
+    "archive_size": 1025904,
+    "unpack": null
+   }
+  },
+  "6aa98fbee484f14c402e007675a8c40f31777978137f9a3a04147dc151ff0bb7": {
+   "sha256": "6aa98fbee484f14c402e007675a8c40f31777978137f9a3a04147dc151ff0bb7",
+   "size": 1027291,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/c/conky/conky-1.25.3-1-x86_64.pkg.tar.zst",
+    "archive_sha256": "6aa98fbee484f14c402e007675a8c40f31777978137f9a3a04147dc151ff0bb7",
+    "archive_sha1": null,
+    "archive_size": 1027291,
+    "unpack": null
+   }
+  },
+  "668e829980b3a840801d32b0581ab3ede5e5c579b0aa307ce8555a6375d02b8c": {
+   "sha256": "668e829980b3a840801d32b0581ab3ede5e5c579b0aa307ce8555a6375d02b8c",
+   "size": 1139535,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/c/conky/conky-1.27.2-1-x86_64.pkg.tar.zst",
+    "archive_sha256": "668e829980b3a840801d32b0581ab3ede5e5c579b0aa307ce8555a6375d02b8c",
+    "archive_sha1": null,
+    "archive_size": 1139535,
+    "unpack": null
+   }
+  },
+  "12da1dcf24d851fc53f8afa73a815fcdf57c8e7211513964d775dc4566d94f00": {
+   "sha256": "12da1dcf24d851fc53f8afa73a815fcdf57c8e7211513964d775dc4566d94f00",
+   "size": 409256,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/c/coturn/coturn-4.18.0-3-x86_64.pkg.tar.zst",
+    "archive_sha256": "12da1dcf24d851fc53f8afa73a815fcdf57c8e7211513964d775dc4566d94f00",
+    "archive_sha1": null,
+    "archive_size": 409256,
+    "unpack": null
+   }
+  },
+  "5c298b0d23ea1e70a7e277aeffec93785696d90f12d0b02e416ac4fda826f294": {
+   "sha256": "5c298b0d23ea1e70a7e277aeffec93785696d90f12d0b02e416ac4fda826f294",
+   "size": 416489,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/c/coturn/coturn-4.19.0-1-x86_64.pkg.tar.zst",
+    "archive_sha256": "5c298b0d23ea1e70a7e277aeffec93785696d90f12d0b02e416ac4fda826f294",
+    "archive_sha1": null,
+    "archive_size": 416489,
+    "unpack": null
+   }
+  },
+  "a2093ad21a688d409ac38d2bec465fabf0da73fb0ed6483810e1f609f9c4a349": {
+   "sha256": "a2093ad21a688d409ac38d2bec465fabf0da73fb0ed6483810e1f609f9c4a349",
+   "size": 423128,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/c/coturn/coturn-4.19.2-1-x86_64.pkg.tar.zst",
+    "archive_sha256": "a2093ad21a688d409ac38d2bec465fabf0da73fb0ed6483810e1f609f9c4a349",
+    "archive_sha1": null,
+    "archive_size": 423128,
+    "unpack": null
+   }
+  },
+  "72ab16a96bb42f598afce2c2780884259699a2961b5ae4cc4b8c5e352f4861f6": {
+   "sha256": "72ab16a96bb42f598afce2c2780884259699a2961b5ae4cc4b8c5e352f4861f6",
+   "size": 818854,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/c/criu/criu-4.2.1-1-x86_64.pkg.tar.zst",
+    "archive_sha256": "72ab16a96bb42f598afce2c2780884259699a2961b5ae4cc4b8c5e352f4861f6",
+    "archive_sha1": null,
+    "archive_size": 818854,
+    "unpack": null
+   }
+  },
+  "43ba9479be16b1565786938988a102f8e02e6e238a9c780a49f1b06465766396": {
+   "sha256": "43ba9479be16b1565786938988a102f8e02e6e238a9c780a49f1b06465766396",
+   "size": 929807,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/c/criu/criu-4.3-1-x86_64.pkg.tar.zst",
+    "archive_sha256": "43ba9479be16b1565786938988a102f8e02e6e238a9c780a49f1b06465766396",
+    "archive_sha1": null,
+    "archive_size": 929807,
+    "unpack": null
+   }
+  },
+  "b3af13510c9bc24035a8e80f6e4c524d57f8c2c231935431e67b704735cb714a": {
+   "sha256": "b3af13510c9bc24035a8e80f6e4c524d57f8c2c231935431e67b704735cb714a",
+   "size": 930429,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/c/criu/criu-4.3.1-2-x86_64.pkg.tar.zst",
+    "archive_sha256": "b3af13510c9bc24035a8e80f6e4c524d57f8c2c231935431e67b704735cb714a",
+    "archive_sha1": null,
+    "archive_size": 930429,
+    "unpack": null
+   }
+  },
+  "34f584aff390ff54f754021319303f734940e5e4af53b7d0853b0aadfdd36b71": {
+   "sha256": "34f584aff390ff54f754021319303f734940e5e4af53b7d0853b0aadfdd36b71",
+   "size": 536137,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/d/dante/dante-1.4.2-4-x86_64.pkg.tar.zst",
+    "archive_sha256": "34f584aff390ff54f754021319303f734940e5e4af53b7d0853b0aadfdd36b71",
+    "archive_sha1": null,
+    "archive_size": 536137,
+    "unpack": null
+   }
+  },
+  "82a154bfac41c02edb30db3bcd89b0a2a5b6d4ba9baebe5304be011ce8e94fa6": {
+   "sha256": "82a154bfac41c02edb30db3bcd89b0a2a5b6d4ba9baebe5304be011ce8e94fa6",
+   "size": 552154,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/d/dante/dante-1.4.3-4-x86_64.pkg.tar.zst",
+    "archive_sha256": "82a154bfac41c02edb30db3bcd89b0a2a5b6d4ba9baebe5304be011ce8e94fa6",
+    "archive_sha1": null,
+    "archive_size": 552154,
+    "unpack": null
+   }
+  },
+  "464aac731cbfabb85ff5586e7f96f0dafea30263123bc6eabaa68f9c83430c64": {
+   "sha256": "464aac731cbfabb85ff5586e7f96f0dafea30263123bc6eabaa68f9c83430c64",
+   "size": 557146,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/d/dante/dante-1.4.4-2-x86_64.pkg.tar.zst",
+    "archive_sha256": "464aac731cbfabb85ff5586e7f96f0dafea30263123bc6eabaa68f9c83430c64",
+    "archive_sha1": null,
+    "archive_size": 557146,
+    "unpack": null
+   }
+  },
+  "0d40dfff971fef08eb945a9a69daff98e7659dd6d021120fe3813d11276a4b45": {
+   "sha256": "0d40dfff971fef08eb945a9a69daff98e7659dd6d021120fe3813d11276a4b45",
+   "size": 925353,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/d/ddcutil/ddcutil-3.0.0-1-x86_64.pkg.tar.zst",
+    "archive_sha256": "0d40dfff971fef08eb945a9a69daff98e7659dd6d021120fe3813d11276a4b45",
+    "archive_sha1": null,
+    "archive_size": 925353,
+    "unpack": null
+   }
+  },
+  "7085a918c228dbc0bdb0ac7ebf44d294d5bee7f1efb3804f22a4622a7c997e0c": {
+   "sha256": "7085a918c228dbc0bdb0ac7ebf44d294d5bee7f1efb3804f22a4622a7c997e0c",
+   "size": 925526,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/d/ddcutil/ddcutil-3.0.1-1-x86_64.pkg.tar.zst",
+    "archive_sha256": "7085a918c228dbc0bdb0ac7ebf44d294d5bee7f1efb3804f22a4622a7c997e0c",
+    "archive_sha1": null,
+    "archive_size": 925526,
+    "unpack": null
+   }
+  },
+  "409eb5cc5d15d9b15d4ac2abeb6a0ed1f41cdece08ccc1b9334051e076ed9ce0": {
+   "sha256": "409eb5cc5d15d9b15d4ac2abeb6a0ed1f41cdece08ccc1b9334051e076ed9ce0",
+   "size": 927436,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/d/ddcutil/ddcutil-3.0.2-1-x86_64.pkg.tar.zst",
+    "archive_sha256": "409eb5cc5d15d9b15d4ac2abeb6a0ed1f41cdece08ccc1b9334051e076ed9ce0",
+    "archive_sha1": null,
+    "archive_size": 927436,
+    "unpack": null
+   }
+  },
+  "0088f3fbb8388b92f4b042e18096beec43faf572f22e4ca507c0b79badbf58b3": {
+   "sha256": "0088f3fbb8388b92f4b042e18096beec43faf572f22e4ca507c0b79badbf58b3",
+   "size": 4352183,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/d/dnscrypt-proxy/dnscrypt-proxy-2.1.20-1-x86_64.pkg.tar.zst",
+    "archive_sha256": "0088f3fbb8388b92f4b042e18096beec43faf572f22e4ca507c0b79badbf58b3",
+    "archive_sha1": null,
+    "archive_size": 4352183,
+    "unpack": null
+   }
+  },
+  "c43d3b686030bf4bcbaa12360ce66090d5d774426025de474d544f3649b07cc4": {
+   "sha256": "c43d3b686030bf4bcbaa12360ce66090d5d774426025de474d544f3649b07cc4",
+   "size": 4369306,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/d/dnscrypt-proxy/dnscrypt-proxy-2.1.21-1-x86_64.pkg.tar.zst",
+    "archive_sha256": "c43d3b686030bf4bcbaa12360ce66090d5d774426025de474d544f3649b07cc4",
+    "archive_sha1": null,
+    "archive_size": 4369306,
+    "unpack": null
+   }
+  },
+  "6afbd2f9c38de6a7df485ca2c25417fa90c78994a717cff7104d70c4e7b80a7f": {
+   "sha256": "6afbd2f9c38de6a7df485ca2c25417fa90c78994a717cff7104d70c4e7b80a7f",
+   "size": 4388656,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/d/dnscrypt-proxy/dnscrypt-proxy-2.1.22-2-x86_64.pkg.tar.zst",
+    "archive_sha256": "6afbd2f9c38de6a7df485ca2c25417fa90c78994a717cff7104d70c4e7b80a7f",
+    "archive_sha1": null,
+    "archive_size": 4388656,
+    "unpack": null
+   }
+  },
+  "9499bd5af075ec450ca9e92c2924361ea0241f518dbc843a5aca01726d1876b5": {
+   "sha256": "9499bd5af075ec450ca9e92c2924361ea0241f518dbc843a5aca01726d1876b5",
+   "size": 476659,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/d/dracut/dracut-110-2-x86_64.pkg.tar.zst",
+    "archive_sha256": "9499bd5af075ec450ca9e92c2924361ea0241f518dbc843a5aca01726d1876b5",
+    "archive_sha1": null,
+    "archive_size": 476659,
+    "unpack": null
+   }
+  },
+  "3470cd86785c2267f56196bad61410869d0ed8da402fa1ad7fe2848c1c24b900": {
+   "sha256": "3470cd86785c2267f56196bad61410869d0ed8da402fa1ad7fe2848c1c24b900",
+   "size": 479300,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/d/dracut/dracut-111-1-x86_64.pkg.tar.zst",
+    "archive_sha256": "3470cd86785c2267f56196bad61410869d0ed8da402fa1ad7fe2848c1c24b900",
+    "archive_sha1": null,
+    "archive_size": 479300,
+    "unpack": null
+   }
+  },
+  "8f74aa47b43b1959c1ea4e284b69d5daed4c7fad047932451a539c512d927a2c": {
+   "sha256": "8f74aa47b43b1959c1ea4e284b69d5daed4c7fad047932451a539c512d927a2c",
+   "size": 483148,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/d/dracut/dracut-112-1-x86_64.pkg.tar.zst",
+    "archive_sha256": "8f74aa47b43b1959c1ea4e284b69d5daed4c7fad047932451a539c512d927a2c",
+    "archive_sha1": null,
+    "archive_size": 483148,
+    "unpack": null
+   }
+  },
+  "46348f06a899a1f8c26b6520b5ae8b2c30754a84d8abe55002ea3d01b83a06fb": {
+   "sha256": "46348f06a899a1f8c26b6520b5ae8b2c30754a84d8abe55002ea3d01b83a06fb",
+   "size": 6883328,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/f/fio/fio-3.42-2-x86_64.pkg.tar.zst",
+    "archive_sha256": "46348f06a899a1f8c26b6520b5ae8b2c30754a84d8abe55002ea3d01b83a06fb",
+    "archive_sha1": null,
+    "archive_size": 6883328,
+    "unpack": null
+   }
+  },
+  "f781bbe9474f5235c2b132da376e3793ac51af241c8fc11baebde214623bfb87": {
+   "sha256": "f781bbe9474f5235c2b132da376e3793ac51af241c8fc11baebde214623bfb87",
+   "size": 7182261,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/f/fio/fio-3.43-1-x86_64.pkg.tar.zst",
+    "archive_sha256": "f781bbe9474f5235c2b132da376e3793ac51af241c8fc11baebde214623bfb87",
+    "archive_sha1": null,
+    "archive_size": 7182261,
+    "unpack": null
+   }
+  },
+  "8f79b0187e2acc0913fec97e485dbf6166606361592dc9f7c474d1e889ccd613": {
+   "sha256": "8f79b0187e2acc0913fec97e485dbf6166606361592dc9f7c474d1e889ccd613",
+   "size": 602959,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/f/firejail/firejail-0.9.82-1-x86_64.pkg.tar.zst",
+    "archive_sha256": "8f79b0187e2acc0913fec97e485dbf6166606361592dc9f7c474d1e889ccd613",
+    "archive_sha1": null,
+    "archive_size": 602959,
+    "unpack": null
+   }
+  },
+  "44892b67bd309c5cf1f4645aa1cc8e7245563f3143fead2be3be110468398f1b": {
+   "sha256": "44892b67bd309c5cf1f4645aa1cc8e7245563f3143fead2be3be110468398f1b",
+   "size": 603082,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/f/firejail/firejail-0.9.82.2-1-x86_64.pkg.tar.zst",
+    "archive_sha256": "44892b67bd309c5cf1f4645aa1cc8e7245563f3143fead2be3be110468398f1b",
+    "archive_sha1": null,
+    "archive_size": 603082,
+    "unpack": null
+   }
+  },
+  "ac063a62fc81b7968c3fa97eba089377532b190f6969c8e485a67b296712db20": {
+   "sha256": "ac063a62fc81b7968c3fa97eba089377532b190f6969c8e485a67b296712db20",
+   "size": 2067873,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/g/gparted/gparted-1.8.0-1-x86_64.pkg.tar.zst",
+    "archive_sha256": "ac063a62fc81b7968c3fa97eba089377532b190f6969c8e485a67b296712db20",
+    "archive_sha1": null,
+    "archive_size": 2067873,
+    "unpack": null
+   }
+  },
+  "dcfca31ba469f41817c182ce578818160d73dd94ea58e94bf347bac21bed1480": {
+   "sha256": "dcfca31ba469f41817c182ce578818160d73dd94ea58e94bf347bac21bed1480",
+   "size": 2067054,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/g/gparted/gparted-1.8.1-2-x86_64.pkg.tar.zst",
+    "archive_sha256": "dcfca31ba469f41817c182ce578818160d73dd94ea58e94bf347bac21bed1480",
+    "archive_sha1": null,
+    "archive_size": 2067054,
+    "unpack": null
+   }
+  },
+  "6614588f3dbfd26e7d71029f9bea0ef7ba19d4713b715a32ae33a3e7cf69304b": {
+   "sha256": "6614588f3dbfd26e7d71029f9bea0ef7ba19d4713b715a32ae33a3e7cf69304b",
+   "size": 13568879,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/g/gnumeric/gnumeric-1.12.61-1-x86_64.pkg.tar.zst",
+    "archive_sha256": "6614588f3dbfd26e7d71029f9bea0ef7ba19d4713b715a32ae33a3e7cf69304b",
+    "archive_sha1": null,
+    "archive_size": 13568879,
+    "unpack": null
+   }
+  },
+  "62e36b6a81170c03e00ced72eacd9e70506f7daf7364792dd4b5642ecbbbad57": {
+   "sha256": "62e36b6a81170c03e00ced72eacd9e70506f7daf7364792dd4b5642ecbbbad57",
+   "size": 13590848,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/g/gnumeric/gnumeric-1.12.62-2-x86_64.pkg.tar.zst",
+    "archive_sha256": "62e36b6a81170c03e00ced72eacd9e70506f7daf7364792dd4b5642ecbbbad57",
+    "archive_sha1": null,
+    "archive_size": 13590848,
+    "unpack": null
+   }
+  },
+  "e2f16156d06ad15681c638f9077eeee1f8f8288b4dcb4bc744ae4f91eb687214": {
+   "sha256": "e2f16156d06ad15681c638f9077eeee1f8f8288b4dcb4bc744ae4f91eb687214",
+   "size": 1604721,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/g/gthumb/gthumb-4.0.3-3-x86_64.pkg.tar.zst",
+    "archive_sha256": "e2f16156d06ad15681c638f9077eeee1f8f8288b4dcb4bc744ae4f91eb687214",
+    "archive_sha1": null,
+    "archive_size": 1604721,
+    "unpack": null
+   }
+  },
+  "dc60a4334bc45f47f7f3229a6e78b621a3293b30318a52236832c2ad5d25540c": {
+   "sha256": "dc60a4334bc45f47f7f3229a6e78b621a3293b30318a52236832c2ad5d25540c",
+   "size": 1600155,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/g/gthumb/gthumb-4.0.4-1-x86_64.pkg.tar.zst",
+    "archive_sha256": "dc60a4334bc45f47f7f3229a6e78b621a3293b30318a52236832c2ad5d25540c",
+    "archive_sha1": null,
+    "archive_size": 1600155,
+    "unpack": null
+   }
+  },
+  "d8d772cac65811d6f613e7b29489f6c7b0571b52134dd106d486a0781b68e809": {
+   "sha256": "d8d772cac65811d6f613e7b29489f6c7b0571b52134dd106d486a0781b68e809",
+   "size": 2299530,
+   "origin": {
+    "kind": "constructed",
+    "recipe": "zstd-1.6.0-19-content-sized-file-arg",
+    "source_url": "https://mirrors.kernel.org/gnu/gnucobol/gnucobol-3.1.2.tar.gz"
+   }
+  },
+  "76d40f50cf3bd5873d0213034a407238839f81919cd7ee5f1bdad1b37a6e2e4d": {
+   "sha256": "76d40f50cf3bd5873d0213034a407238839f81919cd7ee5f1bdad1b37a6e2e4d",
+   "size": 3041754,
+   "origin": {
+    "kind": "constructed",
+    "recipe": "zstd-1.6.0-19-content-sized-file-arg",
+    "source_url": "https://mirrors.kernel.org/gnu/gnucobol/gnucobol-3.2.tar.gz"
+   }
+  },
+  "7e6e4bc23c01952363348833cc841e0c790092c1386ad6e340ed2809e7ba9cf3": {
+   "sha256": "7e6e4bc23c01952363348833cc841e0c790092c1386ad6e340ed2809e7ba9cf3",
+   "size": 2862915,
+   "origin": {
+    "kind": "constructed",
+    "recipe": "zstd-1.6.0-19-content-sized-file-arg",
+    "source_url": "https://mirrors.kernel.org/gnu/gprolog/gprolog-1.4.5.tar.gz"
+   }
+  },
+  "c84612431362dc37a74a0eb5575b892f0f1394be793b90d0612d8419361634a7": {
+   "sha256": "c84612431362dc37a74a0eb5575b892f0f1394be793b90d0612d8419361634a7",
+   "size": 2988525,
+   "origin": {
+    "kind": "constructed",
+    "recipe": "zstd-1.6.0-19-content-sized-file-arg",
+    "source_url": "https://mirrors.kernel.org/gnu/gprolog/gprolog-1.5.0.tar.gz"
+   }
+  },
+  "33b03a869bae3aea0d4cecea96d6b56794ea76c2ce7131845ecef986afdecde5": {
+   "sha256": "33b03a869bae3aea0d4cecea96d6b56794ea76c2ce7131845ecef986afdecde5",
+   "size": 524128,
+   "origin": {
+    "kind": "constructed",
+    "recipe": "zstd-1.6.0-19-content-sized-file-arg",
+    "source_url": "https://mirrors.kernel.org/gnu/gv/gv-3.7.3.tar.gz"
+   }
+  },
+  "74dcb39e8b76a06ef990792e4be43e2bffbda55e002b0ce2c797dd2656977a3b": {
+   "sha256": "74dcb39e8b76a06ef990792e4be43e2bffbda55e002b0ce2c797dd2656977a3b",
+   "size": 527580,
+   "origin": {
+    "kind": "constructed",
+    "recipe": "zstd-1.6.0-19-content-sized-file-arg",
+    "source_url": "https://mirrors.kernel.org/gnu/gv/gv-3.7.4.tar.gz"
+   }
+  },
+  "a9b85daa86c49e2177e438ccef2edffb13769a2eb2a98e557a1686f666ba2425": {
+   "sha256": "a9b85daa86c49e2177e438ccef2edffb13769a2eb2a98e557a1686f666ba2425",
+   "size": 518291,
+   "origin": {
+    "kind": "constructed",
+    "recipe": "zstd-1.6.0-19-content-sized-file-arg",
+    "source_url": "https://mirrors.kernel.org/gnu/idutils/idutils-4.2.tar.gz"
+   }
+  },
+  "d2c18fff4dedc282c2ae07f0db3bc14ba35040d742b7465b5ef6fd7ca678ac3d": {
+   "sha256": "d2c18fff4dedc282c2ae07f0db3bc14ba35040d742b7465b5ef6fd7ca678ac3d",
+   "size": 919216,
+   "origin": {
+    "kind": "constructed",
+    "recipe": "zstd-1.6.0-19-content-sized-file-arg",
+    "source_url": "https://mirrors.kernel.org/gnu/idutils/idutils-4.5.tar.gz"
+   }
+  },
+  "847113ea8fef71ea70d4de11453f8882baffd03dc6325e2729bc98597d31b09f": {
+   "sha256": "847113ea8fef71ea70d4de11453f8882baffd03dc6325e2729bc98597d31b09f",
+   "size": 1206297,
+   "origin": {
+    "kind": "constructed",
+    "recipe": "zstd-1.6.0-19-content-sized-file-arg",
+    "source_url": "https://mirrors.kernel.org/gnu/libcdio/libcdio-1.1.0.tar.gz"
+   }
+  },
+  "c3d447b27ad65bad9cf4a6968b32dd37a3ef825e96d1a1f4b34116292ee0ae40": {
+   "sha256": "c3d447b27ad65bad9cf4a6968b32dd37a3ef825e96d1a1f4b34116292ee0ae40",
+   "size": 1214001,
+   "origin": {
+    "kind": "constructed",
+    "recipe": "zstd-1.6.0-19-content-sized-file-arg",
+    "source_url": "https://mirrors.kernel.org/gnu/libcdio/libcdio-2.0.0.tar.gz"
+   }
+  }
+ },
+ "cases": [
+  {
+   "case": "pkg-zst/avahi",
+   "versions": [
+    [
+     "1:0.9rc3",
+     "80f782be3169ec56fa91e7cd296d8ca792b31b92ec7a5f9596033ab3ea7c2e16"
+    ],
+    [
+     "1:0.9rc4",
+     "8c06c6c4ea716aa15ad476b95053e5d2af7a3f5100e795ecdf82290ef7df59bb"
+    ],
+    [
+     "1:0.9rc5",
+     "be55af7cf20701e6e9786d15cc20b36e6764b5d062261cad7954db34e9dd9408"
+    ]
+   ],
+   "meta": {
+    "subkind": "arch-pkg-zst",
+    "n_versions": 3
+   }
+  },
+  {
+   "case": "pkg-zst/cbindgen",
+   "versions": [
+    [
+     "0.29.2",
+     "ea9be0bbb32f31f1f2f2afbeb8d4b64521038e028ce8f722e1c65307f243d3f6"
+    ],
+    [
+     "0.29.3",
+     "8ff5a7eaf228af47f5642230d7be354a6af836e92a439d533861a53da9a7bb34"
+    ],
+    [
+     "0.29.4",
+     "56df305cf1ad51f4281352864d9c6d5e226dda33eae5e7cb7688a7716d0f50c3"
+    ]
+   ],
+   "meta": {
+    "subkind": "arch-pkg-zst",
+    "n_versions": 3
+   }
+  },
+  {
+   "case": "pkg-zst/colord",
+   "versions": [
+    [
+     "1.4.6",
+     "5e3c3a8b5278fa314e228ee194472577f4994fd681ac0a2f6e1329040e122214"
+    ],
+    [
+     "1.4.7",
+     "53dd0e74f11b1f1efe31cea8a3185d59ddd507ff4e134615931ef1a07d1a2b4d"
+    ],
+    [
+     "1.4.8",
+     "383373868edc94b47c59386577e39be1ea156156047471ddfdc7b6725700183e"
+    ]
+   ],
+   "meta": {
+    "subkind": "arch-pkg-zst",
+    "n_versions": 3
+   }
+  },
+  {
+   "case": "pkg-zst/conky",
+   "versions": [
+    [
+     "1.25.2",
+     "feff13a441b32e7ae021f2a8cc5b5baffee1a6f150da532560b16c44a6257e91"
+    ],
+    [
+     "1.25.3",
+     "6aa98fbee484f14c402e007675a8c40f31777978137f9a3a04147dc151ff0bb7"
+    ],
+    [
+     "1.27.2",
+     "668e829980b3a840801d32b0581ab3ede5e5c579b0aa307ce8555a6375d02b8c"
+    ]
+   ],
+   "meta": {
+    "subkind": "arch-pkg-zst",
+    "n_versions": 3
+   }
+  },
+  {
+   "case": "pkg-zst/coturn",
+   "versions": [
+    [
+     "4.18.0",
+     "12da1dcf24d851fc53f8afa73a815fcdf57c8e7211513964d775dc4566d94f00"
+    ],
+    [
+     "4.19.0",
+     "5c298b0d23ea1e70a7e277aeffec93785696d90f12d0b02e416ac4fda826f294"
+    ],
+    [
+     "4.19.2",
+     "a2093ad21a688d409ac38d2bec465fabf0da73fb0ed6483810e1f609f9c4a349"
+    ]
+   ],
+   "meta": {
+    "subkind": "arch-pkg-zst",
+    "n_versions": 3
+   }
+  },
+  {
+   "case": "pkg-zst/criu",
+   "versions": [
+    [
+     "4.2.1",
+     "72ab16a96bb42f598afce2c2780884259699a2961b5ae4cc4b8c5e352f4861f6"
+    ],
+    [
+     "4.3",
+     "43ba9479be16b1565786938988a102f8e02e6e238a9c780a49f1b06465766396"
+    ],
+    [
+     "4.3.1",
+     "b3af13510c9bc24035a8e80f6e4c524d57f8c2c231935431e67b704735cb714a"
+    ]
+   ],
+   "meta": {
+    "subkind": "arch-pkg-zst",
+    "n_versions": 3
+   }
+  },
+  {
+   "case": "pkg-zst/dante",
+   "versions": [
+    [
+     "1.4.2",
+     "34f584aff390ff54f754021319303f734940e5e4af53b7d0853b0aadfdd36b71"
+    ],
+    [
+     "1.4.3",
+     "82a154bfac41c02edb30db3bcd89b0a2a5b6d4ba9baebe5304be011ce8e94fa6"
+    ],
+    [
+     "1.4.4",
+     "464aac731cbfabb85ff5586e7f96f0dafea30263123bc6eabaa68f9c83430c64"
+    ]
+   ],
+   "meta": {
+    "subkind": "arch-pkg-zst",
+    "n_versions": 3
+   }
+  },
+  {
+   "case": "pkg-zst/ddcutil",
+   "versions": [
+    [
+     "3.0.0",
+     "0d40dfff971fef08eb945a9a69daff98e7659dd6d021120fe3813d11276a4b45"
+    ],
+    [
+     "3.0.1",
+     "7085a918c228dbc0bdb0ac7ebf44d294d5bee7f1efb3804f22a4622a7c997e0c"
+    ],
+    [
+     "3.0.2",
+     "409eb5cc5d15d9b15d4ac2abeb6a0ed1f41cdece08ccc1b9334051e076ed9ce0"
+    ]
+   ],
+   "meta": {
+    "subkind": "arch-pkg-zst",
+    "n_versions": 3
+   }
+  },
+  {
+   "case": "pkg-zst/dnscrypt-proxy",
+   "versions": [
+    [
+     "2.1.20",
+     "0088f3fbb8388b92f4b042e18096beec43faf572f22e4ca507c0b79badbf58b3"
+    ],
+    [
+     "2.1.21",
+     "c43d3b686030bf4bcbaa12360ce66090d5d774426025de474d544f3649b07cc4"
+    ],
+    [
+     "2.1.22",
+     "6afbd2f9c38de6a7df485ca2c25417fa90c78994a717cff7104d70c4e7b80a7f"
+    ]
+   ],
+   "meta": {
+    "subkind": "arch-pkg-zst",
+    "n_versions": 3
+   }
+  },
+  {
+   "case": "pkg-zst/dracut",
+   "versions": [
+    [
+     "110",
+     "9499bd5af075ec450ca9e92c2924361ea0241f518dbc843a5aca01726d1876b5"
+    ],
+    [
+     "111",
+     "3470cd86785c2267f56196bad61410869d0ed8da402fa1ad7fe2848c1c24b900"
+    ],
+    [
+     "112",
+     "8f74aa47b43b1959c1ea4e284b69d5daed4c7fad047932451a539c512d927a2c"
+    ]
+   ],
+   "meta": {
+    "subkind": "arch-pkg-zst",
+    "n_versions": 3
+   }
+  },
+  {
+   "case": "pkg-zst/fio",
+   "versions": [
+    [
+     "3.42",
+     "46348f06a899a1f8c26b6520b5ae8b2c30754a84d8abe55002ea3d01b83a06fb"
+    ],
+    [
+     "3.43",
+     "f781bbe9474f5235c2b132da376e3793ac51af241c8fc11baebde214623bfb87"
+    ]
+   ],
+   "meta": {
+    "subkind": "arch-pkg-zst",
+    "n_versions": 2
+   }
+  },
+  {
+   "case": "pkg-zst/firejail",
+   "versions": [
+    [
+     "0.9.82",
+     "8f79b0187e2acc0913fec97e485dbf6166606361592dc9f7c474d1e889ccd613"
+    ],
+    [
+     "0.9.82.2",
+     "44892b67bd309c5cf1f4645aa1cc8e7245563f3143fead2be3be110468398f1b"
+    ]
+   ],
+   "meta": {
+    "subkind": "arch-pkg-zst",
+    "n_versions": 2
+   }
+  },
+  {
+   "case": "pkg-zst/gparted",
+   "versions": [
+    [
+     "1.8.0",
+     "ac063a62fc81b7968c3fa97eba089377532b190f6969c8e485a67b296712db20"
+    ],
+    [
+     "1.8.1",
+     "dcfca31ba469f41817c182ce578818160d73dd94ea58e94bf347bac21bed1480"
+    ]
+   ],
+   "meta": {
+    "subkind": "arch-pkg-zst",
+    "n_versions": 2
+   }
+  },
+  {
+   "case": "pkg-zst/gnumeric",
+   "versions": [
+    [
+     "1.12.61",
+     "6614588f3dbfd26e7d71029f9bea0ef7ba19d4713b715a32ae33a3e7cf69304b"
+    ],
+    [
+     "1.12.62",
+     "62e36b6a81170c03e00ced72eacd9e70506f7daf7364792dd4b5642ecbbbad57"
+    ]
+   ],
+   "meta": {
+    "subkind": "arch-pkg-zst",
+    "n_versions": 2
+   }
+  },
+  {
+   "case": "pkg-zst/gthumb",
+   "versions": [
+    [
+     "4.0.3",
+     "e2f16156d06ad15681c638f9077eeee1f8f8288b4dcb4bc744ae4f91eb687214"
+    ],
+    [
+     "4.0.4",
+     "dc60a4334bc45f47f7f3229a6e78b621a3293b30318a52236832c2ad5d25540c"
+    ]
+   ],
+   "meta": {
+    "subkind": "arch-pkg-zst",
+    "n_versions": 2
+   }
+  },
+  {
+   "case": "pkg-zst-cs/gnucobol",
+   "versions": [
+    [
+     "3.1.2",
+     "d8d772cac65811d6f613e7b29489f6c7b0571b52134dd106d486a0781b68e809"
+    ],
+    [
+     "3.2",
+     "76d40f50cf3bd5873d0213034a407238839f81919cd7ee5f1bdad1b37a6e2e4d"
+    ]
+   ],
+   "meta": {
+    "subkind": "zstd-content-sized",
+    "origin": "constructed"
+   }
+  },
+  {
+   "case": "pkg-zst-cs/gprolog",
+   "versions": [
+    [
+     "1.4.5",
+     "7e6e4bc23c01952363348833cc841e0c790092c1386ad6e340ed2809e7ba9cf3"
+    ],
+    [
+     "1.5.0",
+     "c84612431362dc37a74a0eb5575b892f0f1394be793b90d0612d8419361634a7"
+    ]
+   ],
+   "meta": {
+    "subkind": "zstd-content-sized",
+    "origin": "constructed"
+   }
+  },
+  {
+   "case": "pkg-zst-cs/gv",
+   "versions": [
+    [
+     "3.7.3",
+     "33b03a869bae3aea0d4cecea96d6b56794ea76c2ce7131845ecef986afdecde5"
+    ],
+    [
+     "3.7.4",
+     "74dcb39e8b76a06ef990792e4be43e2bffbda55e002b0ce2c797dd2656977a3b"
+    ]
+   ],
+   "meta": {
+    "subkind": "zstd-content-sized",
+    "origin": "constructed"
+   }
+  },
+  {
+   "case": "pkg-zst-cs/idutils",
+   "versions": [
+    [
+     "4.2",
+     "a9b85daa86c49e2177e438ccef2edffb13769a2eb2a98e557a1686f666ba2425"
+    ],
+    [
+     "4.5",
+     "d2c18fff4dedc282c2ae07f0db3bc14ba35040d742b7465b5ef6fd7ca678ac3d"
+    ]
+   ],
+   "meta": {
+    "subkind": "zstd-content-sized",
+    "origin": "constructed"
+   }
+  },
+  {
+   "case": "pkg-zst-cs/libcdio",
+   "versions": [
+    [
+     "1.1.0",
+     "847113ea8fef71ea70d4de11453f8882baffd03dc6325e2729bc98597d31b09f"
+    ],
+    [
+     "2.0.0",
+     "c3d447b27ad65bad9cf4a6968b32dd37a3ef825e96d1a1f4b34116292ee0ae40"
+    ]
+   ],
+   "meta": {
+    "subkind": "zstd-content-sized",
+    "origin": "constructed"
+   }
+  }
+ ],
+ "missing": []
+}

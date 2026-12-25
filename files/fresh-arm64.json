@@ -1,0 +1,1424 @@
+{
+ "format": 1,
+ "set": "fresh-arm64",
+ "split": "fresh",
+ "layout": "adj_jump",
+ "snapshot_date": "2026-12-23",
+ "seed": "20261223",
+ "about": "Tier 2 fresh unseen ARM64 executables: 10 Linux ELF arm64 + 10 thin macOS Mach-O arm64 x 3 releases, 2 pairs/case (v2->v3 adj + v1->v3 jump = 40 pairs).",
+ "files": {
+  "4357b38ac63c1e425f190819fd2ee078f13e01a6d7559b15811154e2475df5e4": {
+   "sha256": "4357b38ac63c1e425f190819fd2ee078f13e01a6d7559b15811154e2475df5e4",
+   "size": 49283232,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/juanfont/headscale/releases/download/v0.29.7/headscale_0.29.7_linux_arm64",
+    "archive_sha256": "4357b38ac63c1e425f190819fd2ee078f13e01a6d7559b15811154e2475df5e4",
+    "archive_sha1": null,
+    "archive_size": 49283232,
+    "unpack": null
+   }
+  },
+  "0b02e6f23e0fc3cbe679f9fd3abf9933f6c579e1cb7fca94e2d921d15948b755": {
+   "sha256": "0b02e6f23e0fc3cbe679f9fd3abf9933f6c579e1cb7fca94e2d921d15948b755",
+   "size": 49283232,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/juanfont/headscale/releases/download/v0.29.8/headscale_0.29.8_linux_arm64",
+    "archive_sha256": "0b02e6f23e0fc3cbe679f9fd3abf9933f6c579e1cb7fca94e2d921d15948b755",
+    "archive_sha1": null,
+    "archive_size": 49283232,
+    "unpack": null
+   }
+  },
+  "06a6bd3a64847786bac16c1ee27a9fbd77e9bdeae2341c53b076e32acf30cea9": {
+   "sha256": "06a6bd3a64847786bac16c1ee27a9fbd77e9bdeae2341c53b076e32acf30cea9",
+   "size": 49152160,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/juanfont/headscale/releases/download/v0.29.9/headscale_0.29.9_linux_arm64",
+    "archive_sha256": "06a6bd3a64847786bac16c1ee27a9fbd77e9bdeae2341c53b076e32acf30cea9",
+    "archive_sha1": null,
+    "archive_size": 49152160,
+    "unpack": null
+   }
+  },
+  "dbf93b573fd7f70ab7d619abbddbe64f71e5dd2b5f2bef5b8e9d04a32332ec86": {
+   "sha256": "dbf93b573fd7f70ab7d619abbddbe64f71e5dd2b5f2bef5b8e9d04a32332ec86",
+   "size": 33816736,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.1/AdGuardHome_linux_arm64.tar.gz",
+    "archive_sha256": "65f64d207757b6335a79cae2c4de5576c61d42baefd09486dab4df8102ffd34e",
+    "archive_sha1": null,
+    "archive_size": 11734419,
+    "unpack": "./AdGuardHome/AdGuardHome"
+   }
+  },
+  "49f6fa9e406156c74f9f2c76e45c9a9cde05d07f69bae5d3343541e034c30a92": {
+   "sha256": "49f6fa9e406156c74f9f2c76e45c9a9cde05d07f69bae5d3343541e034c30a92",
+   "size": 33620128,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.2/AdGuardHome_linux_arm64.tar.gz",
+    "archive_sha256": "811d8c8a0ef66cc2950b98b0becf62d2f065b0306d2d8b5fba4f60c763ea0835",
+    "archive_sha1": null,
+    "archive_size": 11703993,
+    "unpack": "./AdGuardHome/AdGuardHome"
+   }
+  },
+  "4c1dc3218e64f3a7436d17d15645f6617198a03cd911ccb6bdcaf43765afa001": {
+   "sha256": "4c1dc3218e64f3a7436d17d15645f6617198a03cd911ccb6bdcaf43765afa001",
+   "size": 33685664,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.3/AdGuardHome_linux_arm64.tar.gz",
+    "archive_sha256": "87ccc0d235f4d6b1746ca173d4df9e6badda0a03ff91c499c4bf6d2df78cee45",
+    "archive_sha1": null,
+    "archive_size": 11733598,
+    "unpack": "./AdGuardHome/AdGuardHome"
+   }
+  },
+  "be90794d3e6ee77a3f94b66041a2e471f190d5d96d6dd2d95e1b444b30589055": {
+   "sha256": "be90794d3e6ee77a3f94b66041a2e471f190d5d96d6dd2d95e1b444b30589055",
+   "size": 36307070,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.51.2/v2ray-linux-arm64-v8a.zip",
+    "archive_sha256": "0fd8a6cee265e2245b7aff460176056f9777b2e47d5b0680e3e635d827340485",
+    "archive_sha1": null,
+    "archive_size": 17755678,
+    "unpack": "v2ray"
+   }
+  },
+  "7d1109d78f03581be001359540ac7a9faead8d591acd1aa9efa419312c80287c": {
+   "sha256": "7d1109d78f03581be001359540ac7a9faead8d591acd1aa9efa419312c80287c",
+   "size": 36372606,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.52.0/v2ray-linux-arm64-v8a.zip",
+    "archive_sha256": "bd87731c32d429eb6986f2a7484b4a78bfc1be4a4de1e25901265c52aa854970",
+    "archive_sha1": null,
+    "archive_size": 17782849,
+    "unpack": "v2ray"
+   }
+  },
+  "2dac4128ef8edb0cf64d56dfead709684664d499a1081c4fc10af5ca79c78e60": {
+   "sha256": "2dac4128ef8edb0cf64d56dfead709684664d499a1081c4fc10af5ca79c78e60",
+   "size": 36700286,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-linux-arm64-v8a.zip",
+    "archive_sha256": "2bda03a3d6b93122cb418504dc1c9ada10f99ae6be58a1fcc4a5ca1a01e12a30",
+    "archive_sha1": null,
+    "archive_size": 17930791,
+    "unpack": "v2ray"
+   }
+  },
+  "657f2ae176f8214d4197eb52ca3dc122d44b2007ef9313a47061d9869a2cca67": {
+   "sha256": "657f2ae176f8214d4197eb52ca3dc122d44b2007ef9313a47061d9869a2cca67",
+   "size": 34078882,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/grafana/loki/releases/download/v3.6.23/loki-canary-linux-arm64.zip",
+    "archive_sha256": "b5f0733b6876d5ebeb53577a115bdc9dec401bfe7928ee1cfcd147fac33a2ec5",
+    "archive_sha1": null,
+    "archive_size": 11544680,
+    "unpack": "loki-canary-linux-arm64"
+   }
+  },
+  "7070e3b72cee17472cff9948250e73925ec4b8936dfc3707f82939507fbd27bc": {
+   "sha256": "7070e3b72cee17472cff9948250e73925ec4b8936dfc3707f82939507fbd27bc",
+   "size": 34734242,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/grafana/loki/releases/download/v3.7.11/loki-canary-linux-arm64.zip",
+    "archive_sha256": "80e198c9bd293536d9856250999235aadc60607a5f3d26b1674e0bdb8f2a2b8a",
+    "archive_sha1": null,
+    "archive_size": 11844886,
+    "unpack": "loki-canary-linux-arm64"
+   }
+  },
+  "52475236abb05eaf44d79e94ac05e6850a8dc19e222444540fb4bd7d4fa84a48": {
+   "sha256": "52475236abb05eaf44d79e94ac05e6850a8dc19e222444540fb4bd7d4fa84a48",
+   "size": 34078882,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/grafana/loki/releases/download/v3.6.24/loki-canary-linux-arm64.zip",
+    "archive_sha256": "32c9b48b7a2869bfc2c468bdb1dfcdd4d7e8f097e4c3b1b7bcfb49c4e434a879",
+    "archive_sha1": null,
+    "archive_size": 11546047,
+    "unpack": "loki-canary-linux-arm64"
+   }
+  },
+  "e7accad87340ea9023ef10a20bb3c3f64e19cc8af083f4fc344770b1a4359dad": {
+   "sha256": "e7accad87340ea9023ef10a20bb3c3f64e19cc8af083f4fc344770b1a4359dad",
+   "size": 24397178,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/slackhq/nebula/releases/download/v1.11.1/nebula-linux-arm64.tar.gz",
+    "archive_sha256": "e82e0ef4d20570b9411ee9c4c325b151b6414253a28191b58e9b8dc1d9761ecf",
+    "archive_sha1": null,
+    "archive_size": 16897346,
+    "unpack": "nebula"
+   }
+  },
+  "e59c1cbaeaec58936ef4b94265d3b0827a504e98575133094940b2e63e009c38": {
+   "sha256": "e59c1cbaeaec58936ef4b94265d3b0827a504e98575133094940b2e63e009c38",
+   "size": 24409589,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/slackhq/nebula/releases/download/v1.11.2/nebula-linux-arm64.tar.gz",
+    "archive_sha256": "85d10e7bc2d121193c1392a1a919172ded7c413f46e602138281cfa9fa1b0231",
+    "archive_sha1": null,
+    "archive_size": 16914603,
+    "unpack": "nebula"
+   }
+  },
+  "4c095d53563e270b7a4f91a07949dbf44ed2944ff9efac9314f5f48c8b21a298": {
+   "sha256": "4c095d53563e270b7a4f91a07949dbf44ed2944ff9efac9314f5f48c8b21a298",
+   "size": 20688091,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/slackhq/nebula/releases/download/v1.12.0/nebula-linux-arm64.tar.gz",
+    "archive_sha256": "1279bdde8ccaa0e8c0f90276a295cb471a1d10b5a5308d68d3ed519803df503a",
+    "archive_sha1": null,
+    "archive_size": 15823606,
+    "unpack": "nebula"
+   }
+  },
+  "b7351f0d95384ff09e1865777d18c25054578755c9caa83196583775c0f35bf9": {
+   "sha256": "b7351f0d95384ff09e1865777d18c25054578755c9caa83196583775c0f35bf9",
+   "size": 26472616,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/VictoriaMetrics/VictoriaMetrics/releases/download/v1.158.0/victoria-metrics-linux-arm64-v1.158.0.tar.gz",
+    "archive_sha256": "e3ae7b253a1b949e3e37c8eec70b97e7d767e9a09974a83b28e2ec72381729aa",
+    "archive_sha1": null,
+    "archive_size": 13500866,
+    "unpack": "victoria-metrics-prod"
+   }
+  },
+  "4503794b504ff94d75e33713db5b769a86a12c46f082052b6216aef3987953d2": {
+   "sha256": "4503794b504ff94d75e33713db5b769a86a12c46f082052b6216aef3987953d2",
+   "size": 26443864,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/VictoriaMetrics/VictoriaMetrics/releases/download/v1.148.12/victoria-metrics-linux-arm64-v1.148.12-enterprise.tar.gz",
+    "archive_sha256": "7d422e8f8e89d137307442168d07bbbb9ff6e03b9dfc85db133fb5a991045393",
+    "archive_sha1": null,
+    "archive_size": 26519885,
+    "unpack": "victoria-metrics-prod-fips"
+   }
+  },
+  "f3a0dee2f9defeafc52eb73e5d1d2a4ced7a5c4de4c1c0eeb2e54ac656155d87": {
+   "sha256": "f3a0dee2f9defeafc52eb73e5d1d2a4ced7a5c4de4c1c0eeb2e54ac656155d87",
+   "size": 27052272,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/VictoriaMetrics/VictoriaMetrics/releases/download/v1.159.0/victoria-metrics-linux-arm64-v1.159.0.tar.gz",
+    "archive_sha256": "84399116f791ab473fb3d9cf0185e8d6cd6f0d2a6cac4f4a251a4613fa04c67d",
+    "archive_sha1": null,
+    "archive_size": 13836092,
+    "unpack": "victoria-metrics-prod"
+   }
+  },
+  "92f976a9f7b77f714bf49600ec7bc26e37a21785ab9c309d563a34257faf8dc1": {
+   "sha256": "92f976a9f7b77f714bf49600ec7bc26e37a21785ab9c309d563a34257faf8dc1",
+   "size": 34598656,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/rqlite/rqlite/releases/download/v10.10.0/rqlite-v10.10.0-linux-arm64.tar.gz",
+    "archive_sha256": "649f6654815ead560f251c53b24504b9de8b31cb66b5ce6acaf8e3a4f277918d",
+    "archive_sha1": null,
+    "archive_size": 17083233,
+    "unpack": "rqlite-v10.10.0-linux-arm64/rqlited"
+   }
+  },
+  "1c1736173e946a3c6afe4770e0a3f0eb3f62df58d725acfb9d70fb48c127b940": {
+   "sha256": "1c1736173e946a3c6afe4770e0a3f0eb3f62df58d725acfb9d70fb48c127b940",
+   "size": 34672480,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/rqlite/rqlite/releases/download/v10.10.1/rqlite-v10.10.1-linux-arm64.tar.gz",
+    "archive_sha256": "e834f1cfb5b499b0dc02a0610ce696be989d0fca3b8233a9907e77fbeaf84eff",
+    "archive_sha1": null,
+    "archive_size": 17108349,
+    "unpack": "rqlite-v10.10.1-linux-arm64/rqlited"
+   }
+  },
+  "7754028fe59153f3a8f85d39e27d7b1ecc94e323c3030571bb267e1557d60b51": {
+   "sha256": "7754028fe59153f3a8f85d39e27d7b1ecc94e323c3030571bb267e1557d60b51",
+   "size": 34680672,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/rqlite/rqlite/releases/download/v10.10.2/rqlite-v10.10.2-linux-arm64.tar.gz",
+    "archive_sha256": "b045980ee060fbc514ff39de43ce3d2c243496f2d6f35a3119f21c86edd7cf87",
+    "archive_sha1": null,
+    "archive_size": 17112051,
+    "unpack": "rqlite-v10.10.2-linux-arm64/rqlited"
+   }
+  },
+  "dd70759fdd210ea10e16d44a8072356f74789da2d58fd1a7f3b9bb08922b9c40": {
+   "sha256": "dd70759fdd210ea10e16d44a8072356f74789da2d58fd1a7f3b9bb08922b9c40",
+   "size": 39805741,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/oauth2-proxy/oauth2-proxy/releases/download/v7.15.4/oauth2-proxy-v7.15.4.linux-arm64.tar.gz",
+    "archive_sha256": "b3fb0b61aecfb4b776dccb6daff406676ed0ead74245dc6e4bdf71f993eb1710",
+    "archive_sha1": null,
+    "archive_size": 18091022,
+    "unpack": "oauth2-proxy-v7.15.4.linux-arm64/oauth2-proxy"
+   }
+  },
+  "01866aac49ce52ed68998e73349251c9ec9917998ee9f2e78c349ffa5062a4bf": {
+   "sha256": "01866aac49ce52ed68998e73349251c9ec9917998ee9f2e78c349ffa5062a4bf",
+   "size": 39969006,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/oauth2-proxy/oauth2-proxy/releases/download/v7.15.5/oauth2-proxy-v7.15.5.linux-arm64.tar.gz",
+    "archive_sha256": "ebef73d06a05f76a03b0b2f95aa8424c10201228bd64621a2a7d375ce44dd637",
+    "archive_sha1": null,
+    "archive_size": 18152870,
+    "unpack": "oauth2-proxy-v7.15.5.linux-arm64/oauth2-proxy"
+   }
+  },
+  "b02786f0b16abdc99a399099c2b186de816c5578d8c1bff99a5555ae26a9a7d2": {
+   "sha256": "b02786f0b16abdc99a399099c2b186de816c5578d8c1bff99a5555ae26a9a7d2",
+   "size": 40449496,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/oauth2-proxy/oauth2-proxy/releases/download/v7.15.6/oauth2-proxy-v7.15.6.linux-arm64.tar.gz",
+    "archive_sha256": "3593e50daa517eaa8f8d0966b95786a61a4cdf491694dc9091b8cd32daa85d56",
+    "archive_sha1": null,
+    "archive_size": 18414403,
+    "unpack": "oauth2-proxy-v7.15.6.linux-arm64/oauth2-proxy"
+   }
+  },
+  "7b67ff06303137ed88503987d0cca090a9e8a439c492aefd7ea25ede7c56000c": {
+   "sha256": "7b67ff06303137ed88503987d0cca090a9e8a439c492aefd7ea25ede7c56000c",
+   "size": 47251640,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/kopia/kopia/releases/download/v0.22.3/kopia-0.22.3-linux-arm64.tar.gz",
+    "archive_sha256": "7925a64d0a8a121282d7f26e510d500f39d27573bfffbbfd38750b4c807ead3d",
+    "archive_sha1": null,
+    "archive_size": 15031658,
+    "unpack": "kopia-0.22.3-linux-arm64/kopia"
+   }
+  },
+  "ba7c4429da6ea6c65ead1a4ec902631fddcb890fa3b2c2c108c36119f46de20c": {
+   "sha256": "ba7c4429da6ea6c65ead1a4ec902631fddcb890fa3b2c2c108c36119f46de20c",
+   "size": 47775928,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/kopia/kopia/releases/download/v0.23.0/kopia-0.23.0-linux-arm64.tar.gz",
+    "archive_sha256": "6fdceaf8cca13f8e79c0efa178dbd92afa6c845e74b6ad8168b94269166e587c",
+    "archive_sha1": null,
+    "archive_size": 15229815,
+    "unpack": "kopia-0.23.0-linux-arm64/kopia"
+   }
+  },
+  "7986754bdc38d8bbb1d03368c22f7a499171f3f0bec86b834a8153fb1b58ab06": {
+   "sha256": "7986754bdc38d8bbb1d03368c22f7a499171f3f0bec86b834a8153fb1b58ab06",
+   "size": 48103608,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/kopia/kopia/releases/download/v0.23.1/kopia-0.23.1-linux-arm64.tar.gz",
+    "archive_sha256": "a4ffbc019e0b0f932e2632054e73ec521dc1e80172a00095369c53ecf4e5a6cb",
+    "archive_sha1": null,
+    "archive_size": 15309817,
+    "unpack": "kopia-0.23.1-linux-arm64/kopia"
+   }
+  },
+  "8f64101d95039b5173b6e24422a207b6a94df43f6bb299e230144570c4c994b8": {
+   "sha256": "8f64101d95039b5173b6e24422a207b6a94df43f6bb299e230144570c4c994b8",
+   "size": 51183778,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/benbjohnson/litestream/releases/download/v0.5.19/litestream-0.5.19-linux-arm64.tar.gz",
+    "archive_sha256": "031b0929c903a52b3a90177f16c168b837bd01978027237806fdca88bbd970f9",
+    "archive_sha1": null,
+    "archive_size": 15994066,
+    "unpack": "litestream"
+   }
+  },
+  "0a3bc2dcac2943b50c61c6512ac832e53f6347a821dac6d7bc788ef15d9dc32d": {
+   "sha256": "0a3bc2dcac2943b50c61c6512ac832e53f6347a821dac6d7bc788ef15d9dc32d",
+   "size": 51314850,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/benbjohnson/litestream/releases/download/v0.5.20/litestream-0.5.20-linux-arm64.tar.gz",
+    "archive_sha256": "3d6161620c67fbaa040e17a3cc829216199ecb6b0e0773d77ea93b0c75230328",
+    "archive_sha1": null,
+    "archive_size": 16039536,
+    "unpack": "litestream"
+   }
+  },
+  "e715494c104e581faf9a744ea8e6a828bbc66b7d745f1c7f04b8c5eab9b8bb4b": {
+   "sha256": "e715494c104e581faf9a744ea8e6a828bbc66b7d745f1c7f04b8c5eab9b8bb4b",
+   "size": 53543074,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/benbjohnson/litestream/releases/download/v0.5.21/litestream-0.5.21-linux-arm64.tar.gz",
+    "archive_sha256": "9633042e7586712b44412c8e4326175cb27ffd23f44696a2cea82100685be066",
+    "archive_sha1": null,
+    "archive_size": 16775414,
+    "unpack": "litestream"
+   }
+  },
+  "1c2e772f35a61142a1582fba5e8919adaeace9a9b2abddd039f9872141585df0": {
+   "sha256": "1c2e772f35a61142a1582fba5e8919adaeace9a9b2abddd039f9872141585df0",
+   "size": 50073026,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/juanfont/headscale/releases/download/v0.29.7/headscale_0.29.7_darwin_arm64",
+    "archive_sha256": "1c2e772f35a61142a1582fba5e8919adaeace9a9b2abddd039f9872141585df0",
+    "archive_sha1": null,
+    "archive_size": 50073026,
+    "unpack": null
+   }
+  },
+  "7348ad39eabc943dad14b78d268bd43c2189aae34756ee60e5f09ce36b54c4d3": {
+   "sha256": "7348ad39eabc943dad14b78d268bd43c2189aae34756ee60e5f09ce36b54c4d3",
+   "size": 50073058,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/juanfont/headscale/releases/download/v0.29.8/headscale_0.29.8_darwin_arm64",
+    "archive_sha256": "7348ad39eabc943dad14b78d268bd43c2189aae34756ee60e5f09ce36b54c4d3",
+    "archive_sha1": null,
+    "archive_size": 50073058,
+    "unpack": null
+   }
+  },
+  "cccc19dbfc704f150ba8be5ee5195091ea2f45a98588e3e7923c698d5bce10e9": {
+   "sha256": "cccc19dbfc704f150ba8be5ee5195091ea2f45a98588e3e7923c698d5bce10e9",
+   "size": 49862818,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/juanfont/headscale/releases/download/v0.29.9/headscale_0.29.9_darwin_arm64",
+    "archive_sha256": "cccc19dbfc704f150ba8be5ee5195091ea2f45a98588e3e7923c698d5bce10e9",
+    "archive_sha1": null,
+    "archive_size": 49862818,
+    "unpack": null
+   }
+  },
+  "be49ebdc17bf4f85318ebabe47423ba854e02609a19616ba9176edbfb9d6b791": {
+   "sha256": "be49ebdc17bf4f85318ebabe47423ba854e02609a19616ba9176edbfb9d6b791",
+   "size": 34314002,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.1/AdGuardHome_darwin_arm64.zip",
+    "archive_sha256": "3eff4f8a08e7981a9a92dfb37264386ce49f88cb555a53d4c463decdaf14ceae",
+    "archive_sha1": null,
+    "archive_size": 12097887,
+    "unpack": "AdGuardHome/AdGuardHome"
+   }
+  },
+  "03c52933503595c22e654e07571d5849f2dd9b472cb5dd1ad1005bf29140c413": {
+   "sha256": "03c52933503595c22e654e07571d5849f2dd9b472cb5dd1ad1005bf29140c413",
+   "size": 34195378,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.2/AdGuardHome_darwin_arm64.zip",
+    "archive_sha256": "f812cfa792abbefbd66aca1296e3b971afe6e980e0628bc89a5b046d41e9ca8b",
+    "archive_sha1": null,
+    "archive_size": 12061517,
+    "unpack": "AdGuardHome/AdGuardHome"
+   }
+  },
+  "347017fd7834701e494fccef206deee264602672a8c42d795bae3146f0a371aa": {
+   "sha256": "347017fd7834701e494fccef206deee264602672a8c42d795bae3146f0a371aa",
+   "size": 34246450,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.3/AdGuardHome_darwin_arm64.zip",
+    "archive_sha256": "50f5f09d8779ec8330ccd5a2070e398ef848fe35fe25b975d4873d1e977ccbe7",
+    "archive_sha1": null,
+    "archive_size": 12095321,
+    "unpack": "AdGuardHome/AdGuardHome"
+   }
+  },
+  "3770bb74e58f93b28c0c35e0f52007c0787827532148e74eac6ab1349640a7fd": {
+   "sha256": "3770bb74e58f93b28c0c35e0f52007c0787827532148e74eac6ab1349640a7fd",
+   "size": 37340850,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.51.2/v2ray-macos-arm64-v8a.zip",
+    "archive_sha256": "16203112011008b3129fb4e829bd29733173e8559539b77af6df8d003a12c4fe",
+    "archive_sha1": null,
+    "archive_size": 18254399,
+    "unpack": "v2ray"
+   }
+  },
+  "746a44e183d431c8fbfed857be4383191dfe9b67bb20e66214df4e0b211f5f34": {
+   "sha256": "746a44e183d431c8fbfed857be4383191dfe9b67bb20e66214df4e0b211f5f34",
+   "size": 37426914,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.52.0/v2ray-macos-arm64-v8a.zip",
+    "archive_sha256": "0763f1c00b78741f0847536177b5a8902cc366c3f9c7b4d08a7c90fff671f186",
+    "archive_sha1": null,
+    "archive_size": 18286099,
+    "unpack": "v2ray"
+   }
+  },
+  "2cbac9546e02d732e657cfa415aad222acd7ced5a55c1f7f04313f46c3f5852a": {
+   "sha256": "2cbac9546e02d732e657cfa415aad222acd7ced5a55c1f7f04313f46c3f5852a",
+   "size": 37578594,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-macos-arm64-v8a.zip",
+    "archive_sha256": "75d0b4bf571b33aff8fb3eacb4a7ff16061a2d227503d75c5247852ef0958b15",
+    "archive_sha1": null,
+    "archive_size": 18358846,
+    "unpack": "v2ray"
+   }
+  },
+  "7278815dab4e69c506fb0d1edf4f64339f72b8be949de3e1cc69e0362d4c4ecb": {
+   "sha256": "7278815dab4e69c506fb0d1edf4f64339f72b8be949de3e1cc69e0362d4c4ecb",
+   "size": 35325602,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/grafana/loki/releases/download/v3.6.23/loki-canary-darwin-arm64.zip",
+    "archive_sha256": "3b8904c004790d80809f3453fd8d9531ce152724163b1c064eb27165f7af7347",
+    "archive_sha1": null,
+    "archive_size": 12111570,
+    "unpack": "loki-canary-darwin-arm64"
+   }
+  },
+  "80de778bc277da500cbf99b4470daefd7dbee5a17cbec7ead1c26068b1212f7d": {
+   "sha256": "80de778bc277da500cbf99b4470daefd7dbee5a17cbec7ead1c26068b1212f7d",
+   "size": 36026098,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/grafana/loki/releases/download/v3.7.11/loki-canary-darwin-arm64.zip",
+    "archive_sha256": "e547417cb4622927cb48d4a17859a75a51519fb8a96862499aa05567639afafc",
+    "archive_sha1": null,
+    "archive_size": 12442463,
+    "unpack": "loki-canary-darwin-arm64"
+   }
+  },
+  "1d170b69aab202421bf07b52df7f8730e192f668d7a567731a03116e09a7d4b9": {
+   "sha256": "1d170b69aab202421bf07b52df7f8730e192f668d7a567731a03116e09a7d4b9",
+   "size": 35342066,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/grafana/loki/releases/download/v3.6.24/loki-canary-darwin-arm64.zip",
+    "archive_sha256": "e6ff0757f578c32d69e5460fd76500566c1ffcfc05fd349be762c21a0b38411e",
+    "archive_sha1": null,
+    "archive_size": 12113898,
+    "unpack": "loki-canary-darwin-arm64"
+   }
+  },
+  "d31088f7dd27faa066c2eb15bcb77941e281411688503740fbd6dd4fadd02121": {
+   "sha256": "d31088f7dd27faa066c2eb15bcb77941e281411688503740fbd6dd4fadd02121",
+   "size": 25780706,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/VictoriaMetrics/VictoriaMetrics/releases/download/v1.158.0/victoria-metrics-darwin-arm64-v1.158.0.tar.gz",
+    "archive_sha256": "80f6fb9282ad51359733083c39f81f8bbe8e169a9227ff07214217ecb13ae330",
+    "archive_sha1": null,
+    "archive_size": 13537939,
+    "unpack": "victoria-metrics-prod"
+   }
+  },
+  "06e8e5b98d9d5be38d0bca9529391aa22a67c426a3a5dc270e5859613c2ba90a": {
+   "sha256": "06e8e5b98d9d5be38d0bca9529391aa22a67c426a3a5dc270e5859613c2ba90a",
+   "size": 25596850,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/VictoriaMetrics/VictoriaMetrics/releases/download/v1.148.12/victoria-metrics-darwin-arm64-v1.148.12-enterprise.tar.gz",
+    "archive_sha256": "9a20046e3c62ab64911a894a6a33fdd1c2deab7f3b3e5046d4793d572f5c3153",
+    "archive_sha1": null,
+    "archive_size": 26292716,
+    "unpack": "victoria-metrics-prod-fips"
+   }
+  },
+  "0d64c8fed06ea39655100e4db285846c1879662048c43dede79fb296fb59f97a": {
+   "sha256": "0d64c8fed06ea39655100e4db285846c1879662048c43dede79fb296fb59f97a",
+   "size": 26169106,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/VictoriaMetrics/VictoriaMetrics/releases/download/v1.159.0/victoria-metrics-darwin-arm64-v1.159.0.tar.gz",
+    "archive_sha256": "28b051ce15d757c5f51777ce8def711f203446ea10d907586ca956ee3057004c",
+    "archive_sha1": null,
+    "archive_size": 13760409,
+    "unpack": "victoria-metrics-prod"
+   }
+  },
+  "a9396052072cde9afe1bb21882e01e1145af73d4b3a508d969d3a2ecbe2cce0d": {
+   "sha256": "a9396052072cde9afe1bb21882e01e1145af73d4b3a508d969d3a2ecbe2cce0d",
+   "size": 41478754,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/oauth2-proxy/oauth2-proxy/releases/download/v7.15.4/oauth2-proxy-v7.15.4.darwin-arm64.tar.gz",
+    "archive_sha256": "ec5acdd46df12da2a2449e77aa9e16bc6ff0ad46c87b9e19c8c93c18be6dbb4d",
+    "archive_sha1": null,
+    "archive_size": 19517091,
+    "unpack": "oauth2-proxy-v7.15.4.darwin-arm64/oauth2-proxy"
+   }
+  },
+  "2778690adec93e444edcbceba1238d76bbfa2313f6f14041f032e341eccaaabf": {
+   "sha256": "2778690adec93e444edcbceba1238d76bbfa2313f6f14041f032e341eccaaabf",
+   "size": 41655106,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/oauth2-proxy/oauth2-proxy/releases/download/v7.15.5/oauth2-proxy-v7.15.5.darwin-arm64.tar.gz",
+    "archive_sha256": "b8c9c86e5ad35808753c724e2a64af59ae066f31664973fd68f85bd0a7911ee3",
+    "archive_sha1": null,
+    "archive_size": 19583901,
+    "unpack": "oauth2-proxy-v7.15.5.darwin-arm64/oauth2-proxy"
+   }
+  },
+  "813e6cfe1b3b0cc39c2a1399e461f93112a34cdb985493b104db9f65e5f4c92e": {
+   "sha256": "813e6cfe1b3b0cc39c2a1399e461f93112a34cdb985493b104db9f65e5f4c92e",
+   "size": 42183538,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/oauth2-proxy/oauth2-proxy/releases/download/v7.15.6/oauth2-proxy-v7.15.6.darwin-arm64.tar.gz",
+    "archive_sha256": "e41acbcd4a3f6bc4b50a1b0d25ff3c63074675ee24e60c68cfede20805aa7f17",
+    "archive_sha1": null,
+    "archive_size": 19858584,
+    "unpack": "oauth2-proxy-v7.15.6.darwin-arm64/oauth2-proxy"
+   }
+  },
+  "2cc8863a38f73d9f6f16aa089ebb0ca1e24605e16a07419692c8bf0fbf1ba82b": {
+   "sha256": "2cc8863a38f73d9f6f16aa089ebb0ca1e24605e16a07419692c8bf0fbf1ba82b",
+   "size": 47257680,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/kopia/kopia/releases/download/v0.22.3/kopia-0.22.3-macOS-arm64.tar.gz",
+    "archive_sha256": "75a4b5e3bb58a5914c994418d37cb1e9bcd232a3518f756a2e6d3cf4b99d6997",
+    "archive_sha1": null,
+    "archive_size": 14970880,
+    "unpack": "kopia-0.22.3-macOS-arm64/kopia"
+   }
+  },
+  "3bfab8325708519c80221bd572ad705bea716b4c49266f426de826e4e66fa0bc": {
+   "sha256": "3bfab8325708519c80221bd572ad705bea716b4c49266f426de826e4e66fa0bc",
+   "size": 47820000,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/kopia/kopia/releases/download/v0.23.0/kopia-0.23.0-macOS-arm64.tar.gz",
+    "archive_sha256": "20a1eb89d7ed25190758d2f8394e788c2d82f65cd617f8e37ec848a860ba065b",
+    "archive_sha1": null,
+    "archive_size": 15175680,
+    "unpack": "kopia-0.23.0-macOS-arm64/kopia"
+   }
+  },
+  "2b73694b6cfc3bd064e4db744aa9e9674dc804997a67405351f43c95a9d274fa": {
+   "sha256": "2b73694b6cfc3bd064e4db744aa9e9674dc804997a67405351f43c95a9d274fa",
+   "size": 48150848,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/kopia/kopia/releases/download/v0.23.1/kopia-0.23.1-macOS-arm64.tar.gz",
+    "archive_sha256": "19e6ed637221f4dfd46a46e978ec4c509c386b522d746db2cd6762b217478111",
+    "archive_sha1": null,
+    "archive_size": 15257600,
+    "unpack": "kopia-0.23.1-macOS-arm64/kopia"
+   }
+  },
+  "03b42d9c17b43e63c596f1a7d6b45554d3cb41dbeb0460c764391ed0cdf40648": {
+   "sha256": "03b42d9c17b43e63c596f1a7d6b45554d3cb41dbeb0460c764391ed0cdf40648",
+   "size": 53202866,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/benbjohnson/litestream/releases/download/v0.5.19/litestream-0.5.19-darwin-arm64.tar.gz",
+    "archive_sha256": "83c521ee9d024e3edce9c96c53ec2c9bbda252e935638b1b61dfdd861635c227",
+    "archive_sha1": null,
+    "archive_size": 16885342,
+    "unpack": "litestream"
+   }
+  },
+  "3d111528122ae8292eec343601427b1c3c371dcc2f89946e9a3c0ec764c9bba8": {
+   "sha256": "3d111528122ae8292eec343601427b1c3c371dcc2f89946e9a3c0ec764c9bba8",
+   "size": 53320898,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/benbjohnson/litestream/releases/download/v0.5.20/litestream-0.5.20-darwin-arm64.tar.gz",
+    "archive_sha256": "9427b9027d4e6bd144685d94e739445f5899000e333dc3c894c9f30edf0d16ce",
+    "archive_sha1": null,
+    "archive_size": 16941161,
+    "unpack": "litestream"
+   }
+  },
+  "6aa2a081f8c90df551a102496d6d43e82a05403905ad004b08ec7432eedc583a": {
+   "sha256": "6aa2a081f8c90df551a102496d6d43e82a05403905ad004b08ec7432eedc583a",
+   "size": 55664418,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/benbjohnson/litestream/releases/download/v0.5.21/litestream-0.5.21-darwin-arm64.tar.gz",
+    "archive_sha256": "9a0de599040b90a68f14c8329a173805ca96093f43d37f9053035299ccca6e03",
+    "archive_sha1": null,
+    "archive_size": 17718669,
+    "unpack": "litestream"
+   }
+  },
+  "60ac6e9c608d431141a684cb01b2da4d24023e4bd87d99b7114a56dad8dcb6ee": {
+   "sha256": "60ac6e9c608d431141a684cb01b2da4d24023e4bd87d99b7114a56dad8dcb6ee",
+   "size": 11866688,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/DNSCrypt/dnscrypt-proxy/releases/download/2.1.20/dnscrypt-proxy-macos_arm64-2.1.20.zip",
+    "archive_sha256": "5fddb05d3920efce121ca70f3f7e4f952f9572dd4c9c699ee28722e82ede9434",
+    "archive_sha1": null,
+    "archive_size": 4624856,
+    "unpack": "dnscrypt-proxy"
+   }
+  },
+  "27561ac3ea8bc1f1a8e7a727438da18ed30cdde34f6db371974db51a6b5aaa81": {
+   "sha256": "27561ac3ea8bc1f1a8e7a727438da18ed30cdde34f6db371974db51a6b5aaa81",
+   "size": 11949632,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/DNSCrypt/dnscrypt-proxy/releases/download/2.1.21/dnscrypt-proxy-macos_arm64-2.1.21.zip",
+    "archive_sha256": "7a629803a0eb992003edcfa37f164ddd91c9503115d8555d6a2025eecc8dadf0",
+    "archive_sha1": null,
+    "archive_size": 4644934,
+    "unpack": "dnscrypt-proxy"
+   }
+  },
+  "3bae23dccd16c34c4ee4cc7c23158884fd6678c42d5791c468c2026065fb19b5": {
+   "sha256": "3bae23dccd16c34c4ee4cc7c23158884fd6678c42d5791c468c2026065fb19b5",
+   "size": 11903504,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/DNSCrypt/dnscrypt-proxy/releases/download/2.1.22/dnscrypt-proxy-macos_arm64-2.1.22.zip",
+    "archive_sha256": "6917da9aa2cea030770674a639f66a40e19a908312accc0dfd78b0895bac80c5",
+    "archive_sha1": null,
+    "archive_size": 4647075,
+    "unpack": "dnscrypt-proxy"
+   }
+  },
+  "0a0154bb94ef4c8692737156a74534d369947be1a4558e81603be3d2b4328d7b": {
+   "sha256": "0a0154bb94ef4c8692737156a74534d369947be1a4558e81603be3d2b4328d7b",
+   "size": 46724402,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/earthly/earthly/releases/download/v0.8.14/earthly-darwin-arm64",
+    "archive_sha256": "0a0154bb94ef4c8692737156a74534d369947be1a4558e81603be3d2b4328d7b",
+    "archive_sha1": null,
+    "archive_size": 46724402,
+    "unpack": null
+   }
+  },
+  "86c6712f19029f151d3b478bf60906e8731acb2383c5de5e0675fb6a11bd5aaf": {
+   "sha256": "86c6712f19029f151d3b478bf60906e8731acb2383c5de5e0675fb6a11bd5aaf",
+   "size": 46745170,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/earthly/earthly/releases/download/v0.8.15/earthly-darwin-arm64",
+    "archive_sha256": "86c6712f19029f151d3b478bf60906e8731acb2383c5de5e0675fb6a11bd5aaf",
+    "archive_sha1": null,
+    "archive_size": 46745170,
+    "unpack": null
+   }
+  },
+  "4ac88e47414778f0a5af0f59637148c9b0eabc7c77cd77890e6cd99e3040a2b4": {
+   "sha256": "4ac88e47414778f0a5af0f59637148c9b0eabc7c77cd77890e6cd99e3040a2b4",
+   "size": 41493122,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/earthly/earthly/releases/download/v0.8.16/earthly-darwin-arm64",
+    "archive_sha256": "4ac88e47414778f0a5af0f59637148c9b0eabc7c77cd77890e6cd99e3040a2b4",
+    "archive_sha1": null,
+    "archive_size": 41493122,
+    "unpack": null
+   }
+  },
+  "624ae3159e221494c5e780c772cc000d788a4afe34a791553e43b2419174a715": {
+   "sha256": "624ae3159e221494c5e780c772cc000d788a4afe34a791553e43b2419174a715",
+   "size": 41287840,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/pressly/goose/releases/download/v3.30.0/goose_linux_arm64",
+    "archive_sha256": "624ae3159e221494c5e780c772cc000d788a4afe34a791553e43b2419174a715",
+    "archive_sha1": null,
+    "archive_size": 41287840,
+    "unpack": null
+   }
+  },
+  "a34264b912b6da50b383ab9199cc78dba124d4f85ca1ae657eaa29a15d8bdc40": {
+   "sha256": "a34264b912b6da50b383ab9199cc78dba124d4f85ca1ae657eaa29a15d8bdc40",
+   "size": 41287840,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/pressly/goose/releases/download/v3.30.1/goose_linux_arm64",
+    "archive_sha256": "a34264b912b6da50b383ab9199cc78dba124d4f85ca1ae657eaa29a15d8bdc40",
+    "archive_sha1": null,
+    "archive_size": 41287840,
+    "unpack": null
+   }
+  },
+  "405956e6af9cfc4d585423eadccdce74c337b51d632986c83bbeeb763d235730": {
+   "sha256": "405956e6af9cfc4d585423eadccdce74c337b51d632986c83bbeeb763d235730",
+   "size": 41287840,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/pressly/goose/releases/download/v3.30.2/goose_linux_arm64",
+    "archive_sha256": "405956e6af9cfc4d585423eadccdce74c337b51d632986c83bbeeb763d235730",
+    "archive_sha1": null,
+    "archive_size": 41287840,
+    "unpack": null
+   }
+  },
+  "62379830b558ddfdda811298e9a3e8a5edad4833539e7e6b9b4d4f0c4ae0e296": {
+   "sha256": "62379830b558ddfdda811298e9a3e8a5edad4833539e7e6b9b4d4f0c4ae0e296",
+   "size": 42037170,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/pressly/goose/releases/download/v3.30.0/goose_darwin_arm64",
+    "archive_sha256": "62379830b558ddfdda811298e9a3e8a5edad4833539e7e6b9b4d4f0c4ae0e296",
+    "archive_sha1": null,
+    "archive_size": 42037170,
+    "unpack": null
+   }
+  },
+  "3b04aa96c7f519c933969b8befd66da6124c9a6a7f05c3cb3ace5b2f40042aab": {
+   "sha256": "3b04aa96c7f519c933969b8befd66da6124c9a6a7f05c3cb3ace5b2f40042aab",
+   "size": 42037650,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/pressly/goose/releases/download/v3.30.1/goose_darwin_arm64",
+    "archive_sha256": "3b04aa96c7f519c933969b8befd66da6124c9a6a7f05c3cb3ace5b2f40042aab",
+    "archive_sha1": null,
+    "archive_size": 42037650,
+    "unpack": null
+   }
+  },
+  "3254eac36eb103683f097594974af043033fc2e63553c745678b327fbf26e892": {
+   "sha256": "3254eac36eb103683f097594974af043033fc2e63553c745678b327fbf26e892",
+   "size": 42037650,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/pressly/goose/releases/download/v3.30.2/goose_darwin_arm64",
+    "archive_sha256": "3254eac36eb103683f097594974af043033fc2e63553c745678b327fbf26e892",
+    "archive_sha1": null,
+    "archive_size": 42037650,
+    "unpack": null
+   }
+  }
+ },
+ "cases": [
+  {
+   "case": "elf-arm64/juanfont_headscale",
+   "versions": [
+    [
+     "v0.29.7",
+     "4357b38ac63c1e425f190819fd2ee078f13e01a6d7559b15811154e2475df5e4"
+    ],
+    [
+     "v0.29.8",
+     "0b02e6f23e0fc3cbe679f9fd3abf9933f6c579e1cb7fca94e2d921d15948b755"
+    ],
+    [
+     "v0.29.9",
+     "06a6bd3a64847786bac16c1ee27a9fbd77e9bdeae2341c53b076e32acf30cea9"
+    ]
+   ],
+   "meta": {
+    "repo": "juanfont/headscale",
+    "stars": 47200,
+    "pairs": [
+     [
+      "v0.29.8",
+      "v0.29.9"
+     ],
+     [
+      "v0.29.7",
+      "v0.29.9"
+     ]
+    ]
+   }
+  },
+  {
+   "case": "elf-arm64/AdguardTeam_AdGuardHome",
+   "versions": [
+    [
+     "v1.0.1",
+     "dbf93b573fd7f70ab7d619abbddbe64f71e5dd2b5f2bef5b8e9d04a32332ec86"
+    ],
+    [
+     "v1.0.2",
+     "49f6fa9e406156c74f9f2c76e45c9a9cde05d07f69bae5d3343541e034c30a92"
+    ],
+    [
+     "v1.0.3",
+     "4c1dc3218e64f3a7436d17d15645f6617198a03cd911ccb6bdcaf43765afa001"
+    ]
+   ],
+   "meta": {
+    "repo": "AdguardTeam/AdGuardHome",
+    "stars": 39473,
+    "pairs": [
+     [
+      "v1.0.2",
+      "v1.0.3"
+     ],
+     [
+      "v1.0.1",
+      "v1.0.3"
+     ]
+    ]
+   }
+  },
+  {
+   "case": "elf-arm64/v2fly_v2ray-core",
+   "versions": [
+    [
+     "v5.51.2",
+     "be90794d3e6ee77a3f94b66041a2e471f190d5d96d6dd2d95e1b444b30589055"
+    ],
+    [
+     "v5.52.0",
+     "7d1109d78f03581be001359540ac7a9faead8d591acd1aa9efa419312c80287c"
+    ],
+    [
+     "v5.53.0",
+     "2dac4128ef8edb0cf64d56dfead709684664d499a1081c4fc10af5ca79c78e60"
+    ]
+   ],
+   "meta": {
+    "repo": "v2fly/v2ray-core",
+    "stars": 34873,
+    "pairs": [
+     [
+      "v5.52.0",
+      "v5.53.0"
+     ],
+     [
+      "v5.51.2",
+      "v5.53.0"
+     ]
+    ]
+   }
+  },
+  {
+   "case": "elf-arm64/slackhq_nebula",
+   "versions": [
+    [
+     "v1.11.1",
+     "e7accad87340ea9023ef10a20bb3c3f64e19cc8af083f4fc344770b1a4359dad"
+    ],
+    [
+     "v1.11.2",
+     "e59c1cbaeaec58936ef4b94265d3b0827a504e98575133094940b2e63e009c38"
+    ],
+    [
+     "v1.12.0",
+     "4c095d53563e270b7a4f91a07949dbf44ed2944ff9efac9314f5f48c8b21a298"
+    ]
+   ],
+   "meta": {
+    "repo": "slackhq/nebula",
+    "stars": 18664,
+    "pairs": [
+     [
+      "v1.11.2",
+      "v1.12.0"
+     ],
+     [
+      "v1.11.1",
+      "v1.12.0"
+     ]
+    ]
+   }
+  },
+  {
+   "case": "elf-arm64/VictoriaMetrics_VictoriaMetrics",
+   "versions": [
+    [
+     "v1.158.0",
+     "b7351f0d95384ff09e1865777d18c25054578755c9caa83196583775c0f35bf9"
+    ],
+    [
+     "v1.148.12",
+     "4503794b504ff94d75e33713db5b769a86a12c46f082052b6216aef3987953d2"
+    ],
+    [
+     "v1.159.0",
+     "f3a0dee2f9defeafc52eb73e5d1d2a4ced7a5c4de4c1c0eeb2e54ac656155d87"
+    ]
+   ],
+   "meta": {
+    "repo": "VictoriaMetrics/VictoriaMetrics",
+    "stars": 18397,
+    "pairs": [
+     [
+      "v1.148.12",
+      "v1.159.0"
+     ],
+     [
+      "v1.158.0",
+      "v1.159.0"
+     ]
+    ]
+   }
+  },
+  {
+   "case": "elf-arm64/rqlite_rqlite",
+   "versions": [
+    [
+     "v10.10.0",
+     "92f976a9f7b77f714bf49600ec7bc26e37a21785ab9c309d563a34257faf8dc1"
+    ],
+    [
+     "v10.10.1",
+     "1c1736173e946a3c6afe4770e0a3f0eb3f62df58d725acfb9d70fb48c127b940"
+    ],
+    [
+     "v10.10.2",
+     "7754028fe59153f3a8f85d39e27d7b1ecc94e323c3030571bb267e1557d60b51"
+    ]
+   ],
+   "meta": {
+    "repo": "rqlite/rqlite",
+    "stars": 18027,
+    "pairs": [
+     [
+      "v10.10.1",
+      "v10.10.2"
+     ],
+     [
+      "v10.10.0",
+      "v10.10.2"
+     ]
+    ]
+   }
+  },
+  {
+   "case": "elf-arm64/oauth2-proxy_oauth2-proxy",
+   "versions": [
+    [
+     "v7.15.4",
+     "dd70759fdd210ea10e16d44a8072356f74789da2d58fd1a7f3b9bb08922b9c40"
+    ],
+    [
+     "v7.15.5",
+     "01866aac49ce52ed68998e73349251c9ec9917998ee9f2e78c349ffa5062a4bf"
+    ],
+    [
+     "v7.15.6",
+     "b02786f0b16abdc99a399099c2b186de816c5578d8c1bff99a5555ae26a9a7d2"
+    ]
+   ],
+   "meta": {
+    "repo": "oauth2-proxy/oauth2-proxy",
+    "stars": 15510,
+    "pairs": [
+     [
+      "v7.15.5",
+      "v7.15.6"
+     ],
+     [
+      "v7.15.4",
+      "v7.15.6"
+     ]
+    ]
+   }
+  },
+  {
+   "case": "elf-arm64/kopia_kopia",
+   "versions": [
+    [
+     "v0.22.3",
+     "7b67ff06303137ed88503987d0cca090a9e8a439c492aefd7ea25ede7c56000c"
+    ],
+    [
+     "v0.23.0",
+     "ba7c4429da6ea6c65ead1a4ec902631fddcb890fa3b2c2c108c36119f46de20c"
+    ],
+    [
+     "v0.23.1",
+     "7986754bdc38d8bbb1d03368c22f7a499171f3f0bec86b834a8153fb1b58ab06"
+    ]
+   ],
+   "meta": {
+    "repo": "kopia/kopia",
+    "stars": 15152,
+    "pairs": [
+     [
+      "v0.23.0",
+      "v0.23.1"
+     ],
+     [
+      "v0.22.3",
+      "v0.23.1"
+     ]
+    ]
+   }
+  },
+  {
+   "case": "elf-arm64/benbjohnson_litestream",
+   "versions": [
+    [
+     "v0.5.19",
+     "8f64101d95039b5173b6e24422a207b6a94df43f6bb299e230144570c4c994b8"
+    ],
+    [
+     "v0.5.20",
+     "0a3bc2dcac2943b50c61c6512ac832e53f6347a821dac6d7bc788ef15d9dc32d"
+    ],
+    [
+     "v0.5.21",
+     "e715494c104e581faf9a744ea8e6a828bbc66b7d745f1c7f04b8c5eab9b8bb4b"
+    ]
+   ],
+   "meta": {
+    "repo": "benbjohnson/litestream",
+    "stars": 14842,
+    "pairs": [
+     [
+      "v0.5.20",
+      "v0.5.21"
+     ],
+     [
+      "v0.5.19",
+      "v0.5.21"
+     ]
+    ]
+   }
+  },
+  {
+   "case": "macho-arm64/juanfont_headscale",
+   "versions": [
+    [
+     "v0.29.7",
+     "1c2e772f35a61142a1582fba5e8919adaeace9a9b2abddd039f9872141585df0"
+    ],
+    [
+     "v0.29.8",
+     "7348ad39eabc943dad14b78d268bd43c2189aae34756ee60e5f09ce36b54c4d3"
+    ],
+    [
+     "v0.29.9",
+     "cccc19dbfc704f150ba8be5ee5195091ea2f45a98588e3e7923c698d5bce10e9"
+    ]
+   ],
+   "meta": {
+    "repo": "juanfont/headscale",
+    "stars": 47200,
+    "pairs": [
+     [
+      "v0.29.8",
+      "v0.29.9"
+     ],
+     [
+      "v0.29.7",
+      "v0.29.9"
+     ]
+    ]
+   }
+  },
+  {
+   "case": "macho-arm64/AdguardTeam_AdGuardHome",
+   "versions": [
+    [
+     "v1.0.1",
+     "be49ebdc17bf4f85318ebabe47423ba854e02609a19616ba9176edbfb9d6b791"
+    ],
+    [
+     "v1.0.2",
+     "03c52933503595c22e654e07571d5849f2dd9b472cb5dd1ad1005bf29140c413"
+    ],
+    [
+     "v1.0.3",
+     "347017fd7834701e494fccef206deee264602672a8c42d795bae3146f0a371aa"
+    ]
+   ],
+   "meta": {
+    "repo": "AdguardTeam/AdGuardHome",
+    "stars": 39473,
+    "pairs": [
+     [
+      "v1.0.2",
+      "v1.0.3"
+     ],
+     [
+      "v1.0.1",
+      "v1.0.3"
+     ]
+    ]
+   }
+  },
+  {
+   "case": "macho-arm64/v2fly_v2ray-core",
+   "versions": [
+    [
+     "v5.51.2",
+     "3770bb74e58f93b28c0c35e0f52007c0787827532148e74eac6ab1349640a7fd"
+    ],
+    [
+     "v5.52.0",
+     "746a44e183d431c8fbfed857be4383191dfe9b67bb20e66214df4e0b211f5f34"
+    ],
+    [
+     "v5.53.0",
+     "2cbac9546e02d732e657cfa415aad222acd7ced5a55c1f7f04313f46c3f5852a"
+    ]
+   ],
+   "meta": {
+    "repo": "v2fly/v2ray-core",
+    "stars": 34873,
+    "pairs": [
+     [
+      "v5.52.0",
+      "v5.53.0"
+     ],
+     [
+      "v5.51.2",
+      "v5.53.0"
+     ]
+    ]
+   }
+  },
+  {
+   "case": "macho-arm64/VictoriaMetrics_VictoriaMetrics",
+   "versions": [
+    [
+     "v1.158.0",
+     "d31088f7dd27faa066c2eb15bcb77941e281411688503740fbd6dd4fadd02121"
+    ],
+    [
+     "v1.148.12",
+     "06e8e5b98d9d5be38d0bca9529391aa22a67c426a3a5dc270e5859613c2ba90a"
+    ],
+    [
+     "v1.159.0",
+     "0d64c8fed06ea39655100e4db285846c1879662048c43dede79fb296fb59f97a"
+    ]
+   ],
+   "meta": {
+    "repo": "VictoriaMetrics/VictoriaMetrics",
+    "stars": 18397,
+    "pairs": [
+     [
+      "v1.148.12",
+      "v1.159.0"
+     ],
+     [
+      "v1.158.0",
+      "v1.159.0"
+     ]
+    ]
+   }
+  },
+  {
+   "case": "macho-arm64/oauth2-proxy_oauth2-proxy",
+   "versions": [
+    [
+     "v7.15.4",
+     "a9396052072cde9afe1bb21882e01e1145af73d4b3a508d969d3a2ecbe2cce0d"
+    ],
+    [
+     "v7.15.5",
+     "2778690adec93e444edcbceba1238d76bbfa2313f6f14041f032e341eccaaabf"
+    ],
+    [
+     "v7.15.6",
+     "813e6cfe1b3b0cc39c2a1399e461f93112a34cdb985493b104db9f65e5f4c92e"
+    ]
+   ],
+   "meta": {
+    "repo": "oauth2-proxy/oauth2-proxy",
+    "stars": 15510,
+    "pairs": [
+     [
+      "v7.15.5",
+      "v7.15.6"
+     ],
+     [
+      "v7.15.4",
+      "v7.15.6"
+     ]
+    ]
+   }
+  },
+  {
+   "case": "macho-arm64/kopia_kopia",
+   "versions": [
+    [
+     "v0.22.3",
+     "2cc8863a38f73d9f6f16aa089ebb0ca1e24605e16a07419692c8bf0fbf1ba82b"
+    ],
+    [
+     "v0.23.0",
+     "3bfab8325708519c80221bd572ad705bea716b4c49266f426de826e4e66fa0bc"
+    ],
+    [
+     "v0.23.1",
+     "2b73694b6cfc3bd064e4db744aa9e9674dc804997a67405351f43c95a9d274fa"
+    ]
+   ],
+   "meta": {
+    "repo": "kopia/kopia",
+    "stars": 15152,
+    "pairs": [
+     [
+      "v0.23.0",
+      "v0.23.1"
+     ],
+     [
+      "v0.22.3",
+      "v0.23.1"
+     ]
+    ]
+   }
+  },
+  {
+   "case": "macho-arm64/benbjohnson_litestream",
+   "versions": [
+    [
+     "v0.5.19",
+     "03b42d9c17b43e63c596f1a7d6b45554d3cb41dbeb0460c764391ed0cdf40648"
+    ],
+    [
+     "v0.5.20",
+     "3d111528122ae8292eec343601427b1c3c371dcc2f89946e9a3c0ec764c9bba8"
+    ],
+    [
+     "v0.5.21",
+     "6aa2a081f8c90df551a102496d6d43e82a05403905ad004b08ec7432eedc583a"
+    ]
+   ],
+   "meta": {
+    "repo": "benbjohnson/litestream",
+    "stars": 14842,
+    "pairs": [
+     [
+      "v0.5.20",
+      "v0.5.21"
+     ],
+     [
+      "v0.5.19",
+      "v0.5.21"
+     ]
+    ]
+   }
+  },
+  {
+   "case": "macho-arm64/DNSCrypt_dnscrypt-proxy",
+   "versions": [
+    [
+     "2.1.20",
+     "60ac6e9c608d431141a684cb01b2da4d24023e4bd87d99b7114a56dad8dcb6ee"
+    ],
+    [
+     "2.1.21",
+     "27561ac3ea8bc1f1a8e7a727438da18ed30cdde34f6db371974db51a6b5aaa81"
+    ],
+    [
+     "2.1.22",
+     "3bae23dccd16c34c4ee4cc7c23158884fd6678c42d5791c468c2026065fb19b5"
+    ]
+   ],
+   "meta": {
+    "repo": "DNSCrypt/dnscrypt-proxy",
+    "stars": 13958,
+    "pairs": [
+     [
+      "2.1.21",
+      "2.1.22"
+     ],
+     [
+      "2.1.20",
+      "2.1.22"
+     ]
+    ]
+   }
+  },
+  {
+   "case": "macho-arm64/earthly_earthly",
+   "versions": [
+    [
+     "v0.8.14",
+     "0a0154bb94ef4c8692737156a74534d369947be1a4558e81603be3d2b4328d7b"
+    ],
+    [
+     "v0.8.15",
+     "86c6712f19029f151d3b478bf60906e8731acb2383c5de5e0675fb6a11bd5aaf"
+    ],
+    [
+     "v0.8.16",
+     "4ac88e47414778f0a5af0f59637148c9b0eabc7c77cd77890e6cd99e3040a2b4"
+    ]
+   ],
+   "meta": {
+    "repo": "earthly/earthly",
+    "stars": 12056,
+    "pairs": [
+     [
+      "v0.8.15",
+      "v0.8.16"
+     ],
+     [
+      "v0.8.14",
+      "v0.8.16"
+     ]
+    ]
+   }
+  },
+  {
+   "case": "elf-arm64/pressly_goose",
+   "versions": [
+    [
+     "v3.30.0",
+     "624ae3159e221494c5e780c772cc000d788a4afe34a791553e43b2419174a715"
+    ],
+    [
+     "v3.30.1",
+     "a34264b912b6da50b383ab9199cc78dba124d4f85ca1ae657eaa29a15d8bdc40"
+    ],
+    [
+     "v3.30.2",
+     "405956e6af9cfc4d585423eadccdce74c337b51d632986c83bbeeb763d235730"
+    ]
+   ],
+   "meta": {
+    "repo": "pressly/goose",
+    "pairs": [
+     [
+      "v3.30.1",
+      "v3.30.2"
+     ],
+     [
+      "v3.30.0",
+      "v3.30.2"
+     ]
+    ]
+   }
+  },
+  {
+   "case": "macho-arm64/pressly_goose",
+   "versions": [
+    [
+     "v3.30.0",
+     "62379830b558ddfdda811298e9a3e8a5edad4833539e7e6b9b4d4f0c4ae0e296"
+    ],
+    [
+     "v3.30.1",
+     "3b04aa96c7f519c933969b8befd66da6124c9a6a7f05c3cb3ace5b2f40042aab"
+    ],
+    [
+     "v3.30.2",
+     "3254eac36eb103683f097594974af043033fc2e63553c745678b327fbf26e892"
+    ]
+   ],
+   "meta": {
+    "repo": "pressly/goose",
+    "pairs": [
+     [
+      "v3.30.1",
+      "v3.30.2"
+     ],
+     [
+      "v3.30.0",
+      "v3.30.2"
+     ]
+    ]
+   }
+  }
+ ],
+ "missing": []
+}

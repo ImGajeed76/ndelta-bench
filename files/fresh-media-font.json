@@ -1,0 +1,2434 @@
+{
+ "format": 1,
+ "set": "fresh-media-font",
+ "split": "fresh",
+ "layout": "newest",
+ "snapshot_date": "2026-12-23",
+ "seed": "20261223",
+ "about": "Tier 2 fresh unseen media & fonts: 20 arXiv PDFs (v1->v3) + 20 TTF/OTF fonts + 20 Wikimedia Commons images (PNG/SVG/JPEG/WebP) = 60 pairs.",
+ "files": {
+  "78b4a5ae47f2a18842d56dd8e4bc371766a04e95fcff1c276904fd839ed5f102": {
+   "sha256": "78b4a5ae47f2a18842d56dd8e4bc371766a04e95fcff1c276904fd839ed5f102",
+   "size": 725966,
+   "origin": {
+    "kind": "url",
+    "url": "https://arxiv.org/pdf/2501.19290v1",
+    "archive_sha256": "78b4a5ae47f2a18842d56dd8e4bc371766a04e95fcff1c276904fd839ed5f102",
+    "archive_sha1": null,
+    "archive_size": 725966,
+    "unpack": null
+   }
+  },
+  "1519fe872c523143360626a0e4e25cdc8e8923722dfcb832ceef63df917bdaea": {
+   "sha256": "1519fe872c523143360626a0e4e25cdc8e8923722dfcb832ceef63df917bdaea",
+   "size": 728836,
+   "origin": {
+    "kind": "url",
+    "url": "https://arxiv.org/pdf/2501.19290v3",
+    "archive_sha256": "1519fe872c523143360626a0e4e25cdc8e8923722dfcb832ceef63df917bdaea",
+    "archive_sha1": null,
+    "archive_size": 728836,
+    "unpack": null
+   }
+  },
+  "1e7c6cf50201bf588bafd600a184767ba5da987607911c0f9db27f065b0950ff": {
+   "sha256": "1e7c6cf50201bf588bafd600a184767ba5da987607911c0f9db27f065b0950ff",
+   "size": 1341055,
+   "origin": {
+    "kind": "url",
+    "url": "https://arxiv.org/pdf/2610.26442v1",
+    "archive_sha256": "1e7c6cf50201bf588bafd600a184767ba5da987607911c0f9db27f065b0950ff",
+    "archive_sha1": null,
+    "archive_size": 1341055,
+    "unpack": null
+   }
+  },
+  "03509af43c1e7e8b924fcf9555355e05222c6cbf187dcf8a1438616fbcb0aa6d": {
+   "sha256": "03509af43c1e7e8b924fcf9555355e05222c6cbf187dcf8a1438616fbcb0aa6d",
+   "size": 643778,
+   "origin": {
+    "kind": "url",
+    "url": "https://arxiv.org/pdf/2610.26442v3",
+    "archive_sha256": "03509af43c1e7e8b924fcf9555355e05222c6cbf187dcf8a1438616fbcb0aa6d",
+    "archive_sha1": null,
+    "archive_size": 643778,
+    "unpack": null
+   }
+  },
+  "df639509334dcd7128681a2db9a32f7e2c26bf186ec6e2cc72e8e2cec3e9ed76": {
+   "sha256": "df639509334dcd7128681a2db9a32f7e2c26bf186ec6e2cc72e8e2cec3e9ed76",
+   "size": 309667,
+   "origin": {
+    "kind": "url",
+    "url": "https://arxiv.org/pdf/2312.17149v1",
+    "archive_sha256": "df639509334dcd7128681a2db9a32f7e2c26bf186ec6e2cc72e8e2cec3e9ed76",
+    "archive_sha1": null,
+    "archive_size": 309667,
+    "unpack": null
+   }
+  },
+  "758ddec63e057596f9b9dbad74f77a23742925de0418f39fd8fffe2b937f2131": {
+   "sha256": "758ddec63e057596f9b9dbad74f77a23742925de0418f39fd8fffe2b937f2131",
+   "size": 309648,
+   "origin": {
+    "kind": "url",
+    "url": "https://arxiv.org/pdf/2312.17149v3",
+    "archive_sha256": "758ddec63e057596f9b9dbad74f77a23742925de0418f39fd8fffe2b937f2131",
+    "archive_sha1": null,
+    "archive_size": 309648,
+    "unpack": null
+   }
+  },
+  "9179f4facdecf0abe957037a04c88ef59b6b16b8a98a7d8daa5eddc9417a5d1b": {
+   "sha256": "9179f4facdecf0abe957037a04c88ef59b6b16b8a98a7d8daa5eddc9417a5d1b",
+   "size": 637369,
+   "origin": {
+    "kind": "url",
+    "url": "https://arxiv.org/pdf/2310.01254v1",
+    "archive_sha256": "9179f4facdecf0abe957037a04c88ef59b6b16b8a98a7d8daa5eddc9417a5d1b",
+    "archive_sha1": null,
+    "archive_size": 637369,
+    "unpack": null
+   }
+  },
+  "74201d3adcf4a3a7c6000feb937cec7b558ab124b61b420c6235b7f3e1719cd3": {
+   "sha256": "74201d3adcf4a3a7c6000feb937cec7b558ab124b61b420c6235b7f3e1719cd3",
+   "size": 1419103,
+   "origin": {
+    "kind": "url",
+    "url": "https://arxiv.org/pdf/2310.01254v3",
+    "archive_sha256": "74201d3adcf4a3a7c6000feb937cec7b558ab124b61b420c6235b7f3e1719cd3",
+    "archive_sha1": null,
+    "archive_size": 1419103,
+    "unpack": null
+   }
+  },
+  "629c735a52a84e7114f6ed761041352c5333bc9b063c6a87fdb0a3f19ff143bd": {
+   "sha256": "629c735a52a84e7114f6ed761041352c5333bc9b063c6a87fdb0a3f19ff143bd",
+   "size": 7890549,
+   "origin": {
+    "kind": "url",
+    "url": "https://arxiv.org/pdf/2507.14069v1",
+    "archive_sha256": "629c735a52a84e7114f6ed761041352c5333bc9b063c6a87fdb0a3f19ff143bd",
+    "archive_sha1": null,
+    "archive_size": 7890549,
+    "unpack": null
+   }
+  },
+  "c5c3265a420d9470a070fec28ecff5dbb805700e57935a418d6eb6be072c8ab5": {
+   "sha256": "c5c3265a420d9470a070fec28ecff5dbb805700e57935a418d6eb6be072c8ab5",
+   "size": 2097076,
+   "origin": {
+    "kind": "url",
+    "url": "https://arxiv.org/pdf/2507.14069v3",
+    "archive_sha256": "c5c3265a420d9470a070fec28ecff5dbb805700e57935a418d6eb6be072c8ab5",
+    "archive_sha1": null,
+    "archive_size": 2097076,
+    "unpack": null
+   }
+  },
+  "17ecc7a52694cebb294a1606eff9eb24e46b98fb83b2e678f0f1a22a6a6dc7b0": {
+   "sha256": "17ecc7a52694cebb294a1606eff9eb24e46b98fb83b2e678f0f1a22a6a6dc7b0",
+   "size": 540510,
+   "origin": {
+    "kind": "url",
+    "url": "https://arxiv.org/pdf/2612.26616v1",
+    "archive_sha256": "17ecc7a52694cebb294a1606eff9eb24e46b98fb83b2e678f0f1a22a6a6dc7b0",
+    "archive_sha1": null,
+    "archive_size": 540510,
+    "unpack": null
+   }
+  },
+  "3abfaf14fad87659170f2ea244b857f04e589ebc4fe8c04ad1fe58227cc33f04": {
+   "sha256": "3abfaf14fad87659170f2ea244b857f04e589ebc4fe8c04ad1fe58227cc33f04",
+   "size": 638767,
+   "origin": {
+    "kind": "url",
+    "url": "https://arxiv.org/pdf/2612.26616v3",
+    "archive_sha256": "3abfaf14fad87659170f2ea244b857f04e589ebc4fe8c04ad1fe58227cc33f04",
+    "archive_sha1": null,
+    "archive_size": 638767,
+    "unpack": null
+   }
+  },
+  "e122e3c8ee12c22cb7336233898228bfe17691d7c6b342cda462e1b2682e6374": {
+   "sha256": "e122e3c8ee12c22cb7336233898228bfe17691d7c6b342cda462e1b2682e6374",
+   "size": 4010506,
+   "origin": {
+    "kind": "url",
+    "url": "https://arxiv.org/pdf/2610.17197v1",
+    "archive_sha256": "e122e3c8ee12c22cb7336233898228bfe17691d7c6b342cda462e1b2682e6374",
+    "archive_sha1": null,
+    "archive_size": 4010506,
+    "unpack": null
+   }
+  },
+  "393470068034519513cc133277ffb5d0065ac24f7749663a8174bba444cb1bc0": {
+   "sha256": "393470068034519513cc133277ffb5d0065ac24f7749663a8174bba444cb1bc0",
+   "size": 1243145,
+   "origin": {
+    "kind": "url",
+    "url": "https://arxiv.org/pdf/2610.17197v3",
+    "archive_sha256": "393470068034519513cc133277ffb5d0065ac24f7749663a8174bba444cb1bc0",
+    "archive_sha1": null,
+    "archive_size": 1243145,
+    "unpack": null
+   }
+  },
+  "c0c4899a732bb57aab9bac01fb64c83bc343c2a53e65554024ae292113726a32": {
+   "sha256": "c0c4899a732bb57aab9bac01fb64c83bc343c2a53e65554024ae292113726a32",
+   "size": 621052,
+   "origin": {
+    "kind": "url",
+    "url": "https://arxiv.org/pdf/2610.04433v1",
+    "archive_sha256": "c0c4899a732bb57aab9bac01fb64c83bc343c2a53e65554024ae292113726a32",
+    "archive_sha1": null,
+    "archive_size": 621052,
+    "unpack": null
+   }
+  },
+  "434728e168644424b1bb03ac2315e8d67157bbbe0691a4f08c4513589a139e81": {
+   "sha256": "434728e168644424b1bb03ac2315e8d67157bbbe0691a4f08c4513589a139e81",
+   "size": 1110298,
+   "origin": {
+    "kind": "url",
+    "url": "https://arxiv.org/pdf/2610.04433v3",
+    "archive_sha256": "434728e168644424b1bb03ac2315e8d67157bbbe0691a4f08c4513589a139e81",
+    "archive_sha1": null,
+    "archive_size": 1110298,
+    "unpack": null
+   }
+  },
+  "309a890cc0e8c3cbd6893e2bf2a093a6884c186cf62d588196c3d06fe9c0a9ff": {
+   "sha256": "309a890cc0e8c3cbd6893e2bf2a093a6884c186cf62d588196c3d06fe9c0a9ff",
+   "size": 5113330,
+   "origin": {
+    "kind": "url",
+    "url": "https://arxiv.org/pdf/2511.17068v1",
+    "archive_sha256": "309a890cc0e8c3cbd6893e2bf2a093a6884c186cf62d588196c3d06fe9c0a9ff",
+    "archive_sha1": null,
+    "archive_size": 5113330,
+    "unpack": null
+   }
+  },
+  "f0ab2ff6078500867eaf11e88427aca553d688d878a1931fd001e7477e6da2b2": {
+   "sha256": "f0ab2ff6078500867eaf11e88427aca553d688d878a1931fd001e7477e6da2b2",
+   "size": 5115489,
+   "origin": {
+    "kind": "url",
+    "url": "https://arxiv.org/pdf/2511.17068v3",
+    "archive_sha256": "f0ab2ff6078500867eaf11e88427aca553d688d878a1931fd001e7477e6da2b2",
+    "archive_sha1": null,
+    "archive_size": 5115489,
+    "unpack": null
+   }
+  },
+  "666db3decd7c86d9d682fe90cb5be9a00a3ca14a049ca8c16f977c634dcc417a": {
+   "sha256": "666db3decd7c86d9d682fe90cb5be9a00a3ca14a049ca8c16f977c634dcc417a",
+   "size": 3552488,
+   "origin": {
+    "kind": "url",
+    "url": "https://arxiv.org/pdf/2412.00143v1",
+    "archive_sha256": "666db3decd7c86d9d682fe90cb5be9a00a3ca14a049ca8c16f977c634dcc417a",
+    "archive_sha1": null,
+    "archive_size": 3552488,
+    "unpack": null
+   }
+  },
+  "61edcf8d718705af140a8a3d161122b25bbd406f92539f2e4ab54c6a9bb8544d": {
+   "sha256": "61edcf8d718705af140a8a3d161122b25bbd406f92539f2e4ab54c6a9bb8544d",
+   "size": 3141762,
+   "origin": {
+    "kind": "url",
+    "url": "https://arxiv.org/pdf/2412.00143v3",
+    "archive_sha256": "61edcf8d718705af140a8a3d161122b25bbd406f92539f2e4ab54c6a9bb8544d",
+    "archive_sha1": null,
+    "archive_size": 3141762,
+    "unpack": null
+   }
+  },
+  "8137f9111cec69902bb2e38a6d70e22301f1cb605510a24956d88b2cc0470a87": {
+   "sha256": "8137f9111cec69902bb2e38a6d70e22301f1cb605510a24956d88b2cc0470a87",
+   "size": 458967,
+   "origin": {
+    "kind": "url",
+    "url": "https://arxiv.org/pdf/2406.11777v1",
+    "archive_sha256": "8137f9111cec69902bb2e38a6d70e22301f1cb605510a24956d88b2cc0470a87",
+    "archive_sha1": null,
+    "archive_size": 458967,
+    "unpack": null
+   }
+  },
+  "9408825f78adce287f0c8080ed522ed1acd63a8b567a7798a74b842d38888d48": {
+   "sha256": "9408825f78adce287f0c8080ed522ed1acd63a8b567a7798a74b842d38888d48",
+   "size": 431572,
+   "origin": {
+    "kind": "url",
+    "url": "https://arxiv.org/pdf/2406.11777v3",
+    "archive_sha256": "9408825f78adce287f0c8080ed522ed1acd63a8b567a7798a74b842d38888d48",
+    "archive_sha1": null,
+    "archive_size": 431572,
+    "unpack": null
+   }
+  },
+  "225824bfbee62a9cce6ff7d4a3cd3c36a215caf12b2ce8cfcf960840adff03d7": {
+   "sha256": "225824bfbee62a9cce6ff7d4a3cd3c36a215caf12b2ce8cfcf960840adff03d7",
+   "size": 592506,
+   "origin": {
+    "kind": "url",
+    "url": "https://arxiv.org/pdf/2501.00440v1",
+    "archive_sha256": "225824bfbee62a9cce6ff7d4a3cd3c36a215caf12b2ce8cfcf960840adff03d7",
+    "archive_sha1": null,
+    "archive_size": 592506,
+    "unpack": null
+   }
+  },
+  "cdc2a769269fcb9c13fc6a095bda59f4a012ccf846bcc9280c84147148dd5cdb": {
+   "sha256": "cdc2a769269fcb9c13fc6a095bda59f4a012ccf846bcc9280c84147148dd5cdb",
+   "size": 524405,
+   "origin": {
+    "kind": "url",
+    "url": "https://arxiv.org/pdf/2501.00440v3",
+    "archive_sha256": "cdc2a769269fcb9c13fc6a095bda59f4a012ccf846bcc9280c84147148dd5cdb",
+    "archive_sha1": null,
+    "archive_size": 524405,
+    "unpack": null
+   }
+  },
+  "55e3a2901be2817a38f27880b15f9f8559d53e45ebc169ba0feb0d8640ac7b79": {
+   "sha256": "55e3a2901be2817a38f27880b15f9f8559d53e45ebc169ba0feb0d8640ac7b79",
+   "size": 784227,
+   "origin": {
+    "kind": "url",
+    "url": "https://arxiv.org/pdf/2507.18279v1",
+    "archive_sha256": "55e3a2901be2817a38f27880b15f9f8559d53e45ebc169ba0feb0d8640ac7b79",
+    "archive_sha1": null,
+    "archive_size": 784227,
+    "unpack": null
+   }
+  },
+  "9af6cf24363ce88598a733112581cb5b11a07c691d606e811d26d4aaf933c4fd": {
+   "sha256": "9af6cf24363ce88598a733112581cb5b11a07c691d606e811d26d4aaf933c4fd",
+   "size": 645263,
+   "origin": {
+    "kind": "url",
+    "url": "https://arxiv.org/pdf/2507.18279v3",
+    "archive_sha256": "9af6cf24363ce88598a733112581cb5b11a07c691d606e811d26d4aaf933c4fd",
+    "archive_sha1": null,
+    "archive_size": 645263,
+    "unpack": null
+   }
+  },
+  "4dd5b3bd15683df53c33b8f74e7b435bfe483007afb24bca5741b4a135fc4e9b": {
+   "sha256": "4dd5b3bd15683df53c33b8f74e7b435bfe483007afb24bca5741b4a135fc4e9b",
+   "size": 608347,
+   "origin": {
+    "kind": "url",
+    "url": "https://arxiv.org/pdf/2310.14242v1",
+    "archive_sha256": "4dd5b3bd15683df53c33b8f74e7b435bfe483007afb24bca5741b4a135fc4e9b",
+    "archive_sha1": null,
+    "archive_size": 608347,
+    "unpack": null
+   }
+  },
+  "dd2716b55e836e0ec9630a6e798e745d94eedd9af3f5e6b89f748367e0e50e7e": {
+   "sha256": "dd2716b55e836e0ec9630a6e798e745d94eedd9af3f5e6b89f748367e0e50e7e",
+   "size": 606364,
+   "origin": {
+    "kind": "url",
+    "url": "https://arxiv.org/pdf/2310.14242v3",
+    "archive_sha256": "dd2716b55e836e0ec9630a6e798e745d94eedd9af3f5e6b89f748367e0e50e7e",
+    "archive_sha1": null,
+    "archive_size": 606364,
+    "unpack": null
+   }
+  },
+  "16b31b49fa0278817f6df715e01afecaf161400cdc953d8f0bae79e159499aa4": {
+   "sha256": "16b31b49fa0278817f6df715e01afecaf161400cdc953d8f0bae79e159499aa4",
+   "size": 1330883,
+   "origin": {
+    "kind": "url",
+    "url": "https://arxiv.org/pdf/2612.24584v1",
+    "archive_sha256": "16b31b49fa0278817f6df715e01afecaf161400cdc953d8f0bae79e159499aa4",
+    "archive_sha1": null,
+    "archive_size": 1330883,
+    "unpack": null
+   }
+  },
+  "225ad0751c6815807463f88a41f3b696f9b8c5f9233ca5e62b5760dc5082370b": {
+   "sha256": "225ad0751c6815807463f88a41f3b696f9b8c5f9233ca5e62b5760dc5082370b",
+   "size": 1677183,
+   "origin": {
+    "kind": "url",
+    "url": "https://arxiv.org/pdf/2612.24584v3",
+    "archive_sha256": "225ad0751c6815807463f88a41f3b696f9b8c5f9233ca5e62b5760dc5082370b",
+    "archive_sha1": null,
+    "archive_size": 1677183,
+    "unpack": null
+   }
+  },
+  "73e55ac2964ab3325345a9825d4951bb41895fe6615d787762a6d3702ce3e7c8": {
+   "sha256": "73e55ac2964ab3325345a9825d4951bb41895fe6615d787762a6d3702ce3e7c8",
+   "size": 535234,
+   "origin": {
+    "kind": "url",
+    "url": "https://arxiv.org/pdf/2506.07241v1",
+    "archive_sha256": "73e55ac2964ab3325345a9825d4951bb41895fe6615d787762a6d3702ce3e7c8",
+    "archive_sha1": null,
+    "archive_size": 535234,
+    "unpack": null
+   }
+  },
+  "5eb40c7d909ce8b44643ed878ceeeeaa319f48a0084cd328c3550ec659cd35da": {
+   "sha256": "5eb40c7d909ce8b44643ed878ceeeeaa319f48a0084cd328c3550ec659cd35da",
+   "size": 555345,
+   "origin": {
+    "kind": "url",
+    "url": "https://arxiv.org/pdf/2506.07241v3",
+    "archive_sha256": "5eb40c7d909ce8b44643ed878ceeeeaa319f48a0084cd328c3550ec659cd35da",
+    "archive_sha1": null,
+    "archive_size": 555345,
+    "unpack": null
+   }
+  },
+  "95339a20db94ef9eff9381b9c0a3b19f68c771dad9395196db486518aca502a6": {
+   "sha256": "95339a20db94ef9eff9381b9c0a3b19f68c771dad9395196db486518aca502a6",
+   "size": 335742,
+   "origin": {
+    "kind": "url",
+    "url": "https://arxiv.org/pdf/2502.17150v1",
+    "archive_sha256": "95339a20db94ef9eff9381b9c0a3b19f68c771dad9395196db486518aca502a6",
+    "archive_sha1": null,
+    "archive_size": 335742,
+    "unpack": null
+   }
+  },
+  "000f96b673daa01fa178c6f133687f3fded4f6f90ef61066cfb7f36031214953": {
+   "sha256": "000f96b673daa01fa178c6f133687f3fded4f6f90ef61066cfb7f36031214953",
+   "size": 374741,
+   "origin": {
+    "kind": "url",
+    "url": "https://arxiv.org/pdf/2502.17150v3",
+    "archive_sha256": "000f96b673daa01fa178c6f133687f3fded4f6f90ef61066cfb7f36031214953",
+    "archive_sha1": null,
+    "archive_size": 374741,
+    "unpack": null
+   }
+  },
+  "f7ea1a068f7f771ab447d631fae3c3d8252a99434150932825fb4433e3500f82": {
+   "sha256": "f7ea1a068f7f771ab447d631fae3c3d8252a99434150932825fb4433e3500f82",
+   "size": 3402194,
+   "origin": {
+    "kind": "url",
+    "url": "https://arxiv.org/pdf/2604.04891v1",
+    "archive_sha256": "f7ea1a068f7f771ab447d631fae3c3d8252a99434150932825fb4433e3500f82",
+    "archive_sha1": null,
+    "archive_size": 3402194,
+    "unpack": null
+   }
+  },
+  "8db5da01ead44482c5bdce40b234837e0a93e2ed28c085840ce1b575bba1b2d7": {
+   "sha256": "8db5da01ead44482c5bdce40b234837e0a93e2ed28c085840ce1b575bba1b2d7",
+   "size": 6152990,
+   "origin": {
+    "kind": "url",
+    "url": "https://arxiv.org/pdf/2604.04891v3",
+    "archive_sha256": "8db5da01ead44482c5bdce40b234837e0a93e2ed28c085840ce1b575bba1b2d7",
+    "archive_sha1": null,
+    "archive_size": 6152990,
+    "unpack": null
+   }
+  },
+  "3702a8cb71bbd3015fffe18da3fcabf4850c97b10b771427e0f641dc99ec8902": {
+   "sha256": "3702a8cb71bbd3015fffe18da3fcabf4850c97b10b771427e0f641dc99ec8902",
+   "size": 1578314,
+   "origin": {
+    "kind": "url",
+    "url": "https://arxiv.org/pdf/2505.04477v1",
+    "archive_sha256": "3702a8cb71bbd3015fffe18da3fcabf4850c97b10b771427e0f641dc99ec8902",
+    "archive_sha1": null,
+    "archive_size": 1578314,
+    "unpack": null
+   }
+  },
+  "e12eabf76fe7c119e1893a5046a436959e151d93ec2c8cef9b22f68090a4acf2": {
+   "sha256": "e12eabf76fe7c119e1893a5046a436959e151d93ec2c8cef9b22f68090a4acf2",
+   "size": 1229724,
+   "origin": {
+    "kind": "url",
+    "url": "https://arxiv.org/pdf/2505.04477v3",
+    "archive_sha256": "e12eabf76fe7c119e1893a5046a436959e151d93ec2c8cef9b22f68090a4acf2",
+    "archive_sha1": null,
+    "archive_size": 1229724,
+    "unpack": null
+   }
+  },
+  "6198cfc366ecf4db654138f8e70133017013ab873c306e71f38a22b8ee3c9fc4": {
+   "sha256": "6198cfc366ecf4db654138f8e70133017013ab873c306e71f38a22b8ee3c9fc4",
+   "size": 574676,
+   "origin": {
+    "kind": "url",
+    "url": "https://arxiv.org/pdf/2507.02738v1",
+    "archive_sha256": "6198cfc366ecf4db654138f8e70133017013ab873c306e71f38a22b8ee3c9fc4",
+    "archive_sha1": null,
+    "archive_size": 574676,
+    "unpack": null
+   }
+  },
+  "821d7ac8dd8e7f8007939b84960b4588f9fb0c3d67e37228772130584361b019": {
+   "sha256": "821d7ac8dd8e7f8007939b84960b4588f9fb0c3d67e37228772130584361b019",
+   "size": 455197,
+   "origin": {
+    "kind": "url",
+    "url": "https://arxiv.org/pdf/2507.02738v3",
+    "archive_sha256": "821d7ac8dd8e7f8007939b84960b4588f9fb0c3d67e37228772130584361b019",
+    "archive_sha1": null,
+    "archive_size": 455197,
+    "unpack": null
+   }
+  },
+  "360b726deb2c40c1f08e3a4c10eadb4ced520685d69270a1540801504cc477df": {
+   "sha256": "360b726deb2c40c1f08e3a4c10eadb4ced520685d69270a1540801504cc477df",
+   "size": 318700,
+   "origin": {
+    "kind": "git",
+    "repo": "https://github.com/RedHatOfficial/Overpass",
+    "commit": "0901bf70aee8c93ccdcd38648ab169a42b6b97a2",
+    "path": "fonts/variable/Overpass[wght].ttf"
+   }
+  },
+  "970717df17a7f9911dee45f60695d05bfa9d745fa0a11fc5c348371fa21f0073": {
+   "sha256": "970717df17a7f9911dee45f60695d05bfa9d745fa0a11fc5c348371fa21f0073",
+   "size": 318700,
+   "origin": {
+    "kind": "git",
+    "repo": "https://github.com/RedHatOfficial/Overpass",
+    "commit": "cc00971b35aa2ebf42e147ed81ff81e94763acd1",
+    "path": "fonts/variable/Overpass[wght].ttf"
+   }
+  },
+  "c6fe2642507db4ef4e9046079fcf51685037e86f09e74f5a1f12cf24a47e6cb4": {
+   "sha256": "c6fe2642507db4ef4e9046079fcf51685037e86f09e74f5a1f12cf24a47e6cb4",
+   "size": 171900,
+   "origin": {
+    "kind": "git",
+    "repo": "https://github.com/impallari/Libre-Baskerville",
+    "commit": "58168298f72e2282117d4a4db80c461656afa770",
+    "path": "fonts/variable/LibreBaskerville[wght].ttf"
+   }
+  },
+  "05a95421961341c5b2556285e8415df9db27dab4f4abe22b446b3c6a8b916c5d": {
+   "sha256": "05a95421961341c5b2556285e8415df9db27dab4f4abe22b446b3c6a8b916c5d",
+   "size": 171900,
+   "origin": {
+    "kind": "git",
+    "repo": "https://github.com/impallari/Libre-Baskerville",
+    "commit": "d20160cfa0ac4c532327f85b3ca4054acf92ed38",
+    "path": "fonts/variable/LibreBaskerville[wght].ttf"
+   }
+  },
+  "d20258ecf7fcbe046e0dd1703791974110031c685a56c16caf6728b8fcc3fffe": {
+   "sha256": "d20258ecf7fcbe046e0dd1703791974110031c685a56c16caf6728b8fcc3fffe",
+   "size": 1060156,
+   "origin": {
+    "kind": "git",
+    "repo": "https://github.com/CatharsisFonts/Cormorant",
+    "commit": "016784836d2ad47bc4c62b7f504a0a5875d85aeb",
+    "path": "fonts/ttf/CormorantGaramond-Medium.ttf"
+   }
+  },
+  "09f9b6be071ff5f328596b2b3146ed9379908a752cd7915a2a7df9f7e240bae3": {
+   "sha256": "09f9b6be071ff5f328596b2b3146ed9379908a752cd7915a2a7df9f7e240bae3",
+   "size": 1060156,
+   "origin": {
+    "kind": "git",
+    "repo": "https://github.com/CatharsisFonts/Cormorant",
+    "commit": "de7fc8d316e2cbd1ab5e0fd8629e0bf560c565a5",
+    "path": "fonts/ttf/CormorantGaramond-Medium.ttf"
+   }
+  },
+  "1cdb9e8c73a222fdd4daca629de853444cafd1d577d6afa2cb7c64540d200de7": {
+   "sha256": "1cdb9e8c73a222fdd4daca629de853444cafd1d577d6afa2cb7c64540d200de7",
+   "size": 593272,
+   "origin": {
+    "kind": "git",
+    "repo": "https://github.com/silnrsi/font-scheherazade",
+    "commit": "5b039030f73569094d9fb09c7919a8f998176e8c",
+    "path": "references/ScheherazadeNew-Bold.ttf"
+   }
+  },
+  "91363517a63dbc7448b5814226d33d845b26b32a461cd159ea0b3f23c7effd2d": {
+   "sha256": "91363517a63dbc7448b5814226d33d845b26b32a461cd159ea0b3f23c7effd2d",
+   "size": 593472,
+   "origin": {
+    "kind": "git",
+    "repo": "https://github.com/silnrsi/font-scheherazade",
+    "commit": "60e64560db425905f52149398403298747f5f684",
+    "path": "references/ScheherazadeNew-Bold.ttf"
+   }
+  },
+  "ee6406b63af32993054b1f7e2d6ff0fd7c91c409b0d4818bb1d686f709f0cdff": {
+   "sha256": "ee6406b63af32993054b1f7e2d6ff0fd7c91c409b0d4818bb1d686f709f0cdff",
+   "size": 244116,
+   "origin": {
+    "kind": "git",
+    "repo": "https://github.com/silnrsi/font-lateef",
+    "commit": "c5f192ef1028ee81d894945ccfd9cfd46ca18810",
+    "path": "references/Lateef-ExtraBold.ttf"
+   }
+  },
+  "18c1144e68fd68108a6de08d2a50d50718476a624f9b3ecde12737e12586989a": {
+   "sha256": "18c1144e68fd68108a6de08d2a50d50718476a624f9b3ecde12737e12586989a",
+   "size": 248712,
+   "origin": {
+    "kind": "git",
+    "repo": "https://github.com/silnrsi/font-lateef",
+    "commit": "3dfc2f65db4f6e59621a7659566adf0e962f79d0",
+    "path": "references/Lateef-ExtraBold.ttf"
+   }
+  },
+  "db10331eaba188fec584bd69d21c2dbfb370332a0d8989c4a49447570725ba70": {
+   "sha256": "db10331eaba188fec584bd69d21c2dbfb370332a0d8989c4a49447570725ba70",
+   "size": 525592,
+   "origin": {
+    "kind": "git",
+    "repo": "https://github.com/silnrsi/font-padauk",
+    "commit": "07bc5621a36403c459a3ea82f876513677f7f289",
+    "path": "references/PadaukBook-Regular.ttf"
+   }
+  },
+  "06013b8f057d6b067f7628c0872260e7c64d149030ba9cdaa9639f99c7be569b": {
+   "sha256": "06013b8f057d6b067f7628c0872260e7c64d149030ba9cdaa9639f99c7be569b",
+   "size": 166460,
+   "origin": {
+    "kind": "git",
+    "repo": "https://github.com/silnrsi/font-padauk",
+    "commit": "45d8bee36961b30b2eb526debefd23deb4fa3581",
+    "path": "references/PadaukBook-Regular.ttf"
+   }
+  },
+  "fb8fdf30bfa53dfd8bb6b0f30b285520a92f2b14d8d41aff47b69ba400d832f5": {
+   "sha256": "fb8fdf30bfa53dfd8bb6b0f30b285520a92f2b14d8d41aff47b69ba400d832f5",
+   "size": 312804,
+   "origin": {
+    "kind": "git",
+    "repo": "https://github.com/silnrsi/font-abyssinica",
+    "commit": "d40dd5e207e7d239d15499ca857ac1659ee916db",
+    "path": "references/AbyssinicaSIL-Regular.ttf"
+   }
+  },
+  "f0e4fb92ee26967a3e6462342494956a3798b952345f917e1388913bb191cf2b": {
+   "sha256": "f0e4fb92ee26967a3e6462342494956a3798b952345f917e1388913bb191cf2b",
+   "size": 268264,
+   "origin": {
+    "kind": "git",
+    "repo": "https://github.com/silnrsi/font-abyssinica",
+    "commit": "1f7e65b0e7367681198c980647b3049559ebefa0",
+    "path": "references/AbyssinicaSIL-Regular.ttf"
+   }
+  },
+  "881f4b107e3c59c4691038d0d89d010c1d4f0a1748a75dc55a866d7bcf3a779e": {
+   "sha256": "881f4b107e3c59c4691038d0d89d010c1d4f0a1748a75dc55a866d7bcf3a779e",
+   "size": 477876,
+   "origin": {
+    "kind": "git",
+    "repo": "https://github.com/stipub/stixfonts",
+    "commit": "14de08f0cc694c0609c4c7a65b86ec76d72c82ae",
+    "path": "archive/STIXv1.1.0/Fonts/STIX-Word/STIXMath-Regular.otf"
+   }
+  },
+  "fd137b44e53021e9bd2cdfb2607b1d98cec7596750565b6a9e2a59f49740f387": {
+   "sha256": "fd137b44e53021e9bd2cdfb2607b1d98cec7596750565b6a9e2a59f49740f387",
+   "size": 477848,
+   "origin": {
+    "kind": "git",
+    "repo": "https://github.com/stipub/stixfonts",
+    "commit": "ad8621d628f84cb4d2bb0cc95d1db1074eaf9273",
+    "path": "archive/STIXv1.1.0/Fonts/STIX-Word/STIXMath-Regular.otf"
+   }
+  },
+  "e83a209c87145152dcc4df18ffdd50aad8407fb563135392e168c896e932d2d5": {
+   "sha256": "e83a209c87145152dcc4df18ffdd50aad8407fb563135392e168c896e932d2d5",
+   "size": 579456,
+   "origin": {
+    "kind": "git",
+    "repo": "https://github.com/silnrsi/font-harmattan",
+    "commit": "b8d089bdb2cf97351cff63beaa9d68a6273dcc42",
+    "path": "references/Harmattan-Medium.ttf"
+   }
+  },
+  "a022dbc47d00652b6186072ba5d619725e7086155ab20273355559bcdec9b68e": {
+   "sha256": "a022dbc47d00652b6186072ba5d619725e7086155ab20273355559bcdec9b68e",
+   "size": 585304,
+   "origin": {
+    "kind": "git",
+    "repo": "https://github.com/silnrsi/font-harmattan",
+    "commit": "d546facd7dd7a1fd51ae3e47cd7b6d0f8319f327",
+    "path": "references/Harmattan-Medium.ttf"
+   }
+  },
+  "ebe90da430334f5dcacaf6343d69852fd4863d4698da340c3837c28601d5bace": {
+   "sha256": "ebe90da430334f5dcacaf6343d69852fd4863d4698da340c3837c28601d5bace",
+   "size": 654380,
+   "origin": {
+    "kind": "git",
+    "repo": "https://github.com/silnrsi/font-awami",
+    "commit": "5eee62bcc4fc14ae5a7ec8f7266dfd4f12d2665c",
+    "path": "references/AwamiNastaliq-ExtraBold.ttf"
+   }
+  },
+  "62352957abfd348e8f93921d28fb6222780dd2214e8772fbbac6ac3397a5e8dc": {
+   "sha256": "62352957abfd348e8f93921d28fb6222780dd2214e8772fbbac6ac3397a5e8dc",
+   "size": 654252,
+   "origin": {
+    "kind": "git",
+    "repo": "https://github.com/silnrsi/font-awami",
+    "commit": "1117001612702ba17447f55f04fd6e90f10c8bb5",
+    "path": "references/AwamiNastaliq-ExtraBold.ttf"
+   }
+  },
+  "5303a06b7b67eda546c8686daa5086cc36974ad7872c12bdcb0ec205be26b7cb": {
+   "sha256": "5303a06b7b67eda546c8686daa5086cc36974ad7872c12bdcb0ec205be26b7cb",
+   "size": 147624,
+   "origin": {
+    "kind": "git",
+    "repo": "https://github.com/silnrsi/font-alkalami",
+    "commit": "823627676d08caf1bd833799e9e9f2b6be69de80",
+    "path": "references/Alkalami-Regular.ttf"
+   }
+  },
+  "4410dfc591b918dd4360b0252b079855a8a00250de363c8c0163b29ddfc56434": {
+   "sha256": "4410dfc591b918dd4360b0252b079855a8a00250de363c8c0163b29ddfc56434",
+   "size": 145540,
+   "origin": {
+    "kind": "git",
+    "repo": "https://github.com/silnrsi/font-alkalami",
+    "commit": "7459cad3630c114662bb0ec8caa5a1635498d547",
+    "path": "references/Alkalami-Regular.ttf"
+   }
+  },
+  "ce3d01b4e99bcfe6a02941ac4c6f96f550b31a2af10e53454e1069e823bd9b2c": {
+   "sha256": "ce3d01b4e99bcfe6a02941ac4c6f96f550b31a2af10e53454e1069e823bd9b2c",
+   "size": 86584,
+   "origin": {
+    "kind": "git",
+    "repo": "https://github.com/silnrsi/font-namdhinggo",
+    "commit": "519a58da0745b3785deed30d5976e3fe8768c441",
+    "path": "references/Namdhinggo-ExtraBold.ttf"
+   }
+  },
+  "f13b047110c2e9b8fa7b284f41987de63d63be7c98fd51d4ae02cf1d3bf45344": {
+   "sha256": "f13b047110c2e9b8fa7b284f41987de63d63be7c98fd51d4ae02cf1d3bf45344",
+   "size": 87240,
+   "origin": {
+    "kind": "git",
+    "repo": "https://github.com/silnrsi/font-namdhinggo",
+    "commit": "0523659e8977e19df1776ac9b67b52c43f92d034",
+    "path": "references/Namdhinggo-ExtraBold.ttf"
+   }
+  },
+  "29f565de0db95a61b9af026f89757e0df928b7e52dbb60e6a4134c9bd05f06a7": {
+   "sha256": "29f565de0db95a61b9af026f89757e0df928b7e52dbb60e6a4134c9bd05f06a7",
+   "size": 160432,
+   "origin": {
+    "kind": "git",
+    "repo": "https://github.com/silnrsi/font-mingzat",
+    "commit": "e388d56754142d2403e327db62877f0bbd26a164",
+    "path": "references/Mingzat-Regular.ttf"
+   }
+  },
+  "c1507a565a1d263c6473a2b36944d5244bfa5b6e6f6af023a3dc8c7234fedd05": {
+   "sha256": "c1507a565a1d263c6473a2b36944d5244bfa5b6e6f6af023a3dc8c7234fedd05",
+   "size": 159916,
+   "origin": {
+    "kind": "git",
+    "repo": "https://github.com/silnrsi/font-mingzat",
+    "commit": "613ac08e03fe5cecd4a3cdb636775f4ce33225dd",
+    "path": "references/Mingzat-Regular.ttf"
+   }
+  },
+  "549611172bccebfc86bf24b213066e5187f804cc68b3d6f25e4b4cc5cb730572": {
+   "sha256": "549611172bccebfc86bf24b213066e5187f804cc68b3d6f25e4b4cc5cb730572",
+   "size": 80476,
+   "origin": {
+    "kind": "git",
+    "repo": "https://github.com/silnrsi/font-narnoor",
+    "commit": "3900f631d4c7074c0fd835665594cef422e898d5",
+    "path": "references/Narnoor-ExtraBold.ttf"
+   }
+  },
+  "8a160ae753c3becc1f5ecd36a025f3d415e94505ccbbb080732e15597c1fd3c6": {
+   "sha256": "8a160ae753c3becc1f5ecd36a025f3d415e94505ccbbb080732e15597c1fd3c6",
+   "size": 80484,
+   "origin": {
+    "kind": "git",
+    "repo": "https://github.com/silnrsi/font-narnoor",
+    "commit": "6b599835b21f71bb83def42e4ca36091035514ce",
+    "path": "references/Narnoor-ExtraBold.ttf"
+   }
+  },
+  "3ca4e30180b7575e724554c5d7cf324bc8be3dd56c5ef1de0627c683952032cd": {
+   "sha256": "3ca4e30180b7575e724554c5d7cf324bc8be3dd56c5ef1de0627c683952032cd",
+   "size": 261232,
+   "origin": {
+    "kind": "git",
+    "repo": "https://github.com/silnrsi/font-nuosu",
+    "commit": "bcddf07c88d167e214a671524b48ab269da14b52",
+    "path": "references/NuosuSIL-Regular.ttf"
+   }
+  },
+  "632b875ede95598e162da0323fb79e0f4dace58643ddbe29bfc460c78ee2ac64": {
+   "sha256": "632b875ede95598e162da0323fb79e0f4dace58643ddbe29bfc460c78ee2ac64",
+   "size": 259188,
+   "origin": {
+    "kind": "git",
+    "repo": "https://github.com/silnrsi/font-nuosu",
+    "commit": "58194768a3dffa4c23e26d6e539ae47e10529e5e",
+    "path": "references/NuosuSIL-Regular.ttf"
+   }
+  },
+  "415026ac626d5f09fb042324da4ba965156d6989920e6d2dc7e9fe677031a5fa": {
+   "sha256": "415026ac626d5f09fb042324da4ba965156d6989920e6d2dc7e9fe677031a5fa",
+   "size": 126572,
+   "origin": {
+    "kind": "git",
+    "repo": "https://github.com/silnrsi/font-ruwudu",
+    "commit": "5daf28a29dc3d4c6cffde97c6164e9963d55070b",
+    "path": "references/Ruwudu-Regular.ttf"
+   }
+  },
+  "ed5b134e7f389eecfdabc6bbbf9605177fa8b5b9984c8b24edbec908623d2c3b": {
+   "sha256": "ed5b134e7f389eecfdabc6bbbf9605177fa8b5b9984c8b24edbec908623d2c3b",
+   "size": 121440,
+   "origin": {
+    "kind": "git",
+    "repo": "https://github.com/silnrsi/font-ruwudu",
+    "commit": "a534fe62599c4167b574e28eac7ba8224867cea6",
+    "path": "references/Ruwudu-Regular.ttf"
+   }
+  },
+  "4bb3a495b6d81a1e79e3a0a38b73fcf1ad4ba56ec967cccdcb8e7233b2918fbd": {
+   "sha256": "4bb3a495b6d81a1e79e3a0a38b73fcf1ad4ba56ec967cccdcb8e7233b2918fbd",
+   "size": 50608,
+   "origin": {
+    "kind": "git",
+    "repo": "https://github.com/silnrsi/font-kanchenjunga",
+    "commit": "d504f264c6b9282c3a357df87c5b883405ae4fa6",
+    "path": "references/Kanchenjunga-Bold.ttf"
+   }
+  },
+  "67a9a29cd49a17832a5eee8d2747fb9a66ee32e49dc52f5dd43887ff24eb0935": {
+   "sha256": "67a9a29cd49a17832a5eee8d2747fb9a66ee32e49dc52f5dd43887ff24eb0935",
+   "size": 50992,
+   "origin": {
+    "kind": "git",
+    "repo": "https://github.com/silnrsi/font-kanchenjunga",
+    "commit": "a01844acbbe77c739752e5b3fa28e3dd916031d3",
+    "path": "references/Kanchenjunga-Bold.ttf"
+   }
+  },
+  "6589b856e35ddc38de68dde0340d8b2bf8196568d1a2474c0f0ae53eb244e2f7": {
+   "sha256": "6589b856e35ddc38de68dde0340d8b2bf8196568d1a2474c0f0ae53eb244e2f7",
+   "size": 86988,
+   "origin": {
+    "kind": "git",
+    "repo": "https://github.com/silnrsi/font-tagmukay",
+    "commit": "95046c036a1fe2e5e85dbd7c1a55137f9b269d28",
+    "path": "source/Tagmukay-Bold-source.ttf"
+   }
+  },
+  "ce2f7864530db96904d3a88e66ef2c4d5bd7d2926a013c21ba33f2bf05d59fc8": {
+   "sha256": "ce2f7864530db96904d3a88e66ef2c4d5bd7d2926a013c21ba33f2bf05d59fc8",
+   "size": 84336,
+   "origin": {
+    "kind": "git",
+    "repo": "https://github.com/silnrsi/font-tagmukay",
+    "commit": "f22103ec3990e5b6bcaf2a1118a7c7c93fffa24c",
+    "path": "source/Tagmukay-Bold-source.ttf"
+   }
+  },
+  "2eab4ec50e51a79bc38daa91b534d32c04a960bb5278894effca1336308167b9": {
+   "sha256": "2eab4ec50e51a79bc38daa91b534d32c04a960bb5278894effca1336308167b9",
+   "size": 358936,
+   "origin": {
+    "kind": "git",
+    "repo": "https://github.com/aliftype/euler-otf",
+    "commit": "e5479295433b076af9bff9a055c9b52608fc8964",
+    "path": "euler.otf"
+   }
+  },
+  "639178ecc84cba44010721db1c52270812b5de14a003c46598fc4538c0938460": {
+   "sha256": "639178ecc84cba44010721db1c52270812b5de14a003c46598fc4538c0938460",
+   "size": 359064,
+   "origin": {
+    "kind": "git",
+    "repo": "https://github.com/aliftype/euler-otf",
+    "commit": "4db50a60b3c157bf96b194dc3653da838bbb7746",
+    "path": "euler.otf"
+   }
+  },
+  "f44bcde27e6bed6aa8a5c98ea1fc41a064b33bd688e1cfd4e1402b00f1203a37": {
+   "sha256": "f44bcde27e6bed6aa8a5c98ea1fc41a064b33bd688e1cfd4e1402b00f1203a37",
+   "size": 1080900,
+   "origin": {
+    "kind": "git",
+    "repo": "https://github.com/canonical/Ubuntu-Sans-fonts",
+    "commit": "68a263744202da55feece82d1ac33a95fa556d1a",
+    "path": "fonts/variable/UbuntuSans[wdth,wght].ttf"
+   }
+  },
+  "37e90bba45a2a1172d9f6078e45daebaa1b4e537943205cc1309f142a254fe40": {
+   "sha256": "37e90bba45a2a1172d9f6078e45daebaa1b4e537943205cc1309f142a254fe40",
+   "size": 1080900,
+   "origin": {
+    "kind": "git",
+    "repo": "https://github.com/canonical/Ubuntu-Sans-fonts",
+    "commit": "9554af00fb9d438a12c916df8451c10dcedc9b7e",
+    "path": "fonts/variable/UbuntuSans[wdth,wght].ttf"
+   }
+  },
+  "99d11422eb3cacd721a33a1be7001ed4c0a96c6a357c4d7388d7f3e0d28a221f": {
+   "sha256": "99d11422eb3cacd721a33a1be7001ed4c0a96c6a357c4d7388d7f3e0d28a221f",
+   "size": 529452,
+   "origin": {
+    "kind": "url",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/archive/f/fb/20170711220647%21AASSEmembers.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "archive_sha256": "99d11422eb3cacd721a33a1be7001ed4c0a96c6a357c4d7388d7f3e0d28a221f",
+    "archive_sha1": "76d936752c60c534b51f4229874e8faca28afc97",
+    "archive_size": 529452,
+    "unpack": null
+   }
+  },
+  "5f0de66edfdcd1e94f9f259547025feb8975e683b558bd0e089c338657042a34": {
+   "sha256": "5f0de66edfdcd1e94f9f259547025feb8975e683b558bd0e089c338657042a34",
+   "size": 118855,
+   "origin": {
+    "kind": "url",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/AASSEmembers.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "archive_sha256": "5f0de66edfdcd1e94f9f259547025feb8975e683b558bd0e089c338657042a34",
+    "archive_sha1": "32e1f5809f500bf30b322f4c2a174f6cabc14ae8",
+    "archive_size": 118855,
+    "unpack": null
+   }
+  },
+  "1d66ba8b7ba270b79cfb7bf93448a3edf01dc5037fe1f94ad62884091dfe776b": {
+   "sha256": "1d66ba8b7ba270b79cfb7bf93448a3edf01dc5037fe1f94ad62884091dfe776b",
+   "size": 518464,
+   "origin": {
+    "kind": "url",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/archive/0/01/20211122005925%21116_000_map_of_Europe.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "archive_sha256": "1d66ba8b7ba270b79cfb7bf93448a3edf01dc5037fe1f94ad62884091dfe776b",
+    "archive_sha1": "fdd9347b0921cb32be10d828674d1604406c81ad",
+    "archive_size": 518464,
+    "unpack": null
+   }
+  },
+  "4464ba36f8407fc564075b8ef7a47e7e43476513b3c8af819f8089e5ddff287b": {
+   "sha256": "4464ba36f8407fc564075b8ef7a47e7e43476513b3c8af819f8089e5ddff287b",
+   "size": 518080,
+   "origin": {
+    "kind": "url",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/116_000_map_of_Europe.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "archive_sha256": "4464ba36f8407fc564075b8ef7a47e7e43476513b3c8af819f8089e5ddff287b",
+    "archive_sha1": "1ab7d4e33d2ffc2b442545eb198546cffc1c39e9",
+    "archive_size": 518080,
+    "unpack": null
+   }
+  },
+  "4ba588bb830a223df2a2c8d2f24ad5b683b653d3f290ed71d865de0bf0480b2d": {
+   "sha256": "4ba588bb830a223df2a2c8d2f24ad5b683b653d3f290ed71d865de0bf0480b2d",
+   "size": 203826,
+   "origin": {
+    "kind": "url",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/archive/7/71/20140707123349%214_countries_AZ-AM-GE-TR.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "archive_sha256": "4ba588bb830a223df2a2c8d2f24ad5b683b653d3f290ed71d865de0bf0480b2d",
+    "archive_sha1": "982f15e34b196b7baf2bb8721215c88ec3995cfd",
+    "archive_size": 203826,
+    "unpack": null
+   }
+  },
+  "9b8242134a5797a319dafc43ef7eaf4f6bc65a18c5fb8677939096a7fdfcea47": {
+   "sha256": "9b8242134a5797a319dafc43ef7eaf4f6bc65a18c5fb8677939096a7fdfcea47",
+   "size": 44506,
+   "origin": {
+    "kind": "url",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/4_countries_AZ-AM-GE-TR.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "archive_sha256": "9b8242134a5797a319dafc43ef7eaf4f6bc65a18c5fb8677939096a7fdfcea47",
+    "archive_sha1": "6d04a3059e4ef50ec154319d6fc61ba3e17058e9",
+    "archive_size": 44506,
+    "unpack": null
+   }
+  },
+  "233a41a6b31fc744fed46c25b9d858cc38bcc43b4e643aadb5ebc5ef2abbbd89": {
+   "sha256": "233a41a6b31fc744fed46c25b9d858cc38bcc43b4e643aadb5ebc5ef2abbbd89",
+   "size": 199276,
+   "origin": {
+    "kind": "url",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/archive/b/b2/20140707122417%214_countries_AZ-AM-IR-TR.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "archive_sha256": "233a41a6b31fc744fed46c25b9d858cc38bcc43b4e643aadb5ebc5ef2abbbd89",
+    "archive_sha1": "49ad4494e75fd50aaed5b0f33e94c06bbd03cfa5",
+    "archive_size": 199276,
+    "unpack": null
+   }
+  },
+  "f87de21cf5d2c8f35325d2412f662db790076f3efbc57cbf89e14818b99582e6": {
+   "sha256": "f87de21cf5d2c8f35325d2412f662db790076f3efbc57cbf89e14818b99582e6",
+   "size": 38105,
+   "origin": {
+    "kind": "url",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/4_countries_AZ-AM-IR-TR.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "archive_sha256": "f87de21cf5d2c8f35325d2412f662db790076f3efbc57cbf89e14818b99582e6",
+    "archive_sha1": "0ff64a88ab763a0901b74ea889bf62e5ffbc8a21",
+    "archive_size": 38105,
+    "unpack": null
+   }
+  },
+  "1751db8f6888595b2b2a582aa86cc17093390946738ad996edd021964fab0b1c": {
+   "sha256": "1751db8f6888595b2b2a582aa86cc17093390946738ad996edd021964fab0b1c",
+   "size": 509446,
+   "origin": {
+    "kind": "url",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/archive/c/c5/20260901211250%21Age_of_consent_-_Europe.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "archive_sha256": "1751db8f6888595b2b2a582aa86cc17093390946738ad996edd021964fab0b1c",
+    "archive_sha1": "d6288b9462fd596b9fcd63778c999884c2e6f262",
+    "archive_size": 509446,
+    "unpack": null
+   }
+  },
+  "78fc5575b7f8b58dc2f10af4c57bd0858d10d22521a4a0a315def91d9401a906": {
+   "sha256": "78fc5575b7f8b58dc2f10af4c57bd0858d10d22521a4a0a315def91d9401a906",
+   "size": 298207,
+   "origin": {
+    "kind": "url",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Age_of_consent_-_Europe.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "archive_sha256": "78fc5575b7f8b58dc2f10af4c57bd0858d10d22521a4a0a315def91d9401a906",
+    "archive_sha1": "65cb51e43844c776943a1d337afa8d6a80e351d8",
+    "archive_size": 298207,
+    "unpack": null
+   }
+  },
+  "12cded3d31c5237dfe19f36b6d59c3e851690bc95e01c893a0f1ebfaa7ec131b": {
+   "sha256": "12cded3d31c5237dfe19f36b6d59c3e851690bc95e01c893a0f1ebfaa7ec131b",
+   "size": 955472,
+   "origin": {
+    "kind": "url",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/archive/2/22/20230801171439%21Alcohol_belts_of_Europe.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "archive_sha256": "12cded3d31c5237dfe19f36b6d59c3e851690bc95e01c893a0f1ebfaa7ec131b",
+    "archive_sha1": "aa9657bacf410534aca2f2751a889fa87ef60260",
+    "archive_size": 955472,
+    "unpack": null
+   }
+  },
+  "c15e4dc4957ba6409732648e3d830cdddd3afdbd378ebee22a60a0e5b6d79dd3": {
+   "sha256": "c15e4dc4957ba6409732648e3d830cdddd3afdbd378ebee22a60a0e5b6d79dd3",
+   "size": 943339,
+   "origin": {
+    "kind": "url",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Alcohol_belts_of_Europe.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "archive_sha256": "c15e4dc4957ba6409732648e3d830cdddd3afdbd378ebee22a60a0e5b6d79dd3",
+    "archive_sha1": "7f627268cd12174050a95fad9958a276ca75da80",
+    "archive_size": 943339,
+    "unpack": null
+   }
+  },
+  "d19dd3432460664f409f49e37038a23f23d9ba6a0c11003603b46c5abd3615f6": {
+   "sha256": "d19dd3432460664f409f49e37038a23f23d9ba6a0c11003603b46c5abd3615f6",
+   "size": 958642,
+   "origin": {
+    "kind": "url",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/archive/5/57/20220821153226%21Avrupa%27da_%C4%B0nan%C3%A7.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "archive_sha256": "d19dd3432460664f409f49e37038a23f23d9ba6a0c11003603b46c5abd3615f6",
+    "archive_sha1": "776be207df129f27bfbf1fcf24abdad90e711e68",
+    "archive_size": 958642,
+    "unpack": null
+   }
+  },
+  "f5a9d8600f3fa4e15a388a5969fb3ba4ec287bac8abf858538002120222d899c": {
+   "sha256": "f5a9d8600f3fa4e15a388a5969fb3ba4ec287bac8abf858538002120222d899c",
+   "size": 970121,
+   "origin": {
+    "kind": "url",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Avrupa%27da_%C4%B0nan%C3%A7.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "archive_sha256": "f5a9d8600f3fa4e15a388a5969fb3ba4ec287bac8abf858538002120222d899c",
+    "archive_sha1": "97b12f7b5a052fbbfcffe2a8326891f0855f5ae2",
+    "archive_size": 970121,
+    "unpack": null
+   }
+  },
+  "c519cacc024d21e4f06d0fcb856dba4112b9f54c34b3ed13d0aea8c0a857eed6": {
+   "sha256": "c519cacc024d21e4f06d0fcb856dba4112b9f54c34b3ed13d0aea8c0a857eed6",
+   "size": 715676,
+   "origin": {
+    "kind": "url",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/archive/9/97/20260708184148%21Europe_blank_map_with_borders_and_capital_cities.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "archive_sha256": "c519cacc024d21e4f06d0fcb856dba4112b9f54c34b3ed13d0aea8c0a857eed6",
+    "archive_sha1": "d150e5f9f9bcc34754c0786a234a41ee018875ee",
+    "archive_size": 715676,
+    "unpack": null
+   }
+  },
+  "b0d1ccc4667647dde287616031e4e46c42a1d59fbfe0bd9963bfd3e1f29ce42e": {
+   "sha256": "b0d1ccc4667647dde287616031e4e46c42a1d59fbfe0bd9963bfd3e1f29ce42e",
+   "size": 770977,
+   "origin": {
+    "kind": "url",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Europe_blank_map_with_borders_and_capital_cities.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "archive_sha256": "b0d1ccc4667647dde287616031e4e46c42a1d59fbfe0bd9963bfd3e1f29ce42e",
+    "archive_sha1": "807d929e0d1762d16e7c5b38e14b6445ba67791c",
+    "archive_size": 770977,
+    "unpack": null
+   }
+  },
+  "6f63fbe58fa09fdf9abd11aaa8d5c924643ee9c3ca3a8ac8db08808f7d55f198": {
+   "sha256": "6f63fbe58fa09fdf9abd11aaa8d5c924643ee9c3ca3a8ac8db08808f7d55f198",
+   "size": 198931,
+   "origin": {
+    "kind": "url",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/archive/f/f2/20261021231515%21European_tornado_map.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "archive_sha256": "6f63fbe58fa09fdf9abd11aaa8d5c924643ee9c3ca3a8ac8db08808f7d55f198",
+    "archive_sha1": "0f8612fbc1220b5e2c1c20659b54e66a439d360a",
+    "archive_size": 198931,
+    "unpack": null
+   }
+  },
+  "4ed37116ba7c9348b1c10258b17fb211b4bbe950df4cee6c3e9c343c0af12c98": {
+   "sha256": "4ed37116ba7c9348b1c10258b17fb211b4bbe950df4cee6c3e9c343c0af12c98",
+   "size": 233355,
+   "origin": {
+    "kind": "url",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/European_tornado_map.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "archive_sha256": "4ed37116ba7c9348b1c10258b17fb211b4bbe950df4cee6c3e9c343c0af12c98",
+    "archive_sha1": "2eeb12e8c6e4ea1b0c4752b8283b44e9337392d7",
+    "archive_size": 233355,
+    "unpack": null
+   }
+  },
+  "be94053816cacb1bae679886dc18a3deb02f23036997dd9c57be4df6fb7fa19c": {
+   "sha256": "be94053816cacb1bae679886dc18a3deb02f23036997dd9c57be4df6fb7fa19c",
+   "size": 201507,
+   "origin": {
+    "kind": "url",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/archive/9/9b/20260815093732%21%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%BE%D0%B5_%D0%B2%D0%BB%D0%B8%D1%8F%D0%BD%D0%B8%D0%B5_%D0%B2_%D0%95%D0%B2%D1%80%D0%BE%D0%BF%D0%B5_%281980%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "archive_sha256": "be94053816cacb1bae679886dc18a3deb02f23036997dd9c57be4df6fb7fa19c",
+    "archive_sha1": "81ada828aac82f327da3bced2efbc7ff289b8233",
+    "archive_size": 201507,
+    "unpack": null
+   }
+  },
+  "8bcd04b670fec718140dd2c8e212bc2f735d488321ae74e007848ae397ac27bb": {
+   "sha256": "8bcd04b670fec718140dd2c8e212bc2f735d488321ae74e007848ae397ac27bb",
+   "size": 209225,
+   "origin": {
+    "kind": "url",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%BE%D0%B5_%D0%B2%D0%BB%D0%B8%D1%8F%D0%BD%D0%B8%D0%B5_%D0%B2_%D0%95%D0%B2%D1%80%D0%BE%D0%BF%D0%B5_%281980%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "archive_sha256": "8bcd04b670fec718140dd2c8e212bc2f735d488321ae74e007848ae397ac27bb",
+    "archive_sha1": "37f48a9a8d7d792a8ca655c5f8e05dba3ff56598",
+    "archive_size": 209225,
+    "unpack": null
+   }
+  },
+  "3de750f1309f67bac20e38955414734a7ddadc9a35500c257dbbf1155526adb4": {
+   "sha256": "3de750f1309f67bac20e38955414734a7ddadc9a35500c257dbbf1155526adb4",
+   "size": 49018,
+   "origin": {
+    "kind": "url",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/archive/e/e7/20261118152839%21UEFA_Euro_Under_21_2027_Qualifiers_Map.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "archive_sha256": "3de750f1309f67bac20e38955414734a7ddadc9a35500c257dbbf1155526adb4",
+    "archive_sha1": "732418ccb8fa107f5c7df89417a33b998dad5b5a",
+    "archive_size": 49018,
+    "unpack": null
+   }
+  },
+  "0bb10de1e30ed30994bfdf61c4ea826a650b95fb90e806e855b5cce5575cd11e": {
+   "sha256": "0bb10de1e30ed30994bfdf61c4ea826a650b95fb90e806e855b5cce5575cd11e",
+   "size": 49528,
+   "origin": {
+    "kind": "url",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/UEFA_Euro_Under_21_2027_Qualifiers_Map.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "archive_sha256": "0bb10de1e30ed30994bfdf61c4ea826a650b95fb90e806e855b5cce5575cd11e",
+    "archive_sha1": "a292239b3883d702284cf36483146da2286d6014",
+    "archive_size": 49528,
+    "unpack": null
+   }
+  },
+  "d5c26fe49cf98c96afa2fd4881f452e760403b9c0231553a90ebfd121e0c6213": {
+   "sha256": "d5c26fe49cf98c96afa2fd4881f452e760403b9c0231553a90ebfd121e0c6213",
+   "size": 12851700,
+   "origin": {
+    "kind": "url",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/archive/2/2d/20130927193603%21Czech-2013-Prague-Astronomical_clock_face.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "archive_sha256": "d5c26fe49cf98c96afa2fd4881f452e760403b9c0231553a90ebfd121e0c6213",
+    "archive_sha1": "e025f7933e2ec1e4963f978384c2912ffe242527",
+    "archive_size": 12851700,
+    "unpack": null
+   }
+  },
+  "bc346bc4c58c20da09d0948b52bf1a18089615b2bc97eff4bd4f7a1092d951a3": {
+   "sha256": "bc346bc4c58c20da09d0948b52bf1a18089615b2bc97eff4bd4f7a1092d951a3",
+   "size": 13124666,
+   "origin": {
+    "kind": "url",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Czech-2013-Prague-Astronomical_clock_face.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "archive_sha256": "bc346bc4c58c20da09d0948b52bf1a18089615b2bc97eff4bd4f7a1092d951a3",
+    "archive_sha1": "0b0f729e38a1578bffe05c375fdc1613cfefbadb",
+    "archive_size": 13124666,
+    "unpack": null
+   }
+  },
+  "c3b4654decf79c404b2f55fc28950afa02637f6b91ab1c9a27162a0180e575f7": {
+   "sha256": "c3b4654decf79c404b2f55fc28950afa02637f6b91ab1c9a27162a0180e575f7",
+   "size": 4004635,
+   "origin": {
+    "kind": "url",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/archive/a/a3/20161124070101%21Amboy_%28California%2C_USA%29_--_2012_--_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "archive_sha256": "c3b4654decf79c404b2f55fc28950afa02637f6b91ab1c9a27162a0180e575f7",
+    "archive_sha1": "fdcbf8d84155b776eec7404f9301280ee4c27f57",
+    "archive_size": 4004635,
+    "unpack": null
+   }
+  },
+  "57960066fb346a6ab8178d9fca77398623109e9cfb589de8c2a14e1a7841efc5": {
+   "sha256": "57960066fb346a6ab8178d9fca77398623109e9cfb589de8c2a14e1a7841efc5",
+   "size": 5709566,
+   "origin": {
+    "kind": "url",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Amboy_%28California%2C_USA%29_--_2012_--_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "archive_sha256": "57960066fb346a6ab8178d9fca77398623109e9cfb589de8c2a14e1a7841efc5",
+    "archive_sha1": "158a490c5460fc6a0012b5b456d2ac8d0d3936a2",
+    "archive_size": 5709566,
+    "unpack": null
+   }
+  },
+  "c06ca2ee233a37e3e7bf673e15914b827a34a5f43e483e2e2868ed70a2fd7c2f": {
+   "sha256": "c06ca2ee233a37e3e7bf673e15914b827a34a5f43e483e2e2868ed70a2fd7c2f",
+   "size": 8482203,
+   "origin": {
+    "kind": "url",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/archive/6/6a/20141214062215%212014_Scar_House_Reservoir_Dam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "archive_sha256": "c06ca2ee233a37e3e7bf673e15914b827a34a5f43e483e2e2868ed70a2fd7c2f",
+    "archive_sha1": "08288736b1cab21bdf21d4b6384e8063d9583879",
+    "archive_size": 8482203,
+    "unpack": null
+   }
+  },
+  "2de4cfe2c30467b513f8228bd248ea0584724ba16e7ad08a9a9412b97a1120e7": {
+   "sha256": "2de4cfe2c30467b513f8228bd248ea0584724ba16e7ad08a9a9412b97a1120e7",
+   "size": 8480803,
+   "origin": {
+    "kind": "url",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/2014_Scar_House_Reservoir_Dam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "archive_sha256": "2de4cfe2c30467b513f8228bd248ea0584724ba16e7ad08a9a9412b97a1120e7",
+    "archive_sha1": "7a6abb71df8c76b80a1e1e99f4c5cc68e0869d32",
+    "archive_size": 8480803,
+    "unpack": null
+   }
+  },
+  "11b25f32bbc27788fd94a400092513de3aa95d2e8c1f5771ab09133a241c3a9d": {
+   "sha256": "11b25f32bbc27788fd94a400092513de3aa95d2e8c1f5771ab09133a241c3a9d",
+   "size": 3943478,
+   "origin": {
+    "kind": "url",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/archive/1/1c/20151228163046%21Brighton_MMB_34_West_Pier.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "archive_sha256": "11b25f32bbc27788fd94a400092513de3aa95d2e8c1f5771ab09133a241c3a9d",
+    "archive_sha1": "cdf63c8373f4fe155c2bc0e93f6816cb411c6298",
+    "archive_size": 3943478,
+    "unpack": null
+   }
+  },
+  "2ed38cd803dead215e6e1588db369a0cbc38d6d74cbf5f6220df7075a6f8e243": {
+   "sha256": "2ed38cd803dead215e6e1588db369a0cbc38d6d74cbf5f6220df7075a6f8e243",
+   "size": 3960733,
+   "origin": {
+    "kind": "url",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Brighton_MMB_34_West_Pier.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "archive_sha256": "2ed38cd803dead215e6e1588db369a0cbc38d6d74cbf5f6220df7075a6f8e243",
+    "archive_sha1": "ce28f2a23d93899a21d0d1022b18438be710469d",
+    "archive_size": 3960733,
+    "unpack": null
+   }
+  },
+  "d09cdc46b4d44d9a2f04b10e1f3e6c21fbbf95ad1c017783b436d604fa7a73a4": {
+   "sha256": "d09cdc46b4d44d9a2f04b10e1f3e6c21fbbf95ad1c017783b436d604fa7a73a4",
+   "size": 9197433,
+   "origin": {
+    "kind": "url",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/archive/d/de/20161025200155%21Centro_hist%C3%B3rico%2C_Baku%2C_Azerbaiy%C3%A1n%2C_2016-09-26%2C_DD_221-223_HDR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "archive_sha256": "d09cdc46b4d44d9a2f04b10e1f3e6c21fbbf95ad1c017783b436d604fa7a73a4",
+    "archive_sha1": "f00ce81358f6fcdbe2860ed23acbdcd249253260",
+    "archive_size": 9197433,
+    "unpack": null
+   }
+  },
+  "5e4f09866b269f686a01e0b5d147d89388ae377b0c3bb0a1d1f8863ebd5ca067": {
+   "sha256": "5e4f09866b269f686a01e0b5d147d89388ae377b0c3bb0a1d1f8863ebd5ca067",
+   "size": 12078351,
+   "origin": {
+    "kind": "url",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Centro_hist%C3%B3rico%2C_Baku%2C_Azerbaiy%C3%A1n%2C_2016-09-26%2C_DD_221-223_HDR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "archive_sha256": "5e4f09866b269f686a01e0b5d147d89388ae377b0c3bb0a1d1f8863ebd5ca067",
+    "archive_sha1": "aff10efdf03e1f734f45a90049a0d02ef2b0f073",
+    "archive_size": 12078351,
+    "unpack": null
+   }
+  },
+  "8f60f709448165e66e9c701218adacec0fe1e22bcda4c50d86758225cb074d8b": {
+   "sha256": "8f60f709448165e66e9c701218adacec0fe1e22bcda4c50d86758225cb074d8b",
+   "size": 10250401,
+   "origin": {
+    "kind": "url",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/archive/4/4d/20180627005532%21Cloud_Forest%2C_Gardens_by_the_Bay%2C_Singapore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "archive_sha256": "8f60f709448165e66e9c701218adacec0fe1e22bcda4c50d86758225cb074d8b",
+    "archive_sha1": "e90573d68322c6005995e736f81f1f16761be1a8",
+    "archive_size": 10250401,
+    "unpack": null
+   }
+  },
+  "0dbe6130c88af567377b92f926eb570f0eb035529fea02056eaeb98dd80a7333": {
+   "sha256": "0dbe6130c88af567377b92f926eb570f0eb035529fea02056eaeb98dd80a7333",
+   "size": 10038152,
+   "origin": {
+    "kind": "url",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Cloud_Forest%2C_Gardens_by_the_Bay%2C_Singapore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "archive_sha256": "0dbe6130c88af567377b92f926eb570f0eb035529fea02056eaeb98dd80a7333",
+    "archive_sha1": "8a4164649768df351674efbc88c015b30de5847d",
+    "archive_size": 10038152,
+    "unpack": null
+   }
+  },
+  "e5454362ea30ffad5248b8780372523ccbb1abe79947b4aea2a9ab8c2ed2f197": {
+   "sha256": "e5454362ea30ffad5248b8780372523ccbb1abe79947b4aea2a9ab8c2ed2f197",
+   "size": 1304916,
+   "origin": {
+    "kind": "url",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/archive/f/f4/20250911120958%21Acting_FBI_Director_Brian_Driscoll.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "archive_sha256": "e5454362ea30ffad5248b8780372523ccbb1abe79947b4aea2a9ab8c2ed2f197",
+    "archive_sha1": "07b67e1e539e1740fa32ba392ce78bf8dee516bd",
+    "archive_size": 1304916,
+    "unpack": null
+   }
+  },
+  "50b2aad522622443c9ecbba41353360dd144127b3248a96cd814b1f8691e44b7": {
+   "sha256": "50b2aad522622443c9ecbba41353360dd144127b3248a96cd814b1f8691e44b7",
+   "size": 649032,
+   "origin": {
+    "kind": "url",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Acting_FBI_Director_Brian_Driscoll.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "archive_sha256": "50b2aad522622443c9ecbba41353360dd144127b3248a96cd814b1f8691e44b7",
+    "archive_sha1": "dd0e22ff554f75a48e0771e63200171e2cb19dab",
+    "archive_size": 649032,
+    "unpack": null
+   }
+  },
+  "8b995420a32d1b5d3af1644b7e9120d39468f490b9012b7a21dba0789ed96395": {
+   "sha256": "8b995420a32d1b5d3af1644b7e9120d39468f490b9012b7a21dba0789ed96395",
+   "size": 892104,
+   "origin": {
+    "kind": "url",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/archive/4/4a/20250911121634%21Brian_Driscoll_%28cropped%29.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "archive_sha256": "8b995420a32d1b5d3af1644b7e9120d39468f490b9012b7a21dba0789ed96395",
+    "archive_sha1": "3cdffe9c7d64eeb8bcb0b2c8c659d613ab2b96d7",
+    "archive_size": 892104,
+    "unpack": null
+   }
+  },
+  "58d3fb726c84a0e205a6b8847967380570efa7611b68ec66fd3fb922605df5e9": {
+   "sha256": "58d3fb726c84a0e205a6b8847967380570efa7611b68ec66fd3fb922605df5e9",
+   "size": 473620,
+   "origin": {
+    "kind": "url",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Brian_Driscoll_%28cropped%29.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "archive_sha256": "58d3fb726c84a0e205a6b8847967380570efa7611b68ec66fd3fb922605df5e9",
+    "archive_sha1": "85a2704c16a53e4403972defe47818d8726cacff",
+    "archive_size": 473620,
+    "unpack": null
+   }
+  },
+  "34006966c4ed3d58f97ebd45f8bd80274b150b525bd4b5418a679e57c55fc391": {
+   "sha256": "34006966c4ed3d58f97ebd45f8bd80274b150b525bd4b5418a679e57c55fc391",
+   "size": 37517,
+   "origin": {
+    "kind": "url",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/archive/1/15/20210401191249%21AOSIS_members.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "archive_sha256": "34006966c4ed3d58f97ebd45f8bd80274b150b525bd4b5418a679e57c55fc391",
+    "archive_sha1": "d9a41d03a6333b46dd41aa62b8f5d9740dbdcf8c",
+    "archive_size": 37517,
+    "unpack": null
+   }
+  },
+  "321bc9e13fcdd7ec87d6397151dc60a8411ab3d4bfbd6d63c7fe56f0746c503f": {
+   "sha256": "321bc9e13fcdd7ec87d6397151dc60a8411ab3d4bfbd6d63c7fe56f0746c503f",
+   "size": 60413,
+   "origin": {
+    "kind": "url",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/AOSIS_members.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "archive_sha256": "321bc9e13fcdd7ec87d6397151dc60a8411ab3d4bfbd6d63c7fe56f0746c503f",
+    "archive_sha1": "dd195e047eac1322c86fa86dab4278da0fa8bd3d",
+    "archive_size": 60413,
+    "unpack": null
+   }
+  }
+ },
+ "cases": [
+  {
+   "case": "pdf/arxiv-2501.19290",
+   "versions": [
+    [
+     "v1",
+     "78b4a5ae47f2a18842d56dd8e4bc371766a04e95fcff1c276904fd839ed5f102"
+    ],
+    [
+     "v3",
+     "1519fe872c523143360626a0e4e25cdc8e8923722dfcb832ceef63df917bdaea"
+    ]
+   ],
+   "meta": {
+    "subkind": "pdf",
+    "field": "cs.CR"
+   }
+  },
+  {
+   "case": "pdf/arxiv-2610.26442",
+   "versions": [
+    [
+     "v1",
+     "1e7c6cf50201bf588bafd600a184767ba5da987607911c0f9db27f065b0950ff"
+    ],
+    [
+     "v3",
+     "03509af43c1e7e8b924fcf9555355e05222c6cbf187dcf8a1438616fbcb0aa6d"
+    ]
+   ],
+   "meta": {
+    "subkind": "pdf",
+    "field": "cs.CR"
+   }
+  },
+  {
+   "case": "pdf/arxiv-2312.17149",
+   "versions": [
+    [
+     "v1",
+     "df639509334dcd7128681a2db9a32f7e2c26bf186ec6e2cc72e8e2cec3e9ed76"
+    ],
+    [
+     "v3",
+     "758ddec63e057596f9b9dbad74f77a23742925de0418f39fd8fffe2b937f2131"
+    ]
+   ],
+   "meta": {
+    "subkind": "pdf",
+    "field": "cs.DB"
+   }
+  },
+  {
+   "case": "pdf/arxiv-2310.01254",
+   "versions": [
+    [
+     "v1",
+     "9179f4facdecf0abe957037a04c88ef59b6b16b8a98a7d8daa5eddc9417a5d1b"
+    ],
+    [
+     "v3",
+     "74201d3adcf4a3a7c6000feb937cec7b558ab124b61b420c6235b7f3e1719cd3"
+    ]
+   ],
+   "meta": {
+    "subkind": "pdf",
+    "field": "cs.DB"
+   }
+  },
+  {
+   "case": "pdf/arxiv-2507.14069",
+   "versions": [
+    [
+     "v1",
+     "629c735a52a84e7114f6ed761041352c5333bc9b063c6a87fdb0a3f19ff143bd"
+    ],
+    [
+     "v3",
+     "c5c3265a420d9470a070fec28ecff5dbb805700e57935a418d6eb6be072c8ab5"
+    ]
+   ],
+   "meta": {
+    "subkind": "pdf",
+    "field": "cs.DC"
+   }
+  },
+  {
+   "case": "pdf/arxiv-2612.26616",
+   "versions": [
+    [
+     "v1",
+     "17ecc7a52694cebb294a1606eff9eb24e46b98fb83b2e678f0f1a22a6a6dc7b0"
+    ],
+    [
+     "v3",
+     "3abfaf14fad87659170f2ea244b857f04e589ebc4fe8c04ad1fe58227cc33f04"
+    ]
+   ],
+   "meta": {
+    "subkind": "pdf",
+    "field": "cs.DC"
+   }
+  },
+  {
+   "case": "pdf/arxiv-2610.17197",
+   "versions": [
+    [
+     "v1",
+     "e122e3c8ee12c22cb7336233898228bfe17691d7c6b342cda462e1b2682e6374"
+    ],
+    [
+     "v3",
+     "393470068034519513cc133277ffb5d0065ac24f7749663a8174bba444cb1bc0"
+    ]
+   ],
+   "meta": {
+    "subkind": "pdf",
+    "field": "cs.SE"
+   }
+  },
+  {
+   "case": "pdf/arxiv-2610.04433",
+   "versions": [
+    [
+     "v1",
+     "c0c4899a732bb57aab9bac01fb64c83bc343c2a53e65554024ae292113726a32"
+    ],
+    [
+     "v3",
+     "434728e168644424b1bb03ac2315e8d67157bbbe0691a4f08c4513589a139e81"
+    ]
+   ],
+   "meta": {
+    "subkind": "pdf",
+    "field": "cs.SE"
+   }
+  },
+  {
+   "case": "pdf/arxiv-2511.17068",
+   "versions": [
+    [
+     "v1",
+     "309a890cc0e8c3cbd6893e2bf2a093a6884c186cf62d588196c3d06fe9c0a9ff"
+    ],
+    [
+     "v3",
+     "f0ab2ff6078500867eaf11e88427aca553d688d878a1931fd001e7477e6da2b2"
+    ]
+   ],
+   "meta": {
+    "subkind": "pdf",
+    "field": "cs.CV"
+   }
+  },
+  {
+   "case": "pdf/arxiv-2412.00143",
+   "versions": [
+    [
+     "v1",
+     "666db3decd7c86d9d682fe90cb5be9a00a3ca14a049ca8c16f977c634dcc417a"
+    ],
+    [
+     "v3",
+     "61edcf8d718705af140a8a3d161122b25bbd406f92539f2e4ab54c6a9bb8544d"
+    ]
+   ],
+   "meta": {
+    "subkind": "pdf",
+    "field": "cs.CV"
+   }
+  },
+  {
+   "case": "pdf/arxiv-2406.11777",
+   "versions": [
+    [
+     "v1",
+     "8137f9111cec69902bb2e38a6d70e22301f1cb605510a24956d88b2cc0470a87"
+    ],
+    [
+     "v3",
+     "9408825f78adce287f0c8080ed522ed1acd63a8b567a7798a74b842d38888d48"
+    ]
+   ],
+   "meta": {
+    "subkind": "pdf",
+    "field": "math.CO"
+   }
+  },
+  {
+   "case": "pdf/arxiv-2501.00440",
+   "versions": [
+    [
+     "v1",
+     "225824bfbee62a9cce6ff7d4a3cd3c36a215caf12b2ce8cfcf960840adff03d7"
+    ],
+    [
+     "v3",
+     "cdc2a769269fcb9c13fc6a095bda59f4a012ccf846bcc9280c84147148dd5cdb"
+    ]
+   ],
+   "meta": {
+    "subkind": "pdf",
+    "field": "math.CO"
+   }
+  },
+  {
+   "case": "pdf/arxiv-2507.18279",
+   "versions": [
+    [
+     "v1",
+     "55e3a2901be2817a38f27880b15f9f8559d53e45ebc169ba0feb0d8640ac7b79"
+    ],
+    [
+     "v3",
+     "9af6cf24363ce88598a733112581cb5b11a07c691d606e811d26d4aaf933c4fd"
+    ]
+   ],
+   "meta": {
+    "subkind": "pdf",
+    "field": "math.PR"
+   }
+  },
+  {
+   "case": "pdf/arxiv-2310.14242",
+   "versions": [
+    [
+     "v1",
+     "4dd5b3bd15683df53c33b8f74e7b435bfe483007afb24bca5741b4a135fc4e9b"
+    ],
+    [
+     "v3",
+     "dd2716b55e836e0ec9630a6e798e745d94eedd9af3f5e6b89f748367e0e50e7e"
+    ]
+   ],
+   "meta": {
+    "subkind": "pdf",
+    "field": "math.PR"
+   }
+  },
+  {
+   "case": "pdf/arxiv-2612.24584",
+   "versions": [
+    [
+     "v1",
+     "16b31b49fa0278817f6df715e01afecaf161400cdc953d8f0bae79e159499aa4"
+    ],
+    [
+     "v3",
+     "225ad0751c6815807463f88a41f3b696f9b8c5f9233ca5e62b5760dc5082370b"
+    ]
+   ],
+   "meta": {
+    "subkind": "pdf",
+    "field": "math.AG"
+   }
+  },
+  {
+   "case": "pdf/arxiv-2506.07241",
+   "versions": [
+    [
+     "v1",
+     "73e55ac2964ab3325345a9825d4951bb41895fe6615d787762a6d3702ce3e7c8"
+    ],
+    [
+     "v3",
+     "5eb40c7d909ce8b44643ed878ceeeeaa319f48a0084cd328c3550ec659cd35da"
+    ]
+   ],
+   "meta": {
+    "subkind": "pdf",
+    "field": "math.AG"
+   }
+  },
+  {
+   "case": "pdf/arxiv-2502.17150",
+   "versions": [
+    [
+     "v1",
+     "95339a20db94ef9eff9381b9c0a3b19f68c771dad9395196db486518aca502a6"
+    ],
+    [
+     "v3",
+     "000f96b673daa01fa178c6f133687f3fded4f6f90ef61066cfb7f36031214953"
+    ]
+   ],
+   "meta": {
+    "subkind": "pdf",
+    "field": "stat.ML"
+   }
+  },
+  {
+   "case": "pdf/arxiv-2604.04891",
+   "versions": [
+    [
+     "v1",
+     "f7ea1a068f7f771ab447d631fae3c3d8252a99434150932825fb4433e3500f82"
+    ],
+    [
+     "v3",
+     "8db5da01ead44482c5bdce40b234837e0a93e2ed28c085840ce1b575bba1b2d7"
+    ]
+   ],
+   "meta": {
+    "subkind": "pdf",
+    "field": "stat.ML"
+   }
+  },
+  {
+   "case": "pdf/arxiv-2505.04477",
+   "versions": [
+    [
+     "v1",
+     "3702a8cb71bbd3015fffe18da3fcabf4850c97b10b771427e0f641dc99ec8902"
+    ],
+    [
+     "v3",
+     "e12eabf76fe7c119e1893a5046a436959e151d93ec2c8cef9b22f68090a4acf2"
+    ]
+   ],
+   "meta": {
+    "subkind": "pdf",
+    "field": "hep-ph"
+   }
+  },
+  {
+   "case": "pdf/arxiv-2507.02738",
+   "versions": [
+    [
+     "v1",
+     "6198cfc366ecf4db654138f8e70133017013ab873c306e71f38a22b8ee3c9fc4"
+    ],
+    [
+     "v3",
+     "821d7ac8dd8e7f8007939b84960b4588f9fb0c3d67e37228772130584361b019"
+    ]
+   ],
+   "meta": {
+    "subkind": "pdf",
+    "field": "hep-ph"
+   }
+  },
+  {
+   "case": "font/RedHatOfficial_Overpass_Overpass_wght_.ttf",
+   "versions": [
+    [
+     "v0",
+     "360b726deb2c40c1f08e3a4c10eadb4ced520685d69270a1540801504cc477df"
+    ],
+    [
+     "v1",
+     "970717df17a7f9911dee45f60695d05bfa9d745fa0a11fc5c348371fa21f0073"
+    ]
+   ],
+   "meta": {
+    "subkind": "font",
+    "repo": "RedHatOfficial/Overpass",
+    "path": "fonts/variable/Overpass[wght].ttf"
+   }
+  },
+  {
+   "case": "font/impallari_Libre-Baskerville_LibreBaskerville_wght_.ttf",
+   "versions": [
+    [
+     "v0",
+     "c6fe2642507db4ef4e9046079fcf51685037e86f09e74f5a1f12cf24a47e6cb4"
+    ],
+    [
+     "v1",
+     "05a95421961341c5b2556285e8415df9db27dab4f4abe22b446b3c6a8b916c5d"
+    ]
+   ],
+   "meta": {
+    "subkind": "font",
+    "repo": "impallari/Libre-Baskerville",
+    "path": "fonts/variable/LibreBaskerville[wght].ttf"
+   }
+  },
+  {
+   "case": "font/CatharsisFonts_Cormorant_CormorantGaramond-Medium.ttf",
+   "versions": [
+    [
+     "v0",
+     "d20258ecf7fcbe046e0dd1703791974110031c685a56c16caf6728b8fcc3fffe"
+    ],
+    [
+     "v1",
+     "09f9b6be071ff5f328596b2b3146ed9379908a752cd7915a2a7df9f7e240bae3"
+    ]
+   ],
+   "meta": {
+    "subkind": "font",
+    "repo": "CatharsisFonts/Cormorant",
+    "path": "fonts/ttf/CormorantGaramond-Medium.ttf"
+   }
+  },
+  {
+   "case": "font/silnrsi_font-scheherazade_ScheherazadeNew-Bold.ttf",
+   "versions": [
+    [
+     "v0",
+     "1cdb9e8c73a222fdd4daca629de853444cafd1d577d6afa2cb7c64540d200de7"
+    ],
+    [
+     "v1",
+     "91363517a63dbc7448b5814226d33d845b26b32a461cd159ea0b3f23c7effd2d"
+    ]
+   ],
+   "meta": {
+    "subkind": "font",
+    "repo": "silnrsi/font-scheherazade",
+    "path": "references/ScheherazadeNew-Bold.ttf"
+   }
+  },
+  {
+   "case": "font/silnrsi_font-lateef_Lateef-ExtraBold.ttf",
+   "versions": [
+    [
+     "v0",
+     "ee6406b63af32993054b1f7e2d6ff0fd7c91c409b0d4818bb1d686f709f0cdff"
+    ],
+    [
+     "v1",
+     "18c1144e68fd68108a6de08d2a50d50718476a624f9b3ecde12737e12586989a"
+    ]
+   ],
+   "meta": {
+    "subkind": "font",
+    "repo": "silnrsi/font-lateef",
+    "path": "references/Lateef-ExtraBold.ttf"
+   }
+  },
+  {
+   "case": "font/silnrsi_font-padauk_PadaukBook-Regular.ttf",
+   "versions": [
+    [
+     "v0",
+     "db10331eaba188fec584bd69d21c2dbfb370332a0d8989c4a49447570725ba70"
+    ],
+    [
+     "v1",
+     "06013b8f057d6b067f7628c0872260e7c64d149030ba9cdaa9639f99c7be569b"
+    ]
+   ],
+   "meta": {
+    "subkind": "font",
+    "repo": "silnrsi/font-padauk",
+    "path": "references/PadaukBook-Regular.ttf"
+   }
+  },
+  {
+   "case": "font/silnrsi_font-abyssinica_AbyssinicaSIL-Regular.ttf",
+   "versions": [
+    [
+     "v0",
+     "fb8fdf30bfa53dfd8bb6b0f30b285520a92f2b14d8d41aff47b69ba400d832f5"
+    ],
+    [
+     "v1",
+     "f0e4fb92ee26967a3e6462342494956a3798b952345f917e1388913bb191cf2b"
+    ]
+   ],
+   "meta": {
+    "subkind": "font",
+    "repo": "silnrsi/font-abyssinica",
+    "path": "references/AbyssinicaSIL-Regular.ttf"
+   }
+  },
+  {
+   "case": "font/stipub_stixfonts_STIXMath-Regular.otf",
+   "versions": [
+    [
+     "v0",
+     "881f4b107e3c59c4691038d0d89d010c1d4f0a1748a75dc55a866d7bcf3a779e"
+    ],
+    [
+     "v1",
+     "fd137b44e53021e9bd2cdfb2607b1d98cec7596750565b6a9e2a59f49740f387"
+    ]
+   ],
+   "meta": {
+    "subkind": "font",
+    "repo": "stipub/stixfonts",
+    "path": "archive/STIXv1.1.0/Fonts/STIX-Word/STIXMath-Regular.otf"
+   }
+  },
+  {
+   "case": "font/silnrsi_font-harmattan_Harmattan-Medium.ttf",
+   "versions": [
+    [
+     "v0",
+     "e83a209c87145152dcc4df18ffdd50aad8407fb563135392e168c896e932d2d5"
+    ],
+    [
+     "v1",
+     "a022dbc47d00652b6186072ba5d619725e7086155ab20273355559bcdec9b68e"
+    ]
+   ],
+   "meta": {
+    "subkind": "font",
+    "repo": "silnrsi/font-harmattan",
+    "path": "references/Harmattan-Medium.ttf"
+   }
+  },
+  {
+   "case": "font/silnrsi_font-awami_AwamiNastaliq-ExtraBold.ttf",
+   "versions": [
+    [
+     "v0",
+     "ebe90da430334f5dcacaf6343d69852fd4863d4698da340c3837c28601d5bace"
+    ],
+    [
+     "v1",
+     "62352957abfd348e8f93921d28fb6222780dd2214e8772fbbac6ac3397a5e8dc"
+    ]
+   ],
+   "meta": {
+    "subkind": "font",
+    "repo": "silnrsi/font-awami",
+    "path": "references/AwamiNastaliq-ExtraBold.ttf"
+   }
+  },
+  {
+   "case": "font/silnrsi_font-alkalami_Alkalami-Regular.ttf",
+   "versions": [
+    [
+     "v0",
+     "5303a06b7b67eda546c8686daa5086cc36974ad7872c12bdcb0ec205be26b7cb"
+    ],
+    [
+     "v1",
+     "4410dfc591b918dd4360b0252b079855a8a00250de363c8c0163b29ddfc56434"
+    ]
+   ],
+   "meta": {
+    "subkind": "font",
+    "repo": "silnrsi/font-alkalami",
+    "path": "references/Alkalami-Regular.ttf"
+   }
+  },
+  {
+   "case": "font/silnrsi_font-namdhinggo_Namdhinggo-ExtraBold.ttf",
+   "versions": [
+    [
+     "v0",
+     "ce3d01b4e99bcfe6a02941ac4c6f96f550b31a2af10e53454e1069e823bd9b2c"
+    ],
+    [
+     "v1",
+     "f13b047110c2e9b8fa7b284f41987de63d63be7c98fd51d4ae02cf1d3bf45344"
+    ]
+   ],
+   "meta": {
+    "subkind": "font",
+    "repo": "silnrsi/font-namdhinggo",
+    "path": "references/Namdhinggo-ExtraBold.ttf"
+   }
+  },
+  {
+   "case": "font/silnrsi_font-mingzat_Mingzat-Regular.ttf",
+   "versions": [
+    [
+     "v0",
+     "29f565de0db95a61b9af026f89757e0df928b7e52dbb60e6a4134c9bd05f06a7"
+    ],
+    [
+     "v1",
+     "c1507a565a1d263c6473a2b36944d5244bfa5b6e6f6af023a3dc8c7234fedd05"
+    ]
+   ],
+   "meta": {
+    "subkind": "font",
+    "repo": "silnrsi/font-mingzat",
+    "path": "references/Mingzat-Regular.ttf"
+   }
+  },
+  {
+   "case": "font/silnrsi_font-narnoor_Narnoor-ExtraBold.ttf",
+   "versions": [
+    [
+     "v0",
+     "549611172bccebfc86bf24b213066e5187f804cc68b3d6f25e4b4cc5cb730572"
+    ],
+    [
+     "v1",
+     "8a160ae753c3becc1f5ecd36a025f3d415e94505ccbbb080732e15597c1fd3c6"
+    ]
+   ],
+   "meta": {
+    "subkind": "font",
+    "repo": "silnrsi/font-narnoor",
+    "path": "references/Narnoor-ExtraBold.ttf"
+   }
+  },
+  {
+   "case": "font/silnrsi_font-nuosu_NuosuSIL-Regular.ttf",
+   "versions": [
+    [
+     "v0",
+     "3ca4e30180b7575e724554c5d7cf324bc8be3dd56c5ef1de0627c683952032cd"
+    ],
+    [
+     "v1",
+     "632b875ede95598e162da0323fb79e0f4dace58643ddbe29bfc460c78ee2ac64"
+    ]
+   ],
+   "meta": {
+    "subkind": "font",
+    "repo": "silnrsi/font-nuosu",
+    "path": "references/NuosuSIL-Regular.ttf"
+   }
+  },
+  {
+   "case": "font/silnrsi_font-ruwudu_Ruwudu-Regular.ttf",
+   "versions": [
+    [
+     "v0",
+     "415026ac626d5f09fb042324da4ba965156d6989920e6d2dc7e9fe677031a5fa"
+    ],
+    [
+     "v1",
+     "ed5b134e7f389eecfdabc6bbbf9605177fa8b5b9984c8b24edbec908623d2c3b"
+    ]
+   ],
+   "meta": {
+    "subkind": "font",
+    "repo": "silnrsi/font-ruwudu",
+    "path": "references/Ruwudu-Regular.ttf"
+   }
+  },
+  {
+   "case": "font/silnrsi_font-kanchenjunga_Kanchenjunga-Bold.ttf",
+   "versions": [
+    [
+     "v0",
+     "4bb3a495b6d81a1e79e3a0a38b73fcf1ad4ba56ec967cccdcb8e7233b2918fbd"
+    ],
+    [
+     "v1",
+     "67a9a29cd49a17832a5eee8d2747fb9a66ee32e49dc52f5dd43887ff24eb0935"
+    ]
+   ],
+   "meta": {
+    "subkind": "font",
+    "repo": "silnrsi/font-kanchenjunga",
+    "path": "references/Kanchenjunga-Bold.ttf"
+   }
+  },
+  {
+   "case": "font/silnrsi_font-tagmukay_Tagmukay-Bold-source.ttf",
+   "versions": [
+    [
+     "v0",
+     "6589b856e35ddc38de68dde0340d8b2bf8196568d1a2474c0f0ae53eb244e2f7"
+    ],
+    [
+     "v1",
+     "ce2f7864530db96904d3a88e66ef2c4d5bd7d2926a013c21ba33f2bf05d59fc8"
+    ]
+   ],
+   "meta": {
+    "subkind": "font",
+    "repo": "silnrsi/font-tagmukay",
+    "path": "source/Tagmukay-Bold-source.ttf"
+   }
+  },
+  {
+   "case": "font/aliftype_euler-otf_euler.otf",
+   "versions": [
+    [
+     "v0",
+     "2eab4ec50e51a79bc38daa91b534d32c04a960bb5278894effca1336308167b9"
+    ],
+    [
+     "v1",
+     "639178ecc84cba44010721db1c52270812b5de14a003c46598fc4538c0938460"
+    ]
+   ],
+   "meta": {
+    "subkind": "font",
+    "repo": "aliftype/euler-otf",
+    "path": "euler.otf"
+   }
+  },
+  {
+   "case": "font/canonical_Ubuntu-Sans-fonts_UbuntuSans_wdth_wght_.ttf",
+   "versions": [
+    [
+     "v0",
+     "f44bcde27e6bed6aa8a5c98ea1fc41a064b33bd688e1cfd4e1402b00f1203a37"
+    ],
+    [
+     "v1",
+     "37e90bba45a2a1172d9f6078e45daebaa1b4e537943205cc1309f142a254fe40"
+    ]
+   ],
+   "meta": {
+    "subkind": "font",
+    "repo": "canonical/Ubuntu-Sans-fonts",
+    "path": "fonts/variable/UbuntuSans[wdth,wght].ttf"
+   }
+  },
+  {
+   "case": "image-svg/AASSEmembers.svg",
+   "versions": [
+    [
+     "v0",
+     "99d11422eb3cacd721a33a1be7001ed4c0a96c6a357c4d7388d7f3e0d28a221f"
+    ],
+    [
+     "v1",
+     "5f0de66edfdcd1e94f9f259547025feb8975e683b558bd0e089c338657042a34"
+    ]
+   ],
+   "meta": {
+    "subkind": "image-svg",
+    "title": "File:AASSEmembers.svg",
+    "category": "SVG_maps_of_Europe"
+   }
+  },
+  {
+   "case": "image-svg/116_000_map_of_Europe.svg",
+   "versions": [
+    [
+     "v0",
+     "1d66ba8b7ba270b79cfb7bf93448a3edf01dc5037fe1f94ad62884091dfe776b"
+    ],
+    [
+     "v1",
+     "4464ba36f8407fc564075b8ef7a47e7e43476513b3c8af819f8089e5ddff287b"
+    ]
+   ],
+   "meta": {
+    "subkind": "image-svg",
+    "title": "File:116 000 map of Europe.svg",
+    "category": "SVG_maps_of_Europe"
+   }
+  },
+  {
+   "case": "image-svg/4_countries_AZ-AM-GE-TR.svg",
+   "versions": [
+    [
+     "v0",
+     "4ba588bb830a223df2a2c8d2f24ad5b683b653d3f290ed71d865de0bf0480b2d"
+    ],
+    [
+     "v1",
+     "9b8242134a5797a319dafc43ef7eaf4f6bc65a18c5fb8677939096a7fdfcea47"
+    ]
+   ],
+   "meta": {
+    "subkind": "image-svg",
+    "title": "File:4 countries AZ-AM-GE-TR.svg",
+    "category": "SVG_maps_of_Europe"
+   }
+  },
+  {
+   "case": "image-svg/4_countries_AZ-AM-IR-TR.svg",
+   "versions": [
+    [
+     "v0",
+     "233a41a6b31fc744fed46c25b9d858cc38bcc43b4e643aadb5ebc5ef2abbbd89"
+    ],
+    [
+     "v1",
+     "f87de21cf5d2c8f35325d2412f662db790076f3efbc57cbf89e14818b99582e6"
+    ]
+   ],
+   "meta": {
+    "subkind": "image-svg",
+    "title": "File:4 countries AZ-AM-IR-TR.svg",
+    "category": "SVG_maps_of_Europe"
+   }
+  },
+  {
+   "case": "image-svg/Age_of_consent_-_Europe.svg",
+   "versions": [
+    [
+     "v0",
+     "1751db8f6888595b2b2a582aa86cc17093390946738ad996edd021964fab0b1c"
+    ],
+    [
+     "v1",
+     "78fc5575b7f8b58dc2f10af4c57bd0858d10d22521a4a0a315def91d9401a906"
+    ]
+   ],
+   "meta": {
+    "subkind": "image-svg",
+    "title": "File:Age of consent - Europe.svg",
+    "category": "SVG_maps_of_Europe"
+   }
+  },
+  {
+   "case": "image-svg/Alcohol_belts_of_Europe.svg",
+   "versions": [
+    [
+     "v0",
+     "12cded3d31c5237dfe19f36b6d59c3e851690bc95e01c893a0f1ebfaa7ec131b"
+    ],
+    [
+     "v1",
+     "c15e4dc4957ba6409732648e3d830cdddd3afdbd378ebee22a60a0e5b6d79dd3"
+    ]
+   ],
+   "meta": {
+    "subkind": "image-svg",
+    "title": "File:Alcohol belts of Europe.svg",
+    "category": "SVG_maps_of_Europe"
+   }
+  },
+  {
+   "case": "image-png/Avrupa_da_nan_.png",
+   "versions": [
+    [
+     "v0",
+     "d19dd3432460664f409f49e37038a23f23d9ba6a0c11003603b46c5abd3615f6"
+    ],
+    [
+     "v1",
+     "f5a9d8600f3fa4e15a388a5969fb3ba4ec287bac8abf858538002120222d899c"
+    ]
+   ],
+   "meta": {
+    "subkind": "image-png",
+    "title": "File:Avrupa'da \u0130nan\u00e7.png",
+    "category": "Maps_of_Europe"
+   }
+  },
+  {
+   "case": "image-png/Europe_blank_map_with_borders_and_capital_cities.png",
+   "versions": [
+    [
+     "v0",
+     "c519cacc024d21e4f06d0fcb856dba4112b9f54c34b3ed13d0aea8c0a857eed6"
+    ],
+    [
+     "v1",
+     "b0d1ccc4667647dde287616031e4e46c42a1d59fbfe0bd9963bfd3e1f29ce42e"
+    ]
+   ],
+   "meta": {
+    "subkind": "image-png",
+    "title": "File:Europe blank map with borders and capital cities.png",
+    "category": "Maps_of_Europe"
+   }
+  },
+  {
+   "case": "image-png/European_tornado_map.png",
+   "versions": [
+    [
+     "v0",
+     "6f63fbe58fa09fdf9abd11aaa8d5c924643ee9c3ca3a8ac8db08808f7d55f198"
+    ],
+    [
+     "v1",
+     "4ed37116ba7c9348b1c10258b17fb211b4bbe950df4cee6c3e9c343c0af12c98"
+    ]
+   ],
+   "meta": {
+    "subkind": "image-png",
+    "title": "File:European tornado map.png",
+    "category": "Maps_of_Europe"
+   }
+  },
+  {
+   "case": "image-png/1980_.png",
+   "versions": [
+    [
+     "v0",
+     "be94053816cacb1bae679886dc18a3deb02f23036997dd9c57be4df6fb7fa19c"
+    ],
+    [
+     "v1",
+     "8bcd04b670fec718140dd2c8e212bc2f735d488321ae74e007848ae397ac27bb"
+    ]
+   ],
+   "meta": {
+    "subkind": "image-png",
+    "title": "File:\u0421\u043e\u0432\u0435\u0442\u0441\u043a\u043e\u0435 \u0432\u043b\u0438\u044f\u043d\u0438\u0435 \u0432 \u0415\u0432\u0440\u043e\u043f\u0435 (1980).png",
+    "category": "Maps_of_Europe"
+   }
+  },
+  {
+   "case": "image-png/UEFA_Euro_Under_21_2027_Qualifiers_Map.png",
+   "versions": [
+    [
+     "v0",
+     "3de750f1309f67bac20e38955414734a7ddadc9a35500c257dbbf1155526adb4"
+    ],
+    [
+     "v1",
+     "0bb10de1e30ed30994bfdf61c4ea826a650b95fb90e806e855b5cce5575cd11e"
+    ]
+   ],
+   "meta": {
+    "subkind": "image-png",
+    "title": "File:UEFA Euro Under 21 2027 Qualifiers Map.png",
+    "category": "Maps_of_Europe"
+   }
+  },
+  {
+   "case": "image-jpg/Czech-2013-Prague-Astronomical_clock_face.jpg",
+   "versions": [
+    [
+     "v0",
+     "d5c26fe49cf98c96afa2fd4881f452e760403b9c0231553a90ebfd121e0c6213"
+    ],
+    [
+     "v1",
+     "bc346bc4c58c20da09d0948b52bf1a18089615b2bc97eff4bd4f7a1092d951a3"
+    ]
+   ],
+   "meta": {
+    "subkind": "image-jpg",
+    "title": "File:Czech-2013-Prague-Astronomical clock face.jpg",
+    "category": "Featured_pictures_of_architecture"
+   }
+  },
+  {
+   "case": "image-jpg/Amboy_California_USA_--_2012_--_4.jpg",
+   "versions": [
+    [
+     "v0",
+     "c3b4654decf79c404b2f55fc28950afa02637f6b91ab1c9a27162a0180e575f7"
+    ],
+    [
+     "v1",
+     "57960066fb346a6ab8178d9fca77398623109e9cfb589de8c2a14e1a7841efc5"
+    ]
+   ],
+   "meta": {
+    "subkind": "image-jpg",
+    "title": "File:Amboy (California, USA) -- 2012 -- 4.jpg",
+    "category": "Featured_pictures_of_architecture"
+   }
+  },
+  {
+   "case": "image-jpg/2014_Scar_House_Reservoir_Dam.jpg",
+   "versions": [
+    [
+     "v0",
+     "c06ca2ee233a37e3e7bf673e15914b827a34a5f43e483e2e2868ed70a2fd7c2f"
+    ],
+    [
+     "v1",
+     "2de4cfe2c30467b513f8228bd248ea0584724ba16e7ad08a9a9412b97a1120e7"
+    ]
+   ],
+   "meta": {
+    "subkind": "image-jpg",
+    "title": "File:2014 Scar House Reservoir Dam.jpg",
+    "category": "Featured_pictures_of_architecture"
+   }
+  },
+  {
+   "case": "image-jpg/Brighton_MMB_34_West_Pier.jpg",
+   "versions": [
+    [
+     "v0",
+     "11b25f32bbc27788fd94a400092513de3aa95d2e8c1f5771ab09133a241c3a9d"
+    ],
+    [
+     "v1",
+     "2ed38cd803dead215e6e1588db369a0cbc38d6d74cbf5f6220df7075a6f8e243"
+    ]
+   ],
+   "meta": {
+    "subkind": "image-jpg",
+    "title": "File:Brighton MMB 34 West Pier.jpg",
+    "category": "Featured_pictures_of_architecture"
+   }
+  },
+  {
+   "case": "image-jpg/Centro_hist_rico_Baku_Azerbaiy_n_2016-09-26_DD_221-223_HDR.jpg",
+   "versions": [
+    [
+     "v0",
+     "d09cdc46b4d44d9a2f04b10e1f3e6c21fbbf95ad1c017783b436d604fa7a73a4"
+    ],
+    [
+     "v1",
+     "5e4f09866b269f686a01e0b5d147d89388ae377b0c3bb0a1d1f8863ebd5ca067"
+    ]
+   ],
+   "meta": {
+    "subkind": "image-jpg",
+    "title": "File:Centro hist\u00f3rico, Baku, Azerbaiy\u00e1n, 2016-09-26, DD 221-223 HDR.jpg",
+    "category": "Featured_pictures_of_architecture"
+   }
+  },
+  {
+   "case": "image-jpg/Cloud_Forest_Gardens_by_the_Bay_Singapore.jpg",
+   "versions": [
+    [
+     "v0",
+     "8f60f709448165e66e9c701218adacec0fe1e22bcda4c50d86758225cb074d8b"
+    ],
+    [
+     "v1",
+     "0dbe6130c88af567377b92f926eb570f0eb035529fea02056eaeb98dd80a7333"
+    ]
+   ],
+   "meta": {
+    "subkind": "image-jpg",
+    "title": "File:Cloud Forest, Gardens by the Bay, Singapore.jpg",
+    "category": "Featured_pictures_of_architecture"
+   }
+  },
+  {
+   "case": "image-webp/Acting_FBI_Director_Brian_Driscoll.webp",
+   "versions": [
+    [
+     "v0",
+     "e5454362ea30ffad5248b8780372523ccbb1abe79947b4aea2a9ab8c2ed2f197"
+    ],
+    [
+     "v1",
+     "50b2aad522622443c9ecbba41353360dd144127b3248a96cd814b1f8691e44b7"
+    ]
+   ],
+   "meta": {
+    "subkind": "image-webp",
+    "title": "File:Acting FBI Director Brian Driscoll.webp",
+    "category": "WebP_files"
+   }
+  },
+  {
+   "case": "image-webp/Brian_Driscoll_cropped_.webp",
+   "versions": [
+    [
+     "v0",
+     "8b995420a32d1b5d3af1644b7e9120d39468f490b9012b7a21dba0789ed96395"
+    ],
+    [
+     "v1",
+     "58d3fb726c84a0e205a6b8847967380570efa7611b68ec66fd3fb922605df5e9"
+    ]
+   ],
+   "meta": {
+    "subkind": "image-webp",
+    "title": "File:Brian Driscoll (cropped).webp",
+    "category": "WebP_files"
+   }
+  },
+  {
+   "case": "image-png/AOSIS_members.png",
+   "versions": [
+    [
+     "v0",
+     "34006966c4ed3d58f97ebd45f8bd80274b150b525bd4b5418a679e57c55fc391"
+    ],
+    [
+     "v1",
+     "321bc9e13fcdd7ec87d6397151dc60a8411ab3d4bfbd6d63c7fe56f0746c503f"
+    ]
+   ],
+   "meta": {
+    "subkind": "image-png",
+    "title": "File:AOSIS members.png",
+    "category": "Maps_of_the_world"
+   }
+  }
+ ],
+ "missing": []
+}

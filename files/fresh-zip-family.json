@@ -1,0 +1,1225 @@
+{
+ "format": 1,
+ "set": "fresh-zip-family",
+ "split": "fresh",
+ "layout": "newest",
+ "snapshot_date": "2026-12-23",
+ "seed": "20261223",
+ "about": "Tier 2 fresh unseen ZIP-family containers: 15 F-Droid APKs + 4 Maven JARs + 3 PyPI wheels + 3 Open VSX .vsix + 2 constructed repacked ZIPs + 3 real Office .docx/.odt revision pairs (30 pairs).",
+ "files": {
+  "33faf1dc44b4d4601323828bdd8a7737a4b614a9c3b8b9b73024e0adce896f30": {
+   "sha256": "33faf1dc44b4d4601323828bdd8a7737a4b614a9c3b8b9b73024e0adce896f30",
+   "size": 54640069,
+   "origin": {
+    "kind": "url",
+    "url": "https://f-droid.org/repo/io.homeassistant.companion.android.minimal_24906.apk",
+    "archive_sha256": "33faf1dc44b4d4601323828bdd8a7737a4b614a9c3b8b9b73024e0adce896f30",
+    "archive_sha1": null,
+    "archive_size": 54640069,
+    "unpack": null
+   }
+  },
+  "61d96f4bcfb1f890aa10dd66dbeba55ffcdea8d98be56989360dbbffd0e81f49": {
+   "sha256": "61d96f4bcfb1f890aa10dd66dbeba55ffcdea8d98be56989360dbbffd0e81f49",
+   "size": 55029282,
+   "origin": {
+    "kind": "url",
+    "url": "https://f-droid.org/repo/io.homeassistant.companion.android.minimal_25506.apk",
+    "archive_sha256": "61d96f4bcfb1f890aa10dd66dbeba55ffcdea8d98be56989360dbbffd0e81f49",
+    "archive_sha1": null,
+    "archive_size": 55029282,
+    "unpack": null
+   }
+  },
+  "7c9376f5246e7f68e601966cb53b44b9715db320637e86b22257e269535e0819": {
+   "sha256": "7c9376f5246e7f68e601966cb53b44b9715db320637e86b22257e269535e0819",
+   "size": 50681641,
+   "origin": {
+    "kind": "url",
+    "url": "https://f-droid.org/repo/org.briarproject.briar.android_10523.apk",
+    "archive_sha256": "7c9376f5246e7f68e601966cb53b44b9715db320637e86b22257e269535e0819",
+    "archive_sha1": null,
+    "archive_size": 50681641,
+    "unpack": null
+   }
+  },
+  "fd01d439040c5964a3c986250cdcd4ff549405194f69ef8b972dc6aefd6f3ff7": {
+   "sha256": "fd01d439040c5964a3c986250cdcd4ff549405194f69ef8b972dc6aefd6f3ff7",
+   "size": 50686498,
+   "origin": {
+    "kind": "url",
+    "url": "https://f-droid.org/repo/org.briarproject.briar.android_10524.apk",
+    "archive_sha256": "fd01d439040c5964a3c986250cdcd4ff549405194f69ef8b972dc6aefd6f3ff7",
+    "archive_sha1": null,
+    "archive_size": 50686498,
+    "unpack": null
+   }
+  },
+  "31f6db81db00250f85912d3b35e2e1c24fa3f24c7ec08e19b4b25188290ee9ce": {
+   "sha256": "31f6db81db00250f85912d3b35e2e1c24fa3f24c7ec08e19b4b25188290ee9ce",
+   "size": 21631162,
+   "origin": {
+    "kind": "url",
+    "url": "https://f-droid.org/archive/org.kiwix.kiwixmobile_47.apk",
+    "archive_sha256": "31f6db81db00250f85912d3b35e2e1c24fa3f24c7ec08e19b4b25188290ee9ce",
+    "archive_sha1": null,
+    "archive_size": 21631162,
+    "unpack": null
+   }
+  },
+  "8f70c251c969a4bb71a278da4a0bd57c2dea2f84c4429568672805814cc2aa31": {
+   "sha256": "8f70c251c969a4bb71a278da4a0bd57c2dea2f84c4429568672805814cc2aa31",
+   "size": 39892935,
+   "origin": {
+    "kind": "url",
+    "url": "https://f-droid.org/archive/org.kiwix.kiwixmobile_55.apk",
+    "archive_sha256": "8f70c251c969a4bb71a278da4a0bd57c2dea2f84c4429568672805814cc2aa31",
+    "archive_sha1": null,
+    "archive_size": 39892935,
+    "unpack": null
+   }
+  },
+  "9a9f2e06882abfdae6f4c86aeaa83ae8102b2e081591df0eb2134a6f629657c7": {
+   "sha256": "9a9f2e06882abfdae6f4c86aeaa83ae8102b2e081591df0eb2134a6f629657c7",
+   "size": 38538587,
+   "origin": {
+    "kind": "url",
+    "url": "https://f-droid.org/repo/org.fossify.gallery_30.apk",
+    "archive_sha256": "9a9f2e06882abfdae6f4c86aeaa83ae8102b2e081591df0eb2134a6f629657c7",
+    "archive_sha1": null,
+    "archive_size": 38538587,
+    "unpack": null
+   }
+  },
+  "ff3e6122ccf1873620e9e8e374b9c9dec4d7eb3a8f42559135bd82562c65f41f": {
+   "sha256": "ff3e6122ccf1873620e9e8e374b9c9dec4d7eb3a8f42559135bd82562c65f41f",
+   "size": 38538751,
+   "origin": {
+    "kind": "url",
+    "url": "https://f-droid.org/repo/org.fossify.gallery_40.apk",
+    "archive_sha256": "ff3e6122ccf1873620e9e8e374b9c9dec4d7eb3a8f42559135bd82562c65f41f",
+    "archive_sha1": null,
+    "archive_size": 38538751,
+    "unpack": null
+   }
+  },
+  "349f721b80a467f293fca487e6c210e2eb0ae8cc03f0a19c2a230335c934d47b": {
+   "sha256": "349f721b80a467f293fca487e6c210e2eb0ae8cc03f0a19c2a230335c934d47b",
+   "size": 36385847,
+   "origin": {
+    "kind": "url",
+    "url": "https://f-droid.org/repo/org.totschnig.myexpenses_889.apk",
+    "archive_sha256": "349f721b80a467f293fca487e6c210e2eb0ae8cc03f0a19c2a230335c934d47b",
+    "archive_sha1": null,
+    "archive_size": 36385847,
+    "unpack": null
+   }
+  },
+  "2663816b73db4bc24fc72e40cdc04e88e020d4a3cb3094f9973171b28364379a": {
+   "sha256": "2663816b73db4bc24fc72e40cdc04e88e020d4a3cb3094f9973171b28364379a",
+   "size": 36672743,
+   "origin": {
+    "kind": "url",
+    "url": "https://f-droid.org/repo/org.totschnig.myexpenses_892.apk",
+    "archive_sha256": "2663816b73db4bc24fc72e40cdc04e88e020d4a3cb3094f9973171b28364379a",
+    "archive_sha1": null,
+    "archive_size": 36672743,
+    "unpack": null
+   }
+  },
+  "ac1d778e896f1072767e77c0b4f110bb60001fcfb268538c04e4fc784290dfca": {
+   "sha256": "ac1d778e896f1072767e77c0b4f110bb60001fcfb268538c04e4fc784290dfca",
+   "size": 30821053,
+   "origin": {
+    "kind": "url",
+    "url": "https://f-droid.org/repo/eu.siacs.conversations_4218604.apk",
+    "archive_sha256": "ac1d778e896f1072767e77c0b4f110bb60001fcfb268538c04e4fc784290dfca",
+    "archive_sha1": null,
+    "archive_size": 30821053,
+    "unpack": null
+   }
+  },
+  "61fd8ca12cdd2fd4736e1f36d995c174b5bda230435350c34a6c223f68749117": {
+   "sha256": "61fd8ca12cdd2fd4736e1f36d995c174b5bda230435350c34a6c223f68749117",
+   "size": 30827965,
+   "origin": {
+    "kind": "url",
+    "url": "https://f-droid.org/repo/eu.siacs.conversations_4218704.apk",
+    "archive_sha256": "61fd8ca12cdd2fd4736e1f36d995c174b5bda230435350c34a6c223f68749117",
+    "archive_sha1": null,
+    "archive_size": 30827965,
+    "unpack": null
+   }
+  },
+  "4358a8c2d4ea3680105199753b6141f3a0cb3b3b6547f4447ea7b4f439200c34": {
+   "sha256": "4358a8c2d4ea3680105199753b6141f3a0cb3b3b6547f4447ea7b4f439200c34",
+   "size": 22491280,
+   "origin": {
+    "kind": "url",
+    "url": "https://f-droid.org/repo/com.keylesspalace.tusky_144.apk",
+    "archive_sha256": "4358a8c2d4ea3680105199753b6141f3a0cb3b3b6547f4447ea7b4f439200c34",
+    "archive_sha1": null,
+    "archive_size": 22491280,
+    "unpack": null
+   }
+  },
+  "8154cabe67374f2e1f477fc4de8a44bbefe3cafdfa1b05495a6a9f762c6efd7d": {
+   "sha256": "8154cabe67374f2e1f477fc4de8a44bbefe3cafdfa1b05495a6a9f762c6efd7d",
+   "size": 22491280,
+   "origin": {
+    "kind": "url",
+    "url": "https://f-droid.org/repo/com.keylesspalace.tusky_145.apk",
+    "archive_sha256": "8154cabe67374f2e1f477fc4de8a44bbefe3cafdfa1b05495a6a9f762c6efd7d",
+    "archive_sha1": null,
+    "archive_size": 22491280,
+    "unpack": null
+   }
+  },
+  "eb9c06685ebd5b7307491da9ef15fb5e29694077a934a8699b9b6772c6f76075": {
+   "sha256": "eb9c06685ebd5b7307491da9ef15fb5e29694077a934a8699b9b6772c6f76075",
+   "size": 22413693,
+   "origin": {
+    "kind": "url",
+    "url": "https://f-droid.org/repo/helium314.keyboard_4101.apk",
+    "archive_sha256": "eb9c06685ebd5b7307491da9ef15fb5e29694077a934a8699b9b6772c6f76075",
+    "archive_sha1": null,
+    "archive_size": 22413693,
+    "unpack": null
+   }
+  },
+  "69b2b2fb349934371b1ed2d3569541cc0bda987f8aaf5eb5f5b157961f76de86": {
+   "sha256": "69b2b2fb349934371b1ed2d3569541cc0bda987f8aaf5eb5f5b157961f76de86",
+   "size": 22431797,
+   "origin": {
+    "kind": "url",
+    "url": "https://f-droid.org/repo/helium314.keyboard_4201.apk",
+    "archive_sha256": "69b2b2fb349934371b1ed2d3569541cc0bda987f8aaf5eb5f5b157961f76de86",
+    "archive_sha1": null,
+    "archive_size": 22431797,
+    "unpack": null
+   }
+  },
+  "817552bda6682eadc1fa8ca01c96e1dc190f1748a262359ab6663501f868ea65": {
+   "sha256": "817552bda6682eadc1fa8ca01c96e1dc190f1748a262359ab6663501f868ea65",
+   "size": 17098239,
+   "origin": {
+    "kind": "url",
+    "url": "https://f-droid.org/repo/org.fossify.keyboard_13.apk",
+    "archive_sha256": "817552bda6682eadc1fa8ca01c96e1dc190f1748a262359ab6663501f868ea65",
+    "archive_sha1": null,
+    "archive_size": 17098239,
+    "unpack": null
+   }
+  },
+  "e326885c08b68212fd9fdda9be8a4fa492d5daba7ff37bb4ff4511826f40a8d0": {
+   "sha256": "e326885c08b68212fd9fdda9be8a4fa492d5daba7ff37bb4ff4511826f40a8d0",
+   "size": 17098779,
+   "origin": {
+    "kind": "url",
+    "url": "https://f-droid.org/repo/org.fossify.keyboard_14.apk",
+    "archive_sha256": "e326885c08b68212fd9fdda9be8a4fa492d5daba7ff37bb4ff4511826f40a8d0",
+    "archive_sha1": null,
+    "archive_size": 17098779,
+    "unpack": null
+   }
+  },
+  "e305d48a12e333fa470b6541cf57d4b13599d999efb73c21c2bb09286d0dbde7": {
+   "sha256": "e305d48a12e333fa470b6541cf57d4b13599d999efb73c21c2bb09286d0dbde7",
+   "size": 15974915,
+   "origin": {
+    "kind": "url",
+    "url": "https://f-droid.org/repo/org.adaway_60103.apk",
+    "archive_sha256": "e305d48a12e333fa470b6541cf57d4b13599d999efb73c21c2bb09286d0dbde7",
+    "archive_sha1": null,
+    "archive_size": 15974915,
+    "unpack": null
+   }
+  },
+  "0de00a58a0dbb4c4b6befc9fe1f5e53800993484baab955824798f46fbf3338e": {
+   "sha256": "0de00a58a0dbb4c4b6befc9fe1f5e53800993484baab955824798f46fbf3338e",
+   "size": 16061184,
+   "origin": {
+    "kind": "url",
+    "url": "https://f-droid.org/repo/org.adaway_60104.apk",
+    "archive_sha256": "0de00a58a0dbb4c4b6befc9fe1f5e53800993484baab955824798f46fbf3338e",
+    "archive_sha1": null,
+    "archive_size": 16061184,
+    "unpack": null
+   }
+  },
+  "ddac49843267914b39c6340c2b050c0d6a597232d8586a34166cac34d095b1fc": {
+   "sha256": "ddac49843267914b39c6340c2b050c0d6a597232d8586a34166cac34d095b1fc",
+   "size": 11147453,
+   "origin": {
+    "kind": "url",
+    "url": "https://f-droid.org/repo/org.fossify.musicplayer_17.apk",
+    "archive_sha256": "ddac49843267914b39c6340c2b050c0d6a597232d8586a34166cac34d095b1fc",
+    "archive_sha1": null,
+    "archive_size": 11147453,
+    "unpack": null
+   }
+  },
+  "61fdf0bb71cb3a809960e59a5872030f16c799a0c0f285115a6f40f7fa5012c0": {
+   "sha256": "61fdf0bb71cb3a809960e59a5872030f16c799a0c0f285115a6f40f7fa5012c0",
+   "size": 11148309,
+   "origin": {
+    "kind": "url",
+    "url": "https://f-droid.org/repo/org.fossify.musicplayer_18.apk",
+    "archive_sha256": "61fdf0bb71cb3a809960e59a5872030f16c799a0c0f285115a6f40f7fa5012c0",
+    "archive_sha1": null,
+    "archive_size": 11148309,
+    "unpack": null
+   }
+  },
+  "3903d3be3db0f1622ad61cf5bb267515c95a4069e8dd46f73249721b1bb8173e": {
+   "sha256": "3903d3be3db0f1622ad61cf5bb267515c95a4069e8dd46f73249721b1bb8173e",
+   "size": 10753773,
+   "origin": {
+    "kind": "url",
+    "url": "https://f-droid.org/repo/org.isoron.uhabits_20301.apk",
+    "archive_sha256": "3903d3be3db0f1622ad61cf5bb267515c95a4069e8dd46f73249721b1bb8173e",
+    "archive_sha1": null,
+    "archive_size": 10753773,
+    "unpack": null
+   }
+  },
+  "8a702f85afe83385d5fb61cbcf40536411376f64bbb1712910d4ed00182b8303": {
+   "sha256": "8a702f85afe83385d5fb61cbcf40536411376f64bbb1712910d4ed00182b8303",
+   "size": 10757869,
+   "origin": {
+    "kind": "url",
+    "url": "https://f-droid.org/repo/org.isoron.uhabits_20302.apk",
+    "archive_sha256": "8a702f85afe83385d5fb61cbcf40536411376f64bbb1712910d4ed00182b8303",
+    "archive_sha1": null,
+    "archive_size": 10757869,
+    "unpack": null
+   }
+  },
+  "9ba65c2ab8ca612fd90d8eba5320572ed1e1f99f2c6139244c7e05ef9a377d36": {
+   "sha256": "9ba65c2ab8ca612fd90d8eba5320572ed1e1f99f2c6139244c7e05ef9a377d36",
+   "size": 10030986,
+   "origin": {
+    "kind": "url",
+    "url": "https://f-droid.org/repo/org.fossify.filemanager_15.apk",
+    "archive_sha256": "9ba65c2ab8ca612fd90d8eba5320572ed1e1f99f2c6139244c7e05ef9a377d36",
+    "archive_sha1": null,
+    "archive_size": 10030986,
+    "unpack": null
+   }
+  },
+  "6e4656b8947966a2853681691bb0005e802ee89983fb141ec0f7186497dcd5f4": {
+   "sha256": "6e4656b8947966a2853681691bb0005e802ee89983fb141ec0f7186497dcd5f4",
+   "size": 10033882,
+   "origin": {
+    "kind": "url",
+    "url": "https://f-droid.org/repo/org.fossify.filemanager_16.apk",
+    "archive_sha256": "6e4656b8947966a2853681691bb0005e802ee89983fb141ec0f7186497dcd5f4",
+    "archive_sha1": null,
+    "archive_size": 10033882,
+    "unpack": null
+   }
+  },
+  "c494c178bb9ffb3b3c6954aa520fc2c1be83e87aba62112da0aa76b2a61f69ea": {
+   "sha256": "c494c178bb9ffb3b3c6954aa520fc2c1be83e87aba62112da0aa76b2a61f69ea",
+   "size": 9060357,
+   "origin": {
+    "kind": "url",
+    "url": "https://f-droid.org/repo/org.fossify.clock_9.apk",
+    "archive_sha256": "c494c178bb9ffb3b3c6954aa520fc2c1be83e87aba62112da0aa76b2a61f69ea",
+    "archive_sha1": null,
+    "archive_size": 9060357,
+    "unpack": null
+   }
+  },
+  "43cf9f0ec45f1f1ff2df47286622e5b8f3acedaeb07b7f7641b5243dbedca079": {
+   "sha256": "43cf9f0ec45f1f1ff2df47286622e5b8f3acedaeb07b7f7641b5243dbedca079",
+   "size": 9110265,
+   "origin": {
+    "kind": "url",
+    "url": "https://f-droid.org/repo/org.fossify.clock_10.apk",
+    "archive_sha256": "43cf9f0ec45f1f1ff2df47286622e5b8f3acedaeb07b7f7641b5243dbedca079",
+    "archive_sha1": null,
+    "archive_size": 9110265,
+    "unpack": null
+   }
+  },
+  "18d2acd6962bcf857535298a5c24676fd3724f010b764fc8a0008dda30d53f20": {
+   "sha256": "18d2acd6962bcf857535298a5c24676fd3724f010b764fc8a0008dda30d53f20",
+   "size": 8569777,
+   "origin": {
+    "kind": "url",
+    "url": "https://f-droid.org/repo/org.fossify.contacts_12.apk",
+    "archive_sha256": "18d2acd6962bcf857535298a5c24676fd3724f010b764fc8a0008dda30d53f20",
+    "archive_sha1": null,
+    "archive_size": 8569777,
+    "unpack": null
+   }
+  },
+  "6a89be96b5ec39f5e2b11bd61dc7031f4b88261b324ab13af5743fbc62f0cddb": {
+   "sha256": "6a89be96b5ec39f5e2b11bd61dc7031f4b88261b324ab13af5743fbc62f0cddb",
+   "size": 8602985,
+   "origin": {
+    "kind": "url",
+    "url": "https://f-droid.org/repo/org.fossify.contacts_13.apk",
+    "archive_sha256": "6a89be96b5ec39f5e2b11bd61dc7031f4b88261b324ab13af5743fbc62f0cddb",
+    "archive_sha1": null,
+    "archive_size": 8602985,
+    "unpack": null
+   }
+  },
+  "406bb3132c47a5d322e5c571feb0787ca84496469f346eb51f1ef2ee45499902": {
+   "sha256": "406bb3132c47a5d322e5c571feb0787ca84496469f346eb51f1ef2ee45499902",
+   "size": 2015101,
+   "origin": {
+    "kind": "url",
+    "url": "https://repo1.maven.org/maven2/org/apache/logging/log4j/log4j-core/2.26.0/log4j-core-2.26.0.jar",
+    "archive_sha256": "406bb3132c47a5d322e5c571feb0787ca84496469f346eb51f1ef2ee45499902",
+    "archive_sha1": null,
+    "archive_size": 2015101,
+    "unpack": null
+   }
+  },
+  "2ec8c3bf5a6d7c89be8620116a2fc973f7dda1ad0261ad393c4d4726edfd3dcb": {
+   "sha256": "2ec8c3bf5a6d7c89be8620116a2fc973f7dda1ad0261ad393c4d4726edfd3dcb",
+   "size": 2015459,
+   "origin": {
+    "kind": "url",
+    "url": "https://repo1.maven.org/maven2/org/apache/logging/log4j/log4j-core/2.26.1/log4j-core-2.26.1.jar",
+    "archive_sha256": "2ec8c3bf5a6d7c89be8620116a2fc973f7dda1ad0261ad393c4d4726edfd3dcb",
+    "archive_sha1": null,
+    "archive_size": 2015459,
+    "unpack": null
+   }
+  },
+  "2e2fb96fc27720398c93c90ce7564ccf1625cc26b101e92a3874814982ed51d4": {
+   "sha256": "2e2fb96fc27720398c93c90ce7564ccf1625cc26b101e92a3874814982ed51d4",
+   "size": 1063869,
+   "origin": {
+    "kind": "url",
+    "url": "https://repo1.maven.org/maven2/org/apache/httpcomponents/client5/httpclient5/5.6.6/httpclient5-5.6.6.jar",
+    "archive_sha256": "2e2fb96fc27720398c93c90ce7564ccf1625cc26b101e92a3874814982ed51d4",
+    "archive_sha1": null,
+    "archive_size": 1063869,
+    "unpack": null
+   }
+  },
+  "2b81445126eab0a58ec70c3b5e9ba80a10a5b2362c18c457c8a2a1c13e42b8ee": {
+   "sha256": "2b81445126eab0a58ec70c3b5e9ba80a10a5b2362c18c457c8a2a1c13e42b8ee",
+   "size": 1136994,
+   "origin": {
+    "kind": "url",
+    "url": "https://repo1.maven.org/maven2/org/apache/httpcomponents/client5/httpclient5/5.7/httpclient5-5.7.jar",
+    "archive_sha256": "2b81445126eab0a58ec70c3b5e9ba80a10a5b2362c18c457c8a2a1c13e42b8ee",
+    "archive_sha1": null,
+    "archive_size": 1136994,
+    "unpack": null
+   }
+  },
+  "38a76ffcd2404dad9a5395d35e741934dcff4ae9d9ab34336d3565582ed1f5ef": {
+   "sha256": "38a76ffcd2404dad9a5395d35e741934dcff4ae9d9ab34336d3565582ed1f5ef",
+   "size": 706079,
+   "origin": {
+    "kind": "url",
+    "url": "https://repo1.maven.org/maven2/org/eclipse/jetty/jetty-server/12.1.15/jetty-server-12.1.15.jar",
+    "archive_sha256": "38a76ffcd2404dad9a5395d35e741934dcff4ae9d9ab34336d3565582ed1f5ef",
+    "archive_sha1": null,
+    "archive_size": 706079,
+    "unpack": null
+   }
+  },
+  "3cd4768b25c1e7d764585e485ea1a5e6bfcb3140bb8751a6cf11bec4bdd6ccd9": {
+   "sha256": "3cd4768b25c1e7d764585e485ea1a5e6bfcb3140bb8751a6cf11bec4bdd6ccd9",
+   "size": 706974,
+   "origin": {
+    "kind": "url",
+    "url": "https://repo1.maven.org/maven2/org/eclipse/jetty/jetty-server/12.1.16/jetty-server-12.1.16.jar",
+    "archive_sha256": "3cd4768b25c1e7d764585e485ea1a5e6bfcb3140bb8751a6cf11bec4bdd6ccd9",
+    "archive_sha1": null,
+    "archive_size": 706974,
+    "unpack": null
+   }
+  },
+  "aa7b90a19aee03ce8a23a87658b4958fd4fbdad89c9efc7bbedc3620947676b9": {
+   "sha256": "aa7b90a19aee03ce8a23a87658b4958fd4fbdad89c9efc7bbedc3620947676b9",
+   "size": 2327482,
+   "origin": {
+    "kind": "url",
+    "url": "https://repo1.maven.org/maven2/io/undertow/undertow-core/2.4.3.Final/undertow-core-2.4.3.Final.jar",
+    "archive_sha256": "aa7b90a19aee03ce8a23a87658b4958fd4fbdad89c9efc7bbedc3620947676b9",
+    "archive_sha1": null,
+    "archive_size": 2327482,
+    "unpack": null
+   }
+  },
+  "335f142f1e0a8b47f1c2a3c03a1c45de369d82217cfc6bd227c9a158ce2a29be": {
+   "sha256": "335f142f1e0a8b47f1c2a3c03a1c45de369d82217cfc6bd227c9a158ce2a29be",
+   "size": 2328036,
+   "origin": {
+    "kind": "url",
+    "url": "https://repo1.maven.org/maven2/io/undertow/undertow-core/2.4.4.Final/undertow-core-2.4.4.Final.jar",
+    "archive_sha256": "335f142f1e0a8b47f1c2a3c03a1c45de369d82217cfc6bd227c9a158ce2a29be",
+    "archive_sha1": null,
+    "archive_size": 2328036,
+    "unpack": null
+   }
+  },
+  "51a86bd963de3f36688553926a84e550d45d7f9745bd1947d79472eca27fcc75": {
+   "sha256": "51a86bd963de3f36688553926a84e550d45d7f9745bd1947d79472eca27fcc75",
+   "size": 5546619,
+   "origin": {
+    "kind": "url",
+    "url": "https://files.pythonhosted.org/packages/9a/c7/31674cb2168b741bbbe71ce37dd397c9c671e73349d88ad3bca9e9fae25b/zstandard-0.24.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "archive_sha256": "51a86bd963de3f36688553926a84e550d45d7f9745bd1947d79472eca27fcc75",
+    "archive_sha1": null,
+    "archive_size": 5546619,
+    "unpack": null
+   }
+  },
+  "5a56ba0db2d244117ed744dfa8f6f5b366e14148e00de44723413b2f3938a902": {
+   "sha256": "5a56ba0db2d244117ed744dfa8f6f5b366e14148e00de44723413b2f3938a902",
+   "size": 5546993,
+   "origin": {
+    "kind": "url",
+    "url": "https://files.pythonhosted.org/packages/53/60/7be26e610767316c028a2cbedb9a3beabdbe33e2182c373f71a1c0b88f36/zstandard-0.25.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "archive_sha256": "5a56ba0db2d244117ed744dfa8f6f5b366e14148e00de44723413b2f3938a902",
+    "archive_sha1": null,
+    "archive_size": 5546993,
+    "unpack": null
+   }
+  },
+  "9477e14217c212e6023c994a71a1a349db19b0e10fd5bf189666b281ae63b1fd": {
+   "sha256": "9477e14217c212e6023c994a71a1a349db19b0e10fd5bf189666b281ae63b1fd",
+   "size": 5105185,
+   "origin": {
+    "kind": "url",
+    "url": "https://files.pythonhosted.org/packages/de/e5/ce3e885264fdd0bdcb6b49c1ea1842f94281b39e4ff956099e8d57532c60/lxml-6.1.2-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "archive_sha256": "9477e14217c212e6023c994a71a1a349db19b0e10fd5bf189666b281ae63b1fd",
+    "archive_sha1": null,
+    "archive_size": 5105185,
+    "unpack": null
+   }
+  },
+  "379f8a75cf6eb7eef0af074b55f49ab73b868388a98de14646abcdfa4564bb11": {
+   "sha256": "379f8a75cf6eb7eef0af074b55f49ab73b868388a98de14646abcdfa4564bb11",
+   "size": 5105247,
+   "origin": {
+    "kind": "url",
+    "url": "https://files.pythonhosted.org/packages/db/36/aa413bc214dc4f785ad2b2ddd8cc99aae7062d49ab155e91e6011af00daf/lxml-6.1.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "archive_sha256": "379f8a75cf6eb7eef0af074b55f49ab73b868388a98de14646abcdfa4564bb11",
+    "archive_sha1": null,
+    "archive_size": 5105247,
+    "unpack": null
+   }
+  },
+  "ff838d62ec1bfce4f9ba7fa16f4a7b554cd8d0c299e6be37502161a660c84eef": {
+   "sha256": "ff838d62ec1bfce4f9ba7fa16f4a7b554cd8d0c299e6be37502161a660c84eef",
+   "size": 4712478,
+   "origin": {
+    "kind": "url",
+    "url": "https://files.pythonhosted.org/packages/57/26/e6d4fc8512a51a5f9ee7bfdbfb853bce1197087df40c9ad993ad370b846f/cryptography-50.0.1-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "archive_sha256": "ff838d62ec1bfce4f9ba7fa16f4a7b554cd8d0c299e6be37502161a660c84eef",
+    "archive_sha1": null,
+    "archive_size": 4712478,
+    "unpack": null
+   }
+  },
+  "630ebfea3bf689d075f82316324ff7433dc447fe6bc1bfc76524b74b4a9567d2": {
+   "sha256": "630ebfea3bf689d075f82316324ff7433dc447fe6bc1bfc76524b74b4a9567d2",
+   "size": 4719841,
+   "origin": {
+    "kind": "url",
+    "url": "https://files.pythonhosted.org/packages/21/69/64cef1f702bf6657e0cc186ed1a2891d50d29fb41586b254e1c07adea261/cryptography-50.0.2-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "archive_sha256": "630ebfea3bf689d075f82316324ff7433dc447fe6bc1bfc76524b74b4a9567d2",
+    "archive_sha1": null,
+    "archive_size": 4719841,
+    "unpack": null
+   }
+  },
+  "4849cb3d2c8109cd9e376c11cc73a6ad9af9cc54e33ae419d3e555f375b06648": {
+   "sha256": "4849cb3d2c8109cd9e376c11cc73a6ad9af9cc54e33ae419d3e555f375b06648",
+   "size": 21008120,
+   "origin": {
+    "kind": "url",
+    "url": "https://open-vsx.org/api/tamasfe/even-better-toml/0.21.1/file/tamasfe.even-better-toml-0.21.1.vsix",
+    "archive_sha256": "4849cb3d2c8109cd9e376c11cc73a6ad9af9cc54e33ae419d3e555f375b06648",
+    "archive_sha1": null,
+    "archive_size": 21008120,
+    "unpack": null
+   }
+  },
+  "f3dc44f1c551edef397a79f0f8c5db4066c6a547e210b5c3cec4400bf173b008": {
+   "sha256": "f3dc44f1c551edef397a79f0f8c5db4066c6a547e210b5c3cec4400bf173b008",
+   "size": 21008128,
+   "origin": {
+    "kind": "url",
+    "url": "https://open-vsx.org/api/tamasfe/even-better-toml/0.21.2/file/tamasfe.even-better-toml-0.21.2.vsix",
+    "archive_sha256": "f3dc44f1c551edef397a79f0f8c5db4066c6a547e210b5c3cec4400bf173b008",
+    "archive_sha1": null,
+    "archive_size": 21008128,
+    "unpack": null
+   }
+  },
+  "b415741fca0742bfda27f58d00c9283931fe9d312bded16056b98129ed740cef": {
+   "sha256": "b415741fca0742bfda27f58d00c9283931fe9d312bded16056b98129ed740cef",
+   "size": 351139,
+   "origin": {
+    "kind": "url",
+    "url": "https://open-vsx.org/api/mhutchie/git-graph/1.29.0/file/mhutchie.git-graph-1.29.0.vsix",
+    "archive_sha256": "b415741fca0742bfda27f58d00c9283931fe9d312bded16056b98129ed740cef",
+    "archive_sha1": null,
+    "archive_size": 351139,
+    "unpack": null
+   }
+  },
+  "a6baa3d5b6231035431d6338286e4de7e25ee214b58edee1c7e2c9423bdb552f": {
+   "sha256": "a6baa3d5b6231035431d6338286e4de7e25ee214b58edee1c7e2c9423bdb552f",
+   "size": 354158,
+   "origin": {
+    "kind": "url",
+    "url": "https://open-vsx.org/api/mhutchie/git-graph/1.30.0/file/mhutchie.git-graph-1.30.0.vsix",
+    "archive_sha256": "a6baa3d5b6231035431d6338286e4de7e25ee214b58edee1c7e2c9423bdb552f",
+    "archive_sha1": null,
+    "archive_size": 354158,
+    "unpack": null
+   }
+  },
+  "5434db801e9f0ebdf59a58e92b9a335c986eebb8523e884a21ac204afa4af76f": {
+   "sha256": "5434db801e9f0ebdf59a58e92b9a335c986eebb8523e884a21ac204afa4af76f",
+   "size": 1092015,
+   "origin": {
+    "kind": "url",
+    "url": "https://open-vsx.org/api/yzhang/markdown-all-in-one/3.6.1/file/yzhang.markdown-all-in-one-3.6.1.vsix",
+    "archive_sha256": "5434db801e9f0ebdf59a58e92b9a335c986eebb8523e884a21ac204afa4af76f",
+    "archive_sha1": null,
+    "archive_size": 1092015,
+    "unpack": null
+   }
+  },
+  "75037cc2e0f940ead6cb2db25c5e6f139031885f7dc07d56abe1e0bc0781dd1a": {
+   "sha256": "75037cc2e0f940ead6cb2db25c5e6f139031885f7dc07d56abe1e0bc0781dd1a",
+   "size": 1092129,
+   "origin": {
+    "kind": "url",
+    "url": "https://open-vsx.org/api/yzhang/markdown-all-in-one/3.6.2/file/yzhang.markdown-all-in-one-3.6.2.vsix",
+    "archive_sha256": "75037cc2e0f940ead6cb2db25c5e6f139031885f7dc07d56abe1e0bc0781dd1a",
+    "archive_sha1": null,
+    "archive_size": 1092129,
+    "unpack": null
+   }
+  },
+  "9273325f676a3c344216a3b0f8c563ccef5230b3fd81c630db2311675007e512": {
+   "sha256": "9273325f676a3c344216a3b0f8c563ccef5230b3fd81c630db2311675007e512",
+   "size": 789116,
+   "origin": {
+    "kind": "constructed",
+    "recipe": "repack-zip-deflate6",
+    "source_url": "https://ftp.gnu.org/gnu/stow/stow-2.4.0.tar.gz"
+   }
+  },
+  "ba267e939c0d22fd957278f96bb0cbc9ed1338c8d3371a0f1496b4121c963411": {
+   "sha256": "ba267e939c0d22fd957278f96bb0cbc9ed1338c8d3371a0f1496b4121c963411",
+   "size": 794140,
+   "origin": {
+    "kind": "constructed",
+    "recipe": "repack-zip-deflate9",
+    "source_url": "https://ftp.gnu.org/gnu/stow/stow-2.4.1.tar.gz"
+   }
+  },
+  "e4bb54f5a8ca498ce0615ad73680f918c9eb0957e230efca65de56dc9db03625": {
+   "sha256": "e4bb54f5a8ca498ce0615ad73680f918c9eb0957e230efca65de56dc9db03625",
+   "size": 13543079,
+   "origin": {
+    "kind": "constructed",
+    "recipe": "repack-zip-deflate6",
+    "source_url": "https://ftp.gnu.org/gnu/pspp/pspp-2.1.3.tar.gz"
+   }
+  },
+  "f43e97a68cd38c38cb8c5a4c809d7f949aa3ef34789600320431dc1a5ca9ffbb": {
+   "sha256": "f43e97a68cd38c38cb8c5a4c809d7f949aa3ef34789600320431dc1a5ca9ffbb",
+   "size": 13693917,
+   "origin": {
+    "kind": "constructed",
+    "recipe": "repack-zip-deflate9-rev",
+    "source_url": "https://ftp.gnu.org/gnu/pspp/pspp-2.1.4.tar.gz"
+   }
+  },
+  "2ce91c444decd105ae5736c6bf2f016b90526098fa01827a088fd8ad6e57d942": {
+   "sha256": "2ce91c444decd105ae5736c6bf2f016b90526098fa01827a088fd8ad6e57d942",
+   "size": 297986,
+   "origin": {
+    "kind": "git",
+    "repo": "https://github.com/LibreOffice/core",
+    "commit": "f33d88119830975e5de620470bee1804d6c98738",
+    "path": "android/default-document/example.odt"
+   }
+  },
+  "4d3f3541424f247456f5125a0d44d83126ada693e9187fb8777a990bac0ac133": {
+   "sha256": "4d3f3541424f247456f5125a0d44d83126ada693e9187fb8777a990bac0ac133",
+   "size": 277168,
+   "origin": {
+    "kind": "git",
+    "repo": "https://github.com/LibreOffice/core",
+    "commit": "7a4a13517dc464ed409be0b9c36b2a32a4027c98",
+    "path": "android/default-document/example.odt"
+   }
+  },
+  "a60a742a675f844e7cc8fd0686582475444088b8e4ddb74b761fa26455238a8b": {
+   "sha256": "a60a742a675f844e7cc8fd0686582475444088b8e4ddb74b761fa26455238a8b",
+   "size": 60831,
+   "origin": {
+    "kind": "git",
+    "repo": "https://github.com/python-openxml/python-docx",
+    "commit": "3420abdb07ccf28d26519ef08f4a7828839c864c",
+    "path": "features/steps/test_files/shp-inline-shape-access.docx"
+   }
+  },
+  "8fcf0f0433be0968d9305c564ce69601931695ffe163d264fb69b7782feff517": {
+   "sha256": "8fcf0f0433be0968d9305c564ce69601931695ffe163d264fb69b7782feff517",
+   "size": 122610,
+   "origin": {
+    "kind": "git",
+    "repo": "https://github.com/python-openxml/python-docx",
+    "commit": "8102bd4789e926d36409285aefae9b2a152d9778",
+    "path": "features/steps/test_files/shp-inline-shape-access.docx"
+   }
+  },
+  "8c974815b0c46109b0aa22b2daa9d38de072cf0e88a08a98357281367f31cbb9": {
+   "sha256": "8c974815b0c46109b0aa22b2daa9d38de072cf0e88a08a98357281367f31cbb9",
+   "size": 458040,
+   "origin": {
+    "kind": "git",
+    "repo": "https://github.com/plutext/docx4j",
+    "commit": "a6e7e71d42de5a4a3be5a5a4fa3008f866d00a73",
+    "path": "docx4j-samples-docx4j/Docx4j_GettingStarted.docx"
+   }
+  },
+  "28050a08ec79f88c78c3eacb697c616cd1eeed2278b374c1849f08b6540e2a40": {
+   "sha256": "28050a08ec79f88c78c3eacb697c616cd1eeed2278b374c1849f08b6540e2a40",
+   "size": 450778,
+   "origin": {
+    "kind": "git",
+    "repo": "https://github.com/plutext/docx4j",
+    "commit": "2ce25d8e56a73eda5eec65158869df00142e2a54",
+    "path": "docx4j-samples-docx4j/Docx4j_GettingStarted.docx"
+   }
+  },
+  "97fbb0befc819ddf8eb8ab31e58c75e25cffbff1843eeb30e9b2e9549a4eac05": {
+   "sha256": "97fbb0befc819ddf8eb8ab31e58c75e25cffbff1843eeb30e9b2e9549a4eac05",
+   "size": 75134,
+   "origin": {
+    "kind": "git",
+    "repo": "https://github.com/eea/odfpy",
+    "commit": "fc0eb0e9cfb8a2638fad3d7f8c12219c280d0b13",
+    "path": "api-for-odfpy.odt"
+   }
+  },
+  "a1fa31f5317f40f0de5d5837528fb34967b4043b236a63c27b6d65755a006e97": {
+   "sha256": "a1fa31f5317f40f0de5d5837528fb34967b4043b236a63c27b6d65755a006e97",
+   "size": 75143,
+   "origin": {
+    "kind": "git",
+    "repo": "https://github.com/eea/odfpy",
+    "commit": "22a2c3799da0b4fd2b3f9c2473fc13bfb19699fe",
+    "path": "api-for-odfpy.odt"
+   }
+  }
+ },
+ "cases": [
+  {
+   "case": "apk/io.homeassistant.companion.android.minimal",
+   "versions": [
+    [
+     "2026.10.1-minimal",
+     "33faf1dc44b4d4601323828bdd8a7737a4b614a9c3b8b9b73024e0adce896f30"
+    ],
+    [
+     "2026.11.1-minimal",
+     "61d96f4bcfb1f890aa10dd66dbeba55ffcdea8d98be56989360dbbffd0e81f49"
+    ]
+   ],
+   "meta": {
+    "subkind": "apk"
+   }
+  },
+  {
+   "case": "apk/org.briarproject.briar.android",
+   "versions": [
+    [
+     "1.5.23",
+     "7c9376f5246e7f68e601966cb53b44b9715db320637e86b22257e269535e0819"
+    ],
+    [
+     "1.5.24",
+     "fd01d439040c5964a3c986250cdcd4ff549405194f69ef8b972dc6aefd6f3ff7"
+    ]
+   ],
+   "meta": {
+    "subkind": "apk"
+   }
+  },
+  {
+   "case": "apk/org.kiwix.kiwixmobile",
+   "versions": [
+    [
+     "2.2",
+     "31f6db81db00250f85912d3b35e2e1c24fa3f24c7ec08e19b4b25188290ee9ce"
+    ],
+    [
+     "2.4",
+     "8f70c251c969a4bb71a278da4a0bd57c2dea2f84c4429568672805814cc2aa31"
+    ]
+   ],
+   "meta": {
+    "subkind": "apk"
+   }
+  },
+  {
+   "case": "apk/org.fossify.gallery",
+   "versions": [
+    [
+     "1.14.1",
+     "9a9f2e06882abfdae6f4c86aeaa83ae8102b2e081591df0eb2134a6f629657c7"
+    ],
+    [
+     "1.14.2",
+     "ff3e6122ccf1873620e9e8e374b9c9dec4d7eb3a8f42559135bd82562c65f41f"
+    ]
+   ],
+   "meta": {
+    "subkind": "apk"
+   }
+  },
+  {
+   "case": "apk/org.totschnig.myexpenses",
+   "versions": [
+    [
+     "4.1.3.1",
+     "349f721b80a467f293fca487e6c210e2eb0ae8cc03f0a19c2a230335c934d47b"
+    ],
+    [
+     "4.1.4",
+     "2663816b73db4bc24fc72e40cdc04e88e020d4a3cb3094f9973171b28364379a"
+    ]
+   ],
+   "meta": {
+    "subkind": "apk"
+   }
+  },
+  {
+   "case": "apk/eu.siacs.conversations",
+   "versions": [
+    [
+     "2.21.3+free",
+     "ac1d778e896f1072767e77c0b4f110bb60001fcfb268538c04e4fc784290dfca"
+    ],
+    [
+     "2.21.4+free",
+     "61fd8ca12cdd2fd4736e1f36d995c174b5bda230435350c34a6c223f68749117"
+    ]
+   ],
+   "meta": {
+    "subkind": "apk"
+   }
+  },
+  {
+   "case": "apk/com.keylesspalace.tusky",
+   "versions": [
+    [
+     "33.0",
+     "4358a8c2d4ea3680105199753b6141f3a0cb3b3b6547f4447ea7b4f439200c34"
+    ],
+    [
+     "33.1",
+     "8154cabe67374f2e1f477fc4de8a44bbefe3cafdfa1b05495a6a9f762c6efd7d"
+    ]
+   ],
+   "meta": {
+    "subkind": "apk"
+   }
+  },
+  {
+   "case": "apk/helium314.keyboard",
+   "versions": [
+    [
+     "4.1",
+     "eb9c06685ebd5b7307491da9ef15fb5e29694077a934a8699b9b6772c6f76075"
+    ],
+    [
+     "4.2",
+     "69b2b2fb349934371b1ed2d3569541cc0bda987f8aaf5eb5f5b157961f76de86"
+    ]
+   ],
+   "meta": {
+    "subkind": "apk"
+   }
+  },
+  {
+   "case": "apk/org.fossify.keyboard",
+   "versions": [
+    [
+     "1.9.0",
+     "817552bda6682eadc1fa8ca01c96e1dc190f1748a262359ab6663501f868ea65"
+    ],
+    [
+     "1.9.1",
+     "e326885c08b68212fd9fdda9be8a4fa492d5daba7ff37bb4ff4511826f40a8d0"
+    ]
+   ],
+   "meta": {
+    "subkind": "apk"
+   }
+  },
+  {
+   "case": "apk/org.adaway",
+   "versions": [
+    [
+     "6.1.3",
+     "e305d48a12e333fa470b6541cf57d4b13599d999efb73c21c2bb09286d0dbde7"
+    ],
+    [
+     "6.1.4",
+     "0de00a58a0dbb4c4b6befc9fe1f5e53800993484baab955824798f46fbf3338e"
+    ]
+   ],
+   "meta": {
+    "subkind": "apk"
+   }
+  },
+  {
+   "case": "apk/org.fossify.musicplayer",
+   "versions": [
+    [
+     "1.8.4",
+     "ddac49843267914b39c6340c2b050c0d6a597232d8586a34166cac34d095b1fc"
+    ],
+    [
+     "1.8.5",
+     "61fdf0bb71cb3a809960e59a5872030f16c799a0c0f285115a6f40f7fa5012c0"
+    ]
+   ],
+   "meta": {
+    "subkind": "apk"
+   }
+  },
+  {
+   "case": "apk/org.isoron.uhabits",
+   "versions": [
+    [
+     "2.3.1",
+     "3903d3be3db0f1622ad61cf5bb267515c95a4069e8dd46f73249721b1bb8173e"
+    ],
+    [
+     "2.3.2",
+     "8a702f85afe83385d5fb61cbcf40536411376f64bbb1712910d4ed00182b8303"
+    ]
+   ],
+   "meta": {
+    "subkind": "apk"
+   }
+  },
+  {
+   "case": "apk/org.fossify.filemanager",
+   "versions": [
+    [
+     "1.6.3",
+     "9ba65c2ab8ca612fd90d8eba5320572ed1e1f99f2c6139244c7e05ef9a377d36"
+    ],
+    [
+     "1.6.4",
+     "6e4656b8947966a2853681691bb0005e802ee89983fb141ec0f7186497dcd5f4"
+    ]
+   ],
+   "meta": {
+    "subkind": "apk"
+   }
+  },
+  {
+   "case": "apk/org.fossify.clock",
+   "versions": [
+    [
+     "1.5.0",
+     "c494c178bb9ffb3b3c6954aa520fc2c1be83e87aba62112da0aa76b2a61f69ea"
+    ],
+    [
+     "1.6.0",
+     "43cf9f0ec45f1f1ff2df47286622e5b8f3acedaeb07b7f7641b5243dbedca079"
+    ]
+   ],
+   "meta": {
+    "subkind": "apk"
+   }
+  },
+  {
+   "case": "apk/org.fossify.contacts",
+   "versions": [
+    [
+     "1.5.0",
+     "18d2acd6962bcf857535298a5c24676fd3724f010b764fc8a0008dda30d53f20"
+    ],
+    [
+     "1.6.0",
+     "6a89be96b5ec39f5e2b11bd61dc7031f4b88261b324ab13af5743fbc62f0cddb"
+    ]
+   ],
+   "meta": {
+    "subkind": "apk"
+   }
+  },
+  {
+   "case": "jar/log4j-core",
+   "versions": [
+    [
+     "2.26.0",
+     "406bb3132c47a5d322e5c571feb0787ca84496469f346eb51f1ef2ee45499902"
+    ],
+    [
+     "2.26.1",
+     "2ec8c3bf5a6d7c89be8620116a2fc973f7dda1ad0261ad393c4d4726edfd3dcb"
+    ]
+   ],
+   "meta": {
+    "subkind": "jar",
+    "maven": "org.apache.logging.log4j:log4j-core"
+   }
+  },
+  {
+   "case": "jar/httpclient5",
+   "versions": [
+    [
+     "5.6.6",
+     "2e2fb96fc27720398c93c90ce7564ccf1625cc26b101e92a3874814982ed51d4"
+    ],
+    [
+     "5.7",
+     "2b81445126eab0a58ec70c3b5e9ba80a10a5b2362c18c457c8a2a1c13e42b8ee"
+    ]
+   ],
+   "meta": {
+    "subkind": "jar",
+    "maven": "org.apache.httpcomponents.client5:httpclient5"
+   }
+  },
+  {
+   "case": "jar/jetty-server",
+   "versions": [
+    [
+     "12.1.15",
+     "38a76ffcd2404dad9a5395d35e741934dcff4ae9d9ab34336d3565582ed1f5ef"
+    ],
+    [
+     "12.1.16",
+     "3cd4768b25c1e7d764585e485ea1a5e6bfcb3140bb8751a6cf11bec4bdd6ccd9"
+    ]
+   ],
+   "meta": {
+    "subkind": "jar",
+    "maven": "org.eclipse.jetty:jetty-server"
+   }
+  },
+  {
+   "case": "jar/undertow-core",
+   "versions": [
+    [
+     "2.4.3.Final",
+     "aa7b90a19aee03ce8a23a87658b4958fd4fbdad89c9efc7bbedc3620947676b9"
+    ],
+    [
+     "2.4.4.Final",
+     "335f142f1e0a8b47f1c2a3c03a1c45de369d82217cfc6bd227c9a158ce2a29be"
+    ]
+   ],
+   "meta": {
+    "subkind": "jar",
+    "maven": "io.undertow:undertow-core"
+   }
+  },
+  {
+   "case": "wheel/zstandard",
+   "versions": [
+    [
+     "0.24.0",
+     "51a86bd963de3f36688553926a84e550d45d7f9745bd1947d79472eca27fcc75"
+    ],
+    [
+     "0.25.0",
+     "5a56ba0db2d244117ed744dfa8f6f5b366e14148e00de44723413b2f3938a902"
+    ]
+   ],
+   "meta": {
+    "subkind": "wheel"
+   }
+  },
+  {
+   "case": "wheel/lxml",
+   "versions": [
+    [
+     "6.1.2",
+     "9477e14217c212e6023c994a71a1a349db19b0e10fd5bf189666b281ae63b1fd"
+    ],
+    [
+     "6.1.3",
+     "379f8a75cf6eb7eef0af074b55f49ab73b868388a98de14646abcdfa4564bb11"
+    ]
+   ],
+   "meta": {
+    "subkind": "wheel"
+   }
+  },
+  {
+   "case": "wheel/cryptography",
+   "versions": [
+    [
+     "50.0.1",
+     "ff838d62ec1bfce4f9ba7fa16f4a7b554cd8d0c299e6be37502161a660c84eef"
+    ],
+    [
+     "50.0.2",
+     "630ebfea3bf689d075f82316324ff7433dc447fe6bc1bfc76524b74b4a9567d2"
+    ]
+   ],
+   "meta": {
+    "subkind": "wheel"
+   }
+  },
+  {
+   "case": "vsix/tamasfe_even-better-toml",
+   "versions": [
+    [
+     "0.21.1",
+     "4849cb3d2c8109cd9e376c11cc73a6ad9af9cc54e33ae419d3e555f375b06648"
+    ],
+    [
+     "0.21.2",
+     "f3dc44f1c551edef397a79f0f8c5db4066c6a547e210b5c3cec4400bf173b008"
+    ]
+   ],
+   "meta": {
+    "subkind": "vsix",
+    "openvsx": "tamasfe/even-better-toml"
+   }
+  },
+  {
+   "case": "vsix/mhutchie_git-graph",
+   "versions": [
+    [
+     "1.29.0",
+     "b415741fca0742bfda27f58d00c9283931fe9d312bded16056b98129ed740cef"
+    ],
+    [
+     "1.30.0",
+     "a6baa3d5b6231035431d6338286e4de7e25ee214b58edee1c7e2c9423bdb552f"
+    ]
+   ],
+   "meta": {
+    "subkind": "vsix",
+    "openvsx": "mhutchie/git-graph"
+   }
+  },
+  {
+   "case": "vsix/yzhang_markdown-all-in-one",
+   "versions": [
+    [
+     "3.6.1",
+     "5434db801e9f0ebdf59a58e92b9a335c986eebb8523e884a21ac204afa4af76f"
+    ],
+    [
+     "3.6.2",
+     "75037cc2e0f940ead6cb2db25c5e6f139031885f7dc07d56abe1e0bc0781dd1a"
+    ]
+   ],
+   "meta": {
+    "subkind": "vsix",
+    "openvsx": "yzhang/markdown-all-in-one"
+   }
+  },
+  {
+   "case": "zip-repacked/stow",
+   "versions": [
+    [
+     "2.4.0",
+     "9273325f676a3c344216a3b0f8c563ccef5230b3fd81c630db2311675007e512"
+    ],
+    [
+     "2.4.1",
+     "ba267e939c0d22fd957278f96bb0cbc9ed1338c8d3371a0f1496b4121c963411"
+    ]
+   ],
+   "meta": {
+    "subkind": "zip-repacked",
+    "origin": "constructed"
+   }
+  },
+  {
+   "case": "zip-repacked/pspp",
+   "versions": [
+    [
+     "2.1.3",
+     "e4bb54f5a8ca498ce0615ad73680f918c9eb0957e230efca65de56dc9db03625"
+    ],
+    [
+     "2.1.4",
+     "f43e97a68cd38c38cb8c5a4c809d7f949aa3ef34789600320431dc1a5ca9ffbb"
+    ]
+   ],
+   "meta": {
+    "subkind": "zip-repacked",
+    "origin": "constructed"
+   }
+  },
+  {
+   "case": "office-docx/python-openxml_python-docx_shp-inline-shape-access.docx",
+   "versions": [
+    [
+     "v0",
+     "a60a742a675f844e7cc8fd0686582475444088b8e4ddb74b761fa26455238a8b"
+    ],
+    [
+     "v1",
+     "8fcf0f0433be0968d9305c564ce69601931695ffe163d264fb69b7782feff517"
+    ]
+   ],
+   "meta": {
+    "subkind": "office-docx",
+    "repo": "python-openxml/python-docx",
+    "path": "features/steps/test_files/shp-inline-shape-access.docx"
+   }
+  },
+  {
+   "case": "office-docx/plutext_docx4j_Docx4j_GettingStarted.docx",
+   "versions": [
+    [
+     "v0",
+     "8c974815b0c46109b0aa22b2daa9d38de072cf0e88a08a98357281367f31cbb9"
+    ],
+    [
+     "v1",
+     "28050a08ec79f88c78c3eacb697c616cd1eeed2278b374c1849f08b6540e2a40"
+    ]
+   ],
+   "meta": {
+    "subkind": "office-docx",
+    "repo": "plutext/docx4j",
+    "path": "docx4j-samples-docx4j/Docx4j_GettingStarted.docx"
+   }
+  },
+  {
+   "case": "office-odt/eea_odfpy_api-for-odfpy.odt",
+   "versions": [
+    [
+     "v0",
+     "97fbb0befc819ddf8eb8ab31e58c75e25cffbff1843eeb30e9b2e9549a4eac05"
+    ],
+    [
+     "v1",
+     "a1fa31f5317f40f0de5d5837528fb34967b4043b236a63c27b6d65755a006e97"
+    ]
+   ],
+   "meta": {
+    "subkind": "office-odt",
+    "repo": "eea/odfpy",
+    "path": "api-for-odfpy.odt"
+   }
+  }
+ ],
+ "missing": []
+}

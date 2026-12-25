@@ -1,0 +1,979 @@
+{
+ "format": 1,
+ "set": "fresh-bin-chains",
+ "split": "fresh",
+ "layout": "chains",
+ "snapshot_date": "2026-12-23",
+ "seed": "20261223",
+ "about": "Tier 2 fresh unseen binary/container version chains: 5 clean projects (1 ELF x64, 1 PE x64, 2 APK/JAR, 1 Arch .pkg.tar.zst) x 10 consecutive stable releases.",
+ "files": {
+  "ff5aa5ccf023bcd10efcff0acd576301fec96b6dc66e6553be139ac47495c6ad": {
+   "sha256": "ff5aa5ccf023bcd10efcff0acd576301fec96b6dc66e6553be139ac47495c6ad",
+   "size": 34386082,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v0.107.75/AdGuardHome_linux_amd64.tar.gz",
+    "archive_sha256": "0489ee74a626339ee88a8b53e463802e32049819575fd1be751868ed3380d7ce",
+    "archive_sha1": null,
+    "archive_size": 11869371,
+    "unpack": "./AdGuardHome/AdGuardHome"
+   }
+  },
+  "5a6292e2ad0be8b7128270b48995d16a4f902ac59eed494ace040ace79286f4f": {
+   "sha256": "5a6292e2ad0be8b7128270b48995d16a4f902ac59eed494ace040ace79286f4f",
+   "size": 34398370,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v0.107.76/AdGuardHome_linux_amd64.tar.gz",
+    "archive_sha256": "23f364f13a452cf2d4f7c5b1465508a83fda803e56bd38297fa62ab31734e222",
+    "archive_sha1": null,
+    "archive_size": 11870192,
+    "unpack": "./AdGuardHome/AdGuardHome"
+   }
+  },
+  "1a8129d447adb6ef3b63781f3cad0ea08bc3a776e8720d95bb509f6cba9a2489": {
+   "sha256": "1a8129d447adb6ef3b63781f3cad0ea08bc3a776e8720d95bb509f6cba9a2489",
+   "size": 34414754,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v0.107.77/AdGuardHome_linux_amd64.tar.gz",
+    "archive_sha256": "9d77af61881fbcef04ba50d53fa80af16ce8dd9b02fdb4faea154b741d08c72b",
+    "archive_sha1": null,
+    "archive_size": 11882090,
+    "unpack": "./AdGuardHome/AdGuardHome"
+   }
+  },
+  "fad50bcebf485fa3e8eec3c01db2dded54d02dd73bdab18a8dc79db6ba99b655": {
+   "sha256": "fad50bcebf485fa3e8eec3c01db2dded54d02dd73bdab18a8dc79db6ba99b655",
+   "size": 35991714,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v0.107.78/AdGuardHome_linux_amd64.tar.gz",
+    "archive_sha256": "2070f644644be8299232f4a7bff857036fb1423563c1bf8c787e07aaf4f88278",
+    "archive_sha1": null,
+    "archive_size": 12373426,
+    "unpack": "./AdGuardHome/AdGuardHome"
+   }
+  },
+  "7e247573e63ce771a5925d16ca4ca9344e6e888673244289dc302f0fdfdfbf4e": {
+   "sha256": "7e247573e63ce771a5925d16ca4ca9344e6e888673244289dc302f0fdfdfbf4e",
+   "size": 36024482,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v0.107.79/AdGuardHome_linux_amd64.tar.gz",
+    "archive_sha256": "c48f4a43000665484c5ec28177de11a004759b620dae8f77b2aabefc9ef3687f",
+    "archive_sha1": null,
+    "archive_size": 12384479,
+    "unpack": "./AdGuardHome/AdGuardHome"
+   }
+  },
+  "6943f0492e0d6d495d5017047f7ac57624b321a5942f5a60ec49a3ca67caf0f1": {
+   "sha256": "6943f0492e0d6d495d5017047f7ac57624b321a5942f5a60ec49a3ca67caf0f1",
+   "size": 36348064,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v0.107.80/AdGuardHome_linux_amd64.tar.gz",
+    "archive_sha256": "28593bc761d71469abdbc6f39ca42cbed763ec92b63082c729177b037ed51d18",
+    "archive_sha1": null,
+    "archive_size": 12553060,
+    "unpack": "./AdGuardHome/AdGuardHome"
+   }
+  },
+  "d088d0ab365173ed70a6179703a9a7aae93336652bbc79c052aef70b1ed0771a": {
+   "sha256": "d088d0ab365173ed70a6179703a9a7aae93336652bbc79c052aef70b1ed0771a",
+   "size": 32645280,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.0/AdGuardHome_linux_amd64.tar.gz",
+    "archive_sha256": "19e023d98eb42eb1cdbfd6e4b6ebc937dade59e969506c62eafb3a3d6d2c1e4f",
+    "archive_sha1": null,
+    "archive_size": 11866308,
+    "unpack": "./AdGuardHome/AdGuardHome"
+   }
+  },
+  "878f4a92b56520e0c2e47dfdc33bad8dec2e653d9439d4e9a0ccc0817bc97416": {
+   "sha256": "878f4a92b56520e0c2e47dfdc33bad8dec2e653d9439d4e9a0ccc0817bc97416",
+   "size": 35999904,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.1/AdGuardHome_linux_amd64.tar.gz",
+    "archive_sha256": "5e5fefff5b3126b38d5669d8a3b60b3f65d5ad94ba7464f84dd9737d8c3cc2f4",
+    "archive_sha1": null,
+    "archive_size": 12945581,
+    "unpack": "./AdGuardHome/AdGuardHome"
+   }
+  },
+  "0efd9ef6ab5e87568ce9d52553cb827d83361a287e82b43376efdd84a81f1ab2": {
+   "sha256": "0efd9ef6ab5e87568ce9d52553cb827d83361a287e82b43376efdd84a81f1ab2",
+   "size": 35860640,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.2/AdGuardHome_linux_amd64.tar.gz",
+    "archive_sha256": "65272303eebdbf85f12a752e3c6e779c2761aa77f98ee03f9ff20134314fec2c",
+    "archive_sha1": null,
+    "archive_size": 12908374,
+    "unpack": "./AdGuardHome/AdGuardHome"
+   }
+  },
+  "a77f1155d11ca90c36e9f60989952560526cb723a4726bc5cebcacc726f23af5": {
+   "sha256": "a77f1155d11ca90c36e9f60989952560526cb723a4726bc5cebcacc726f23af5",
+   "size": 35926176,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.3/AdGuardHome_linux_amd64.tar.gz",
+    "archive_sha256": "a0c599480f511178abec1fe1c05a7a7656a9772611618f1968243bd62ccabd2e",
+    "archive_sha1": null,
+    "archive_size": 12940616,
+    "unpack": "./AdGuardHome/AdGuardHome"
+   }
+  },
+  "cb377dbe9d5cf81823683846be960d7380bdd37fd4a17f05fda13517e19c9ace": {
+   "sha256": "cb377dbe9d5cf81823683846be960d7380bdd37fd4a17f05fda13517e19c9ace",
+   "size": 37230080,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/grafana/loki/releases/download/v3.6.18/loki-canary-windows-amd64.exe.zip",
+    "archive_sha256": "6102a459eaf18a6e18ff31bcd4ddfaa21f85b27837b7f174e523ef0a2b55a126",
+    "archive_sha1": null,
+    "archive_size": 13169250,
+    "unpack": "loki-canary-windows-amd64.exe"
+   }
+  },
+  "e928f21e9f2b52fa26556b59c25908cbbc3057d03f9e0e5625c53365b1ff9163": {
+   "sha256": "e928f21e9f2b52fa26556b59c25908cbbc3057d03f9e0e5625c53365b1ff9163",
+   "size": 37231616,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/grafana/loki/releases/download/v3.6.19/loki-canary-windows-amd64.exe.zip",
+    "archive_sha256": "f6a8ae5377f16f887da49ec5937dd90a2627ef8338beaf10a0b0f16faf156530",
+    "archive_sha1": null,
+    "archive_size": 13169947,
+    "unpack": "loki-canary-windows-amd64.exe"
+   }
+  },
+  "3771daa599dd6c3eb124f16dda96f208f4648a8e5a3856afb846790233dd4dfb": {
+   "sha256": "3771daa599dd6c3eb124f16dda96f208f4648a8e5a3856afb846790233dd4dfb",
+   "size": 37807104,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/grafana/loki/releases/download/v3.7.9/loki-canary-windows-amd64.exe.zip",
+    "archive_sha256": "90c6d4a20725103ffefab8106c668925e3fa5d1f1f4ea9047f3dbe37aab0df11",
+    "archive_sha1": null,
+    "archive_size": 13381334,
+    "unpack": "loki-canary-windows-amd64.exe"
+   }
+  },
+  "a54cc9f1dd1ec063ebbf6c45cf5c07bc1edf9a82b7213836c06ff692bebade07": {
+   "sha256": "a54cc9f1dd1ec063ebbf6c45cf5c07bc1edf9a82b7213836c06ff692bebade07",
+   "size": 37327872,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/grafana/loki/releases/download/v3.6.20/loki-canary-windows-amd64.exe.zip",
+    "archive_sha256": "a6bb803b4eed3d281dfa4a3baf18c4f361d8bb38013e1d375ed0dfeac357edd9",
+    "archive_sha1": null,
+    "archive_size": 13200334,
+    "unpack": "loki-canary-windows-amd64.exe"
+   }
+  },
+  "010acf48b2b14d92ffb0fa437310a9eb195b1faa27b6562df32c8ef5b9b59478": {
+   "sha256": "010acf48b2b14d92ffb0fa437310a9eb195b1faa27b6562df32c8ef5b9b59478",
+   "size": 37327872,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/grafana/loki/releases/download/v3.6.21/loki-canary-windows-amd64.exe.zip",
+    "archive_sha256": "ff928555c840b12db6c65f1868abb90b57a6db529e7e4084fdbd57f600897ee1",
+    "archive_sha1": null,
+    "archive_size": 13200257,
+    "unpack": "loki-canary-windows-amd64.exe"
+   }
+  },
+  "a4885be432069e69a3556a685ea24fac325cb7110f25e3cdf7e550e983269fd9": {
+   "sha256": "a4885be432069e69a3556a685ea24fac325cb7110f25e3cdf7e550e983269fd9",
+   "size": 38092800,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/grafana/loki/releases/download/v3.7.10/loki-canary-windows-amd64.exe.zip",
+    "archive_sha256": "d70506d02c403ed86d6fd7bab218b79f232b4f7f9f6a3aff48f77252c9933351",
+    "archive_sha1": null,
+    "archive_size": 13546697,
+    "unpack": "loki-canary-windows-amd64.exe"
+   }
+  },
+  "fb2c71ee5db22397172b6aa5aa76063ddfa3635a5ae7a70c3e441b184d963f28": {
+   "sha256": "fb2c71ee5db22397172b6aa5aa76063ddfa3635a5ae7a70c3e441b184d963f28",
+   "size": 37387776,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/grafana/loki/releases/download/v3.6.22/loki-canary-windows-amd64.exe.zip",
+    "archive_sha256": "08cc9338ca8f41597a27f59277541a57cfd5e1c43bbec467324fbc2ef8abb20c",
+    "archive_sha1": null,
+    "archive_size": 13219998,
+    "unpack": "loki-canary-windows-amd64.exe"
+   }
+  },
+  "d9b1558dc875cb62e3dfe5ac2ea71c0f87f94acdd3ba78a2b75e489d0c4b30b0": {
+   "sha256": "d9b1558dc875cb62e3dfe5ac2ea71c0f87f94acdd3ba78a2b75e489d0c4b30b0",
+   "size": 37388288,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/grafana/loki/releases/download/v3.6.23/loki-canary-windows-amd64.exe.zip",
+    "archive_sha256": "5301c8a53158a6f5344bfdd6cbe6c9db0e06590cc93fc94bafe66d6bda9378eb",
+    "archive_sha1": null,
+    "archive_size": 13219665,
+    "unpack": "loki-canary-windows-amd64.exe"
+   }
+  },
+  "73ec99631faca5c3fc26addd1f13e85668534f97712341a6417d8b1853cbfa97": {
+   "sha256": "73ec99631faca5c3fc26addd1f13e85668534f97712341a6417d8b1853cbfa97",
+   "size": 38092800,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/grafana/loki/releases/download/v3.7.11/loki-canary-windows-amd64.exe.zip",
+    "archive_sha256": "77eab020d703438646259c4f4762506a037e34f0c85c09f5d306b80b0d4e95d0",
+    "archive_sha1": null,
+    "archive_size": 13546193,
+    "unpack": "loki-canary-windows-amd64.exe"
+   }
+  },
+  "10f0655c66cb303377f87c92407c442e075ae307f785d19aa5f34208e023f7b3": {
+   "sha256": "10f0655c66cb303377f87c92407c442e075ae307f785d19aa5f34208e023f7b3",
+   "size": 37394432,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/grafana/loki/releases/download/v3.6.24/loki-canary-windows-amd64.exe.zip",
+    "archive_sha256": "7ffa9eeead650132ec89ac831208698d4bd2a34595bcd01a30015b538c933f16",
+    "archive_sha1": null,
+    "archive_size": 13220401,
+    "unpack": "loki-canary-windows-amd64.exe"
+   }
+  },
+  "b33227f07dce264daf1aac2e798ef109a4901f31abedac53635746dd93679d3b": {
+   "sha256": "b33227f07dce264daf1aac2e798ef109a4901f31abedac53635746dd93679d3b",
+   "size": 8684703,
+   "origin": {
+    "kind": "url",
+    "url": "https://repo1.maven.org/maven2/org/bouncycastle/bcprov-jdk18on/1.80.2/bcprov-jdk18on-1.80.2.jar",
+    "archive_sha256": "b33227f07dce264daf1aac2e798ef109a4901f31abedac53635746dd93679d3b",
+    "archive_sha1": null,
+    "archive_size": 8684703,
+    "unpack": null
+   }
+  },
+  "249f396412b0c0ce67f25c8197da757b241b8be3ec4199386c00704a2457459b": {
+   "sha256": "249f396412b0c0ce67f25c8197da757b241b8be3ec4199386c00704a2457459b",
+   "size": 8948201,
+   "origin": {
+    "kind": "url",
+    "url": "https://repo1.maven.org/maven2/org/bouncycastle/bcprov-jdk18on/1.81/bcprov-jdk18on-1.81.jar",
+    "archive_sha256": "249f396412b0c0ce67f25c8197da757b241b8be3ec4199386c00704a2457459b",
+    "archive_sha1": null,
+    "archive_size": 8948201,
+    "unpack": null
+   }
+  },
+  "e1cd291bf385a7c791a6f93192bed56d012a6bf6bdb972c2dfedaa95de2ed298": {
+   "sha256": "e1cd291bf385a7c791a6f93192bed56d012a6bf6bdb972c2dfedaa95de2ed298",
+   "size": 8950152,
+   "origin": {
+    "kind": "url",
+    "url": "https://repo1.maven.org/maven2/org/bouncycastle/bcprov-jdk18on/1.81.1/bcprov-jdk18on-1.81.1.jar",
+    "archive_sha256": "e1cd291bf385a7c791a6f93192bed56d012a6bf6bdb972c2dfedaa95de2ed298",
+    "archive_sha1": null,
+    "archive_size": 8950152,
+    "unpack": null
+   }
+  },
+  "14cde2fdfaa8890480a8e5b67aceef0c90f96682c1e23c133bafdc9e0b3255ce": {
+   "sha256": "14cde2fdfaa8890480a8e5b67aceef0c90f96682c1e23c133bafdc9e0b3255ce",
+   "size": 8451859,
+   "origin": {
+    "kind": "url",
+    "url": "https://repo1.maven.org/maven2/org/bouncycastle/bcprov-jdk18on/1.82/bcprov-jdk18on-1.82.jar",
+    "archive_sha256": "14cde2fdfaa8890480a8e5b67aceef0c90f96682c1e23c133bafdc9e0b3255ce",
+    "archive_sha1": null,
+    "archive_size": 8451859,
+    "unpack": null
+   }
+  },
+  "82cf3a2af766c3bc874f6d36b9f20a8b99a8f09762dc776e8a227a45d8daaafb": {
+   "sha256": "82cf3a2af766c3bc874f6d36b9f20a8b99a8f09762dc776e8a227a45d8daaafb",
+   "size": 8492458,
+   "origin": {
+    "kind": "url",
+    "url": "https://repo1.maven.org/maven2/org/bouncycastle/bcprov-jdk18on/1.83/bcprov-jdk18on-1.83.jar",
+    "archive_sha256": "82cf3a2af766c3bc874f6d36b9f20a8b99a8f09762dc776e8a227a45d8daaafb",
+    "archive_sha1": null,
+    "archive_size": 8492458,
+    "unpack": null
+   }
+  },
+  "64d6c5a6121fcd927152dd182cbed39afe0fda641a970d9bcc0c9cb1858b2731": {
+   "sha256": "64d6c5a6121fcd927152dd182cbed39afe0fda641a970d9bcc0c9cb1858b2731",
+   "size": 8919063,
+   "origin": {
+    "kind": "url",
+    "url": "https://repo1.maven.org/maven2/org/bouncycastle/bcprov-jdk18on/1.84/bcprov-jdk18on-1.84.jar",
+    "archive_sha256": "64d6c5a6121fcd927152dd182cbed39afe0fda641a970d9bcc0c9cb1858b2731",
+    "archive_sha1": null,
+    "archive_size": 8919063,
+    "unpack": null
+   }
+  },
+  "20af26bf6060bb8005cc2389916812c1e0e998dc48d2ced7131b89461b54cff7": {
+   "sha256": "20af26bf6060bb8005cc2389916812c1e0e998dc48d2ced7131b89461b54cff7",
+   "size": 10321819,
+   "origin": {
+    "kind": "url",
+    "url": "https://repo1.maven.org/maven2/org/bouncycastle/bcprov-jdk18on/1.85/bcprov-jdk18on-1.85.jar",
+    "archive_sha256": "20af26bf6060bb8005cc2389916812c1e0e998dc48d2ced7131b89461b54cff7",
+    "archive_sha1": null,
+    "archive_size": 10321819,
+    "unpack": null
+   }
+  },
+  "986b0fb92ec10e0c66b43e036ce0077e6150cfaecd1db9fb92b56672e157afe5": {
+   "sha256": "986b0fb92ec10e0c66b43e036ce0077e6150cfaecd1db9fb92b56672e157afe5",
+   "size": 10280518,
+   "origin": {
+    "kind": "url",
+    "url": "https://repo1.maven.org/maven2/org/bouncycastle/bcprov-jdk18on/1.85.2/bcprov-jdk18on-1.85.2.jar",
+    "archive_sha256": "986b0fb92ec10e0c66b43e036ce0077e6150cfaecd1db9fb92b56672e157afe5",
+    "archive_sha1": null,
+    "archive_size": 10280518,
+    "unpack": null
+   }
+  },
+  "2af190b300cbb0b35e248ccf5f4a06b6072030aeb3da7a98ec73abe5b4cb371f": {
+   "sha256": "2af190b300cbb0b35e248ccf5f4a06b6072030aeb3da7a98ec73abe5b4cb371f",
+   "size": 7224011,
+   "origin": {
+    "kind": "url",
+    "url": "https://repo1.maven.org/maven2/org/bouncycastle/bcprov-jdk18on/1.86/bcprov-jdk18on-1.86.jar",
+    "archive_sha256": "2af190b300cbb0b35e248ccf5f4a06b6072030aeb3da7a98ec73abe5b4cb371f",
+    "archive_sha1": null,
+    "archive_size": 7224011,
+    "unpack": null
+   }
+  },
+  "12d2d3dd82a9ec15e92ec7c7943ee64f6097c6dc12c07e984f1693b77565b9aa": {
+   "sha256": "12d2d3dd82a9ec15e92ec7c7943ee64f6097c6dc12c07e984f1693b77565b9aa",
+   "size": 7337657,
+   "origin": {
+    "kind": "url",
+    "url": "https://repo1.maven.org/maven2/org/bouncycastle/bcprov-jdk18on/1.87/bcprov-jdk18on-1.87.jar",
+    "archive_sha256": "12d2d3dd82a9ec15e92ec7c7943ee64f6097c6dc12c07e984f1693b77565b9aa",
+    "archive_sha1": null,
+    "archive_size": 7337657,
+    "unpack": null
+   }
+  },
+  "fcb04e6dac53f8681108bb66d5ac2ca72987b6c6795b14a8071636fc49a5d703": {
+   "sha256": "fcb04e6dac53f8681108bb66d5ac2ca72987b6c6795b14a8071636fc49a5d703",
+   "size": 2826211,
+   "origin": {
+    "kind": "url",
+    "url": "https://repo1.maven.org/maven2/org/apache/pdfbox/pdfbox/2.0.37/pdfbox-2.0.37.jar",
+    "archive_sha256": "fcb04e6dac53f8681108bb66d5ac2ca72987b6c6795b14a8071636fc49a5d703",
+    "archive_sha1": null,
+    "archive_size": 2826211,
+    "unpack": null
+   }
+  },
+  "702d5d6c4a493ed3e0e085428b5ce9e1879a15950d74077354e28aeb98767104": {
+   "sha256": "702d5d6c4a493ed3e0e085428b5ce9e1879a15950d74077354e28aeb98767104",
+   "size": 2010043,
+   "origin": {
+    "kind": "url",
+    "url": "https://repo1.maven.org/maven2/org/apache/pdfbox/pdfbox/3.0.0/pdfbox-3.0.0.jar",
+    "archive_sha256": "702d5d6c4a493ed3e0e085428b5ce9e1879a15950d74077354e28aeb98767104",
+    "archive_sha1": null,
+    "archive_size": 2010043,
+    "unpack": null
+   }
+  },
+  "2b7a9f1fe4ba1aa76a1408ad2d47a906cee4925d61ba306dec543637a1cb7c8c": {
+   "sha256": "2b7a9f1fe4ba1aa76a1408ad2d47a906cee4925d61ba306dec543637a1cb7c8c",
+   "size": 2009421,
+   "origin": {
+    "kind": "url",
+    "url": "https://repo1.maven.org/maven2/org/apache/pdfbox/pdfbox/3.0.1/pdfbox-3.0.1.jar",
+    "archive_sha256": "2b7a9f1fe4ba1aa76a1408ad2d47a906cee4925d61ba306dec543637a1cb7c8c",
+    "archive_sha1": null,
+    "archive_size": 2009421,
+    "unpack": null
+   }
+  },
+  "cafe2ccac101e9aa3adf3f7ea76dff02e5885a2b2558b75faff97476f0487ee2": {
+   "sha256": "cafe2ccac101e9aa3adf3f7ea76dff02e5885a2b2558b75faff97476f0487ee2",
+   "size": 2024796,
+   "origin": {
+    "kind": "url",
+    "url": "https://repo1.maven.org/maven2/org/apache/pdfbox/pdfbox/3.0.2/pdfbox-3.0.2.jar",
+    "archive_sha256": "cafe2ccac101e9aa3adf3f7ea76dff02e5885a2b2558b75faff97476f0487ee2",
+    "archive_sha1": null,
+    "archive_size": 2024796,
+    "unpack": null
+   }
+  },
+  "5be38d2ec81691b05d535eb720de4dc566c5d07e5a04731fa00668d153a8b4a6": {
+   "sha256": "5be38d2ec81691b05d535eb720de4dc566c5d07e5a04731fa00668d153a8b4a6",
+   "size": 2030531,
+   "origin": {
+    "kind": "url",
+    "url": "https://repo1.maven.org/maven2/org/apache/pdfbox/pdfbox/3.0.3/pdfbox-3.0.3.jar",
+    "archive_sha256": "5be38d2ec81691b05d535eb720de4dc566c5d07e5a04731fa00668d153a8b4a6",
+    "archive_sha1": null,
+    "archive_size": 2030531,
+    "unpack": null
+   }
+  },
+  "09a0ff27d6f84a1dc40060cb0a01decf2ad4ef91c36bc91b9836c254be8aae45": {
+   "sha256": "09a0ff27d6f84a1dc40060cb0a01decf2ad4ef91c36bc91b9836c254be8aae45",
+   "size": 2040044,
+   "origin": {
+    "kind": "url",
+    "url": "https://repo1.maven.org/maven2/org/apache/pdfbox/pdfbox/3.0.4/pdfbox-3.0.4.jar",
+    "archive_sha256": "09a0ff27d6f84a1dc40060cb0a01decf2ad4ef91c36bc91b9836c254be8aae45",
+    "archive_sha1": null,
+    "archive_size": 2040044,
+    "unpack": null
+   }
+  },
+  "f0e5d3a1e573c707e4fbcc2ee8e42ea8ca1d5261bdcb3a05a08d2118553c1e5a": {
+   "sha256": "f0e5d3a1e573c707e4fbcc2ee8e42ea8ca1d5261bdcb3a05a08d2118553c1e5a",
+   "size": 2053368,
+   "origin": {
+    "kind": "url",
+    "url": "https://repo1.maven.org/maven2/org/apache/pdfbox/pdfbox/3.0.5/pdfbox-3.0.5.jar",
+    "archive_sha256": "f0e5d3a1e573c707e4fbcc2ee8e42ea8ca1d5261bdcb3a05a08d2118553c1e5a",
+    "archive_sha1": null,
+    "archive_size": 2053368,
+    "unpack": null
+   }
+  },
+  "87b9122b78f521fef83e2806d98e7e483e049f087ea6267b72d319f672019101": {
+   "sha256": "87b9122b78f521fef83e2806d98e7e483e049f087ea6267b72d319f672019101",
+   "size": 2058310,
+   "origin": {
+    "kind": "url",
+    "url": "https://repo1.maven.org/maven2/org/apache/pdfbox/pdfbox/3.0.6/pdfbox-3.0.6.jar",
+    "archive_sha256": "87b9122b78f521fef83e2806d98e7e483e049f087ea6267b72d319f672019101",
+    "archive_sha1": null,
+    "archive_size": 2058310,
+    "unpack": null
+   }
+  },
+  "7cefa717622330951b4343abf1e5d36bccb11f4ba245d78aaa73251d08fec623": {
+   "sha256": "7cefa717622330951b4343abf1e5d36bccb11f4ba245d78aaa73251d08fec623",
+   "size": 2064397,
+   "origin": {
+    "kind": "url",
+    "url": "https://repo1.maven.org/maven2/org/apache/pdfbox/pdfbox/3.0.7/pdfbox-3.0.7.jar",
+    "archive_sha256": "7cefa717622330951b4343abf1e5d36bccb11f4ba245d78aaa73251d08fec623",
+    "archive_sha1": null,
+    "archive_size": 2064397,
+    "unpack": null
+   }
+  },
+  "97647cfbde61ebcfc06b4cf8c9b0ffcaaee073396eceb4a7f6836a9b9128903c": {
+   "sha256": "97647cfbde61ebcfc06b4cf8c9b0ffcaaee073396eceb4a7f6836a9b9128903c",
+   "size": 2070583,
+   "origin": {
+    "kind": "url",
+    "url": "https://repo1.maven.org/maven2/org/apache/pdfbox/pdfbox/3.0.8/pdfbox-3.0.8.jar",
+    "archive_sha256": "97647cfbde61ebcfc06b4cf8c9b0ffcaaee073396eceb4a7f6836a9b9128903c",
+    "archive_sha1": null,
+    "archive_size": 2070583,
+    "unpack": null
+   }
+  },
+  "0c3822a17e054dfee8f2b90e43f93d4ab5df205c1270884d9473667dc57f026c": {
+   "sha256": "0c3822a17e054dfee8f2b90e43f93d4ab5df205c1270884d9473667dc57f026c",
+   "size": 716204,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/c/criu/criu-3.17.1-2-x86_64.pkg.tar.zst",
+    "archive_sha256": "0c3822a17e054dfee8f2b90e43f93d4ab5df205c1270884d9473667dc57f026c",
+    "archive_sha1": null,
+    "archive_size": 716204,
+    "unpack": null
+   }
+  },
+  "d1e2e919fb629ff3807349a5d419af6236d1a3fd45b9b7c726f760751f75f6e9": {
+   "sha256": "d1e2e919fb629ff3807349a5d419af6236d1a3fd45b9b7c726f760751f75f6e9",
+   "size": 729553,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/c/criu/criu-3.18-3-x86_64.pkg.tar.zst",
+    "archive_sha256": "d1e2e919fb629ff3807349a5d419af6236d1a3fd45b9b7c726f760751f75f6e9",
+    "archive_sha1": null,
+    "archive_size": 729553,
+    "unpack": null
+   }
+  },
+  "3d9d00eb5610d18287ac40d932d6e8bd13051ada382d306ce177dfdaf6641ef3": {
+   "sha256": "3d9d00eb5610d18287ac40d932d6e8bd13051ada382d306ce177dfdaf6641ef3",
+   "size": 773479,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/c/criu/criu-3.19-1-x86_64.pkg.tar.zst",
+    "archive_sha256": "3d9d00eb5610d18287ac40d932d6e8bd13051ada382d306ce177dfdaf6641ef3",
+    "archive_sha1": null,
+    "archive_size": 773479,
+    "unpack": null
+   }
+  },
+  "338079a9cf3ff77917011ba729fcb599d4731945392ccafc14fdc47d7720fdcf": {
+   "sha256": "338079a9cf3ff77917011ba729fcb599d4731945392ccafc14fdc47d7720fdcf",
+   "size": 793696,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/c/criu/criu-4.0-3-x86_64.pkg.tar.zst",
+    "archive_sha256": "338079a9cf3ff77917011ba729fcb599d4731945392ccafc14fdc47d7720fdcf",
+    "archive_sha1": null,
+    "archive_size": 793696,
+    "unpack": null
+   }
+  },
+  "a97d832a54c68735924f73142a57ab8f32900a249332e349f07919579d6dc633": {
+   "sha256": "a97d832a54c68735924f73142a57ab8f32900a249332e349f07919579d6dc633",
+   "size": 803546,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/c/criu/criu-4.1-1-x86_64.pkg.tar.zst",
+    "archive_sha256": "a97d832a54c68735924f73142a57ab8f32900a249332e349f07919579d6dc633",
+    "archive_sha1": null,
+    "archive_size": 803546,
+    "unpack": null
+   }
+  },
+  "1a3f194979e3d234188f31f4e529f29824b996ada00ba5396f2e82a62112a2d1": {
+   "sha256": "1a3f194979e3d234188f31f4e529f29824b996ada00ba5396f2e82a62112a2d1",
+   "size": 806171,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/c/criu/criu-4.1.1-1-x86_64.pkg.tar.zst",
+    "archive_sha256": "1a3f194979e3d234188f31f4e529f29824b996ada00ba5396f2e82a62112a2d1",
+    "archive_sha1": null,
+    "archive_size": 806171,
+    "unpack": null
+   }
+  },
+  "124ffc4c4a558c58f4975115212e02deb3d0367ea2f8a1de3ca92734030ecaab": {
+   "sha256": "124ffc4c4a558c58f4975115212e02deb3d0367ea2f8a1de3ca92734030ecaab",
+   "size": 795612,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/c/criu/criu-4.2-3-x86_64.pkg.tar.zst",
+    "archive_sha256": "124ffc4c4a558c58f4975115212e02deb3d0367ea2f8a1de3ca92734030ecaab",
+    "archive_sha1": null,
+    "archive_size": 795612,
+    "unpack": null
+   }
+  },
+  "72ab16a96bb42f598afce2c2780884259699a2961b5ae4cc4b8c5e352f4861f6": {
+   "sha256": "72ab16a96bb42f598afce2c2780884259699a2961b5ae4cc4b8c5e352f4861f6",
+   "size": 818854,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/c/criu/criu-4.2.1-1-x86_64.pkg.tar.zst",
+    "archive_sha256": "72ab16a96bb42f598afce2c2780884259699a2961b5ae4cc4b8c5e352f4861f6",
+    "archive_sha1": null,
+    "archive_size": 818854,
+    "unpack": null
+   }
+  },
+  "43ba9479be16b1565786938988a102f8e02e6e238a9c780a49f1b06465766396": {
+   "sha256": "43ba9479be16b1565786938988a102f8e02e6e238a9c780a49f1b06465766396",
+   "size": 929807,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/c/criu/criu-4.3-1-x86_64.pkg.tar.zst",
+    "archive_sha256": "43ba9479be16b1565786938988a102f8e02e6e238a9c780a49f1b06465766396",
+    "archive_sha1": null,
+    "archive_size": 929807,
+    "unpack": null
+   }
+  },
+  "b3af13510c9bc24035a8e80f6e4c524d57f8c2c231935431e67b704735cb714a": {
+   "sha256": "b3af13510c9bc24035a8e80f6e4c524d57f8c2c231935431e67b704735cb714a",
+   "size": 930429,
+   "origin": {
+    "kind": "url",
+    "url": "https://archive.archlinux.org/packages/c/criu/criu-4.3.1-2-x86_64.pkg.tar.zst",
+    "archive_sha256": "b3af13510c9bc24035a8e80f6e4c524d57f8c2c231935431e67b704735cb714a",
+    "archive_sha1": null,
+    "archive_size": 930429,
+    "unpack": null
+   }
+  },
+  "5cbe8b6ca461ac92a289650b6e0d558023a207eec7d7511786ca7a6fc75a3c9b": {
+   "sha256": "5cbe8b6ca461ac92a289650b6e0d558023a207eec7d7511786ca7a6fc75a3c9b",
+   "size": 38353408,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/pressly/goose/releases/download/v3.26.0/goose_windows_x86_64.exe",
+    "archive_sha256": "5cbe8b6ca461ac92a289650b6e0d558023a207eec7d7511786ca7a6fc75a3c9b",
+    "archive_sha1": null,
+    "archive_size": 38353408,
+    "unpack": null
+   }
+  },
+  "c73e4f4bc52e74694831e982b5592fd194376e981174a1a6b99f7a21c3345e60": {
+   "sha256": "c73e4f4bc52e74694831e982b5592fd194376e981174a1a6b99f7a21c3345e60",
+   "size": 39845376,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/pressly/goose/releases/download/v3.27.0/goose_windows_x86_64.exe",
+    "archive_sha256": "c73e4f4bc52e74694831e982b5592fd194376e981174a1a6b99f7a21c3345e60",
+    "archive_sha1": null,
+    "archive_size": 39845376,
+    "unpack": null
+   }
+  },
+  "0882ce0dd5887e82b4d1f8fb0c436c72205a619000081193ac1dae81c7371c62": {
+   "sha256": "0882ce0dd5887e82b4d1f8fb0c436c72205a619000081193ac1dae81c7371c62",
+   "size": 40428032,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/pressly/goose/releases/download/v3.27.1/goose_windows_x86_64.exe",
+    "archive_sha256": "0882ce0dd5887e82b4d1f8fb0c436c72205a619000081193ac1dae81c7371c62",
+    "archive_sha1": null,
+    "archive_size": 40428032,
+    "unpack": null
+   }
+  },
+  "0a802cb50e2b3ee7950bc73a3c31e8f1c186e252731b6e2b1c110dbdc3623646": {
+   "sha256": "0a802cb50e2b3ee7950bc73a3c31e8f1c186e252731b6e2b1c110dbdc3623646",
+   "size": 40646656,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/pressly/goose/releases/download/v3.27.2/goose_windows_x86_64.exe",
+    "archive_sha256": "0a802cb50e2b3ee7950bc73a3c31e8f1c186e252731b6e2b1c110dbdc3623646",
+    "archive_sha1": null,
+    "archive_size": 40646656,
+    "unpack": null
+   }
+  },
+  "7957b982e4374a377649483229ed2f5e03dc53a0dc9e83a682c3d8fc48ca4b3e": {
+   "sha256": "7957b982e4374a377649483229ed2f5e03dc53a0dc9e83a682c3d8fc48ca4b3e",
+   "size": 40878080,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/pressly/goose/releases/download/v3.27.3/goose_windows_x86_64.exe",
+    "archive_sha256": "7957b982e4374a377649483229ed2f5e03dc53a0dc9e83a682c3d8fc48ca4b3e",
+    "archive_sha1": null,
+    "archive_size": 40878080,
+    "unpack": null
+   }
+  },
+  "c8d66777b66638cc215abe92db305cc5ba41539cd57aa36c99deac7f52730666": {
+   "sha256": "c8d66777b66638cc215abe92db305cc5ba41539cd57aa36c99deac7f52730666",
+   "size": 42570752,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/pressly/goose/releases/download/v3.28.0/goose_windows_x86_64.exe",
+    "archive_sha256": "c8d66777b66638cc215abe92db305cc5ba41539cd57aa36c99deac7f52730666",
+    "archive_sha1": null,
+    "archive_size": 42570752,
+    "unpack": null
+   }
+  },
+  "94310bf51677404bdb424895e60b24b1b9b8bebac77d88c58d7273be49f77a4b": {
+   "sha256": "94310bf51677404bdb424895e60b24b1b9b8bebac77d88c58d7273be49f77a4b",
+   "size": 43920384,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/pressly/goose/releases/download/v3.29.0/goose_windows_x86_64.exe",
+    "archive_sha256": "94310bf51677404bdb424895e60b24b1b9b8bebac77d88c58d7273be49f77a4b",
+    "archive_sha1": null,
+    "archive_size": 43920384,
+    "unpack": null
+   }
+  },
+  "27e3dc872dfcb44980fb7042d45b08a91e368b55a87298f36bc5036fbf2cc7e3": {
+   "sha256": "27e3dc872dfcb44980fb7042d45b08a91e368b55a87298f36bc5036fbf2cc7e3",
+   "size": 44077568,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/pressly/goose/releases/download/v3.30.0/goose_windows_x86_64.exe",
+    "archive_sha256": "27e3dc872dfcb44980fb7042d45b08a91e368b55a87298f36bc5036fbf2cc7e3",
+    "archive_sha1": null,
+    "archive_size": 44077568,
+    "unpack": null
+   }
+  },
+  "4f108659e16288545eb0b01b57ea865d4f371bf3d45648ea8360a2ac137d1db3": {
+   "sha256": "4f108659e16288545eb0b01b57ea865d4f371bf3d45648ea8360a2ac137d1db3",
+   "size": 44085760,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/pressly/goose/releases/download/v3.30.1/goose_windows_x86_64.exe",
+    "archive_sha256": "4f108659e16288545eb0b01b57ea865d4f371bf3d45648ea8360a2ac137d1db3",
+    "archive_sha1": null,
+    "archive_size": 44085760,
+    "unpack": null
+   }
+  },
+  "15b48a6018045bc88049c7806230306a1154fa143152cfa2b553ca08798682e7": {
+   "sha256": "15b48a6018045bc88049c7806230306a1154fa143152cfa2b553ca08798682e7",
+   "size": 44085760,
+   "origin": {
+    "kind": "url",
+    "url": "https://github.com/pressly/goose/releases/download/v3.30.2/goose_windows_x86_64.exe",
+    "archive_sha256": "15b48a6018045bc88049c7806230306a1154fa143152cfa2b553ca08798682e7",
+    "archive_sha1": null,
+    "archive_size": 44085760,
+    "unpack": null
+   }
+  }
+ },
+ "cases": [
+  {
+   "case": "binchain-elf-x64/AdguardTeam_AdGuardHome",
+   "versions": [
+    [
+     "v00-v0.107.75",
+     "ff5aa5ccf023bcd10efcff0acd576301fec96b6dc66e6553be139ac47495c6ad"
+    ],
+    [
+     "v01-v0.107.76",
+     "5a6292e2ad0be8b7128270b48995d16a4f902ac59eed494ace040ace79286f4f"
+    ],
+    [
+     "v02-v0.107.77",
+     "1a8129d447adb6ef3b63781f3cad0ea08bc3a776e8720d95bb509f6cba9a2489"
+    ],
+    [
+     "v03-v0.107.78",
+     "fad50bcebf485fa3e8eec3c01db2dded54d02dd73bdab18a8dc79db6ba99b655"
+    ],
+    [
+     "v04-v0.107.79",
+     "7e247573e63ce771a5925d16ca4ca9344e6e888673244289dc302f0fdfdfbf4e"
+    ],
+    [
+     "v05-v0.107.80",
+     "6943f0492e0d6d495d5017047f7ac57624b321a5942f5a60ec49a3ca67caf0f1"
+    ],
+    [
+     "v06-v1.0.0",
+     "d088d0ab365173ed70a6179703a9a7aae93336652bbc79c052aef70b1ed0771a"
+    ],
+    [
+     "v07-v1.0.1",
+     "878f4a92b56520e0c2e47dfdc33bad8dec2e653d9439d4e9a0ccc0817bc97416"
+    ],
+    [
+     "v08-v1.0.2",
+     "0efd9ef6ab5e87568ce9d52553cb827d83361a287e82b43376efdd84a81f1ab2"
+    ],
+    [
+     "v09-v1.0.3",
+     "a77f1155d11ca90c36e9f60989952560526cb723a4726bc5cebcacc726f23af5"
+    ]
+   ],
+   "meta": {
+    "repo": "AdguardTeam/AdGuardHome",
+    "kind": "elf-x64"
+   }
+  },
+  {
+   "case": "binchain-jar/bcprov-jdk18on",
+   "versions": [
+    [
+     "v00-1.80.2",
+     "b33227f07dce264daf1aac2e798ef109a4901f31abedac53635746dd93679d3b"
+    ],
+    [
+     "v01-1.81",
+     "249f396412b0c0ce67f25c8197da757b241b8be3ec4199386c00704a2457459b"
+    ],
+    [
+     "v02-1.81.1",
+     "e1cd291bf385a7c791a6f93192bed56d012a6bf6bdb972c2dfedaa95de2ed298"
+    ],
+    [
+     "v03-1.82",
+     "14cde2fdfaa8890480a8e5b67aceef0c90f96682c1e23c133bafdc9e0b3255ce"
+    ],
+    [
+     "v04-1.83",
+     "82cf3a2af766c3bc874f6d36b9f20a8b99a8f09762dc776e8a227a45d8daaafb"
+    ],
+    [
+     "v05-1.84",
+     "64d6c5a6121fcd927152dd182cbed39afe0fda641a970d9bcc0c9cb1858b2731"
+    ],
+    [
+     "v06-1.85",
+     "20af26bf6060bb8005cc2389916812c1e0e998dc48d2ced7131b89461b54cff7"
+    ],
+    [
+     "v07-1.85.2",
+     "986b0fb92ec10e0c66b43e036ce0077e6150cfaecd1db9fb92b56672e157afe5"
+    ],
+    [
+     "v08-1.86",
+     "2af190b300cbb0b35e248ccf5f4a06b6072030aeb3da7a98ec73abe5b4cb371f"
+    ],
+    [
+     "v09-1.87",
+     "12d2d3dd82a9ec15e92ec7c7943ee64f6097c6dc12c07e984f1693b77565b9aa"
+    ]
+   ],
+   "meta": {
+    "maven": "org.bouncycastle:bcprov-jdk18on",
+    "kind": "jar"
+   }
+  },
+  {
+   "case": "binchain-jar/pdfbox",
+   "versions": [
+    [
+     "v00-2.0.37",
+     "fcb04e6dac53f8681108bb66d5ac2ca72987b6c6795b14a8071636fc49a5d703"
+    ],
+    [
+     "v01-3.0.0",
+     "702d5d6c4a493ed3e0e085428b5ce9e1879a15950d74077354e28aeb98767104"
+    ],
+    [
+     "v02-3.0.1",
+     "2b7a9f1fe4ba1aa76a1408ad2d47a906cee4925d61ba306dec543637a1cb7c8c"
+    ],
+    [
+     "v03-3.0.2",
+     "cafe2ccac101e9aa3adf3f7ea76dff02e5885a2b2558b75faff97476f0487ee2"
+    ],
+    [
+     "v04-3.0.3",
+     "5be38d2ec81691b05d535eb720de4dc566c5d07e5a04731fa00668d153a8b4a6"
+    ],
+    [
+     "v05-3.0.4",
+     "09a0ff27d6f84a1dc40060cb0a01decf2ad4ef91c36bc91b9836c254be8aae45"
+    ],
+    [
+     "v06-3.0.5",
+     "f0e5d3a1e573c707e4fbcc2ee8e42ea8ca1d5261bdcb3a05a08d2118553c1e5a"
+    ],
+    [
+     "v07-3.0.6",
+     "87b9122b78f521fef83e2806d98e7e483e049f087ea6267b72d319f672019101"
+    ],
+    [
+     "v08-3.0.7",
+     "7cefa717622330951b4343abf1e5d36bccb11f4ba245d78aaa73251d08fec623"
+    ],
+    [
+     "v09-3.0.8",
+     "97647cfbde61ebcfc06b4cf8c9b0ffcaaee073396eceb4a7f6836a9b9128903c"
+    ]
+   ],
+   "meta": {
+    "maven": "org.apache.pdfbox:pdfbox",
+    "kind": "jar"
+   }
+  },
+  {
+   "case": "binchain-pkg/criu",
+   "versions": [
+    [
+     "v00-3.17.1",
+     "0c3822a17e054dfee8f2b90e43f93d4ab5df205c1270884d9473667dc57f026c"
+    ],
+    [
+     "v01-3.18",
+     "d1e2e919fb629ff3807349a5d419af6236d1a3fd45b9b7c726f760751f75f6e9"
+    ],
+    [
+     "v02-3.19",
+     "3d9d00eb5610d18287ac40d932d6e8bd13051ada382d306ce177dfdaf6641ef3"
+    ],
+    [
+     "v03-4.0",
+     "338079a9cf3ff77917011ba729fcb599d4731945392ccafc14fdc47d7720fdcf"
+    ],
+    [
+     "v04-4.1",
+     "a97d832a54c68735924f73142a57ab8f32900a249332e349f07919579d6dc633"
+    ],
+    [
+     "v05-4.1.1",
+     "1a3f194979e3d234188f31f4e529f29824b996ada00ba5396f2e82a62112a2d1"
+    ],
+    [
+     "v06-4.2",
+     "124ffc4c4a558c58f4975115212e02deb3d0367ea2f8a1de3ca92734030ecaab"
+    ],
+    [
+     "v07-4.2.1",
+     "72ab16a96bb42f598afce2c2780884259699a2961b5ae4cc4b8c5e352f4861f6"
+    ],
+    [
+     "v08-4.3",
+     "43ba9479be16b1565786938988a102f8e02e6e238a9c780a49f1b06465766396"
+    ],
+    [
+     "v09-4.3.1",
+     "b3af13510c9bc24035a8e80f6e4c524d57f8c2c231935431e67b704735cb714a"
+    ]
+   ],
+   "meta": {
+    "arch": "criu",
+    "kind": "pkg-zst"
+   }
+  },
+  {
+   "case": "binchain-pe-x64/pressly_goose",
+   "versions": [
+    [
+     "v00-v3.26.0",
+     "5cbe8b6ca461ac92a289650b6e0d558023a207eec7d7511786ca7a6fc75a3c9b"
+    ],
+    [
+     "v01-v3.27.0",
+     "c73e4f4bc52e74694831e982b5592fd194376e981174a1a6b99f7a21c3345e60"
+    ],
+    [
+     "v02-v3.27.1",
+     "0882ce0dd5887e82b4d1f8fb0c436c72205a619000081193ac1dae81c7371c62"
+    ],
+    [
+     "v03-v3.27.2",
+     "0a802cb50e2b3ee7950bc73a3c31e8f1c186e252731b6e2b1c110dbdc3623646"
+    ],
+    [
+     "v04-v3.27.3",
+     "7957b982e4374a377649483229ed2f5e03dc53a0dc9e83a682c3d8fc48ca4b3e"
+    ],
+    [
+     "v05-v3.28.0",
+     "c8d66777b66638cc215abe92db305cc5ba41539cd57aa36c99deac7f52730666"
+    ],
+    [
+     "v06-v3.29.0",
+     "94310bf51677404bdb424895e60b24b1b9b8bebac77d88c58d7273be49f77a4b"
+    ],
+    [
+     "v07-v3.30.0",
+     "27e3dc872dfcb44980fb7042d45b08a91e368b55a87298f36bc5036fbf2cc7e3"
+    ],
+    [
+     "v08-v3.30.1",
+     "4f108659e16288545eb0b01b57ea865d4f371bf3d45648ea8360a2ac137d1db3"
+    ],
+    [
+     "v09-v3.30.2",
+     "15b48a6018045bc88049c7806230306a1154fa143152cfa2b553ca08798682e7"
+    ]
+   ],
+   "meta": {
+    "repo": "pressly/goose",
+    "kind": "pe-x64"
+   }
+  }
+ ],
+ "missing": []
+}
